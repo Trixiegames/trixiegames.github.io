@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-11-28T18:55:20.764799+00:00",
+  "updated_at": "2026-11-29T00:35:48.694071+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Desetitisíce lidí v ulicích. Demonstranti ze země u Ruska mají o svém směřování jasno",
+      "summary": "Desetitisíce lidí si dnes v gruzínské metropoli Tbilisi připomněly druhé výročí velkých protestů, které vypukly v reakci na rozhodnutí vlády pozastavit jednání o vstupu kavkazské…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T00:03:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/desetitisice-lidi-v-ulicich-demonstranti-ze-zeme-u-ruska-maji-o-svem-smerovani-jasno/r~aaa2907d2e5462f816cee87ec3336528/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Netanjahu nabízí Eisenkotovi premiérské křeslo na půl volebního období",
+      "summary": "Izraelský premiér Benjamin Netanjahu v sobotu nabídl Gadimu Eisenkotovi, kterého prezident pověřil sestavením nové vlády, vytvořit vládu národní jednoty, v níž by se ve funkci…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-28T20:52:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/izrael-netanjahu-nabidl-eisenkotovi-vladu-narodni-jednoty.A261128_213057_zahranicni_ikul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Odběr podzemní vody podraží. Vodárny zvýšené náklady promítnou do cen",
+      "summary": "Cena za odběr podzemní vody se poprvé od roku 2001 zvýší, a to ze dvou na sedm korun za metr krychlový. S vyššími náklady už…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-28T20:07:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/odber-podzemni-vody-podrazi-vodarny-zvysene-naklady-promitnou-do-cen-380038",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Osm západních zemí vyzvalo Palestinskou samosprávu k volbám počátkem roku 2027",
+      "summary": "Osm zemí, včetně Francie a Británie, společně vyzvalo Palestinskou samosprávu, aby uspořádala prezidentské a parlamentní volby už v prvním čtvrtletí příštího roku. Informovala o tom…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-28T19:48:31+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/osm-zapadnich-zemi-vyzvalo-palestinskou-samospravu-k-volbam-pocatkem-roku-2027-380043",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Juchelkův debakl. Nespokojený Babiš i tlak SPD poslali ke dnu dva zákony",
+      "summary": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) v průběhu jediného týdne zařadil zpátečku u dvou svých klíčových legislativních plánů. V médiích se spekulovalo, že…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-28T20:00:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/juchelkuv-debakl-nespokojeny-babis-i-tlak-spd-poslali-ke-dnu-dva-zakony/r~aaa2973a04d5e3f8832cd25b1a6499d3/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Jako bojová zóna. Protesty v albánské Tiraně ze zvrhly ve vlnu násilí",
       "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty. Ti použili vodní děla,…",
@@ -73,16 +123,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Japonští výrobci autodílů míří k dronům. Vojenské zakázky jim vynášejí víc",
-      "summary": "Japonsko zbrojí nejvíce od konce druhé světové války a obrací se mimo jiné i na dodavatele automobilek. Některým menším firmám už zakázky na vojenské drony…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T16:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/japonsti-vyrobci-autodilu-miri-k-dronum-vojenske-zakazky-jim-vynaseji-vic.A261124_155710_eko-zahranicni_jla",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Kdo chce lepší péči, může si za ni připlatit. ODS přišla s plánem pro zdravotnictví",
       "summary": "ODS v rámci své zdravotní reformy představila „volbu pacienta“. Jde o to, že by si lidé měli možnost zaplatit péči navíc – oproti té základní…",
       "source": "Aktuálně.cz",
@@ -93,8 +133,8 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Demonstranti v Albánii zasypali kameny jednu z vládních budov",
-      "summary": "V Albánii pokračují protivládní protesty, a to i v den, kdy země slaví výročí nezávislosti. Sobotní demonstraci v hlavním městě Tiraně doprovodily násilnosti. Demonstranti házeli…",
+      "title": "Demonstranti v Albánii zasypali kameny jednu z vládních budov, jsou i ranění",
+      "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty, ti použili vodní děla,…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-11-28T15:53:00+00:00",
@@ -173,36 +213,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Penam a dotace? Měla konat minulá vláda, míní Havlíček. Rakušan vidí tlak na úřady",
-      "summary": "Ministerstvo průmyslu a obchodu v pátek zastavilo vymáhání stomilionové dotace od Pekárny Zelená louka ze skupiny Penam, která spadá pod Agrofert. Šéf resortu Karel Havlíček…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T12:16:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/penam-a-dotace-mela-konat-minula-vlada-mini-havlicek-rakusan-vidi-tlak-na-urady.A261128_110411_domaci_meli",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Tohle mi napsali.“ Ministr za Motoristy překvapil neznalostí, Vystrčil se do něj pustil",
-      "summary": "Ministr životního prostředí Igor Červený (Motoristé) v Senátu vysvětloval, proč česká novela stanoví pro sběr různých druhů baterií odlišná pravidla podle typu obce. „Omlouvám se,…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T12:05:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/tohle-mi-napsali-omlouval-se-cerveny-a-cetl-jste-ten-zakon-zeptal-se-vystrcil/r~aaa29e8b1a8539a1b785d1a11e7c4859/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ukrajina zasáhla ropná zařízení v Rusku, po jeho útocích ale hlásí oběti",
-      "summary": "V důsledku ruských útoků v Doněcké a Záporožské oblasti v noci na sobotu zahynulo pět lidí a další utrpěli zranění, informovaly ukrajinské úřady. Počet obětí…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-28T09:25:31+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyjev-hlasi-obeti-po-ruskych-utocich-dle-ukrajinskych-webu-hori-u-ruske-rafinerie-380029",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Ukrajina hlásí pět mrtvých po ruských útocích, Rusko hlásí zničení více než 1200 dronů",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -231,26 +241,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-obrany-na-ceske-municni-iniciative-se-nyni-podili-devet-zemi/2907952",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Superdávka nefunguje, kritizoval Kolář. „Soudruzi z ANO“ podle něj udělali klíčovou chybu",
-      "summary": "Je to hodně divoký návrh, okomentoval pro CNN Prima NEWS politolog Lukáš Jelínek jeden z plánů hnutí ANO. Poslanecká sněmovna ve druhém čtení o státním…",
-      "source": "CNN Prima NEWS",
-      "category": "domaci",
-      "published_at": "2026-11-27T23:06:33+01:00",
-      "url": "https://cnn.iprima.cz/soudruzi-z-hnuti-ano-udelali-chybu-tvrdi-kolar-vysvetlil-co-ministr-juchelka-nezvladl-528198",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Zelenskyj se podivil nad tím, že Trump nazval Putina přítelem",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-11-27T22:51:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/zelenskyj-se-podivil-nad-tim-ze-trump-nazval-putina-pritelem/2907881",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -262,7 +252,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 9,
-      "selected": 4,
+      "selected": 5,
       "free_articles_checked": 8
     },
     {
@@ -271,7 +261,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -281,9 +271,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 6,
-      "selected": 6,
-      "free_articles_checked": 6
+      "candidates": 5,
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "Novinky.cz",
@@ -291,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,9 +301,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 5
+      "candidates": 8,
+      "selected": 6,
+      "free_articles_checked": 7
     },
     {
       "name": "Deník",
@@ -321,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 10,
       "selected": 3,
       "free_articles_checked": 3
     },
@@ -331,9 +321,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 10,
+      "selected": 4,
+      "free_articles_checked": 5
     },
     {
       "name": "CNN Prima NEWS",
@@ -341,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 7,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "E15",
@@ -371,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 3,
       "selected": 0,
       "free_articles_checked": 0
     },
