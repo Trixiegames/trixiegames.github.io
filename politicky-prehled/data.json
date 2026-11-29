@@ -1,14 +1,124 @@
 {
-  "updated_at": "2026-11-29T00:35:48.694071+00:00",
+  "updated_at": "2026-11-29T08:44:04.437635+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Desetitisíce lidí v ulicích. Demonstranti ze země u Ruska mají o svém směřování jasno",
-      "summary": "Desetitisíce lidí si dnes v gruzínské metropoli Tbilisi připomněly druhé výročí velkých protestů, které vypukly v reakci na rozhodnutí vlády pozastavit jednání o vstupu kavkazské…",
+      "title": "Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice",
+      "summary": "Ve Španělsku v neděli začaly předčasné volby, které oznámil levicový premiér Pedro Sánchez po rostoucí kritice své vlády zejména kvůli bytové a migrační krizi. Podle…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T08:31:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/spanele-jdou-k-volbam-poprve-od-konce-diktatury-muze-byt-ve-vlade-krajni-pravice.A261128_121329_zahranicni_bro",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina hlásí dva mrtvé po ruských útocích v Záporoží a Oděse",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-11-29T08:44:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-hlasi-dva-mrtve-po-ruskych-utocich-v-zaporozi-a-odese/2908218",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Smrt dětské nevěsty v Íránu: Manžel ji ubil pár dní po porodu, chtěla za rodinou",
+      "summary": "Čtrnáctiletá Íránka Sogand Moshtarekiová zemřela počátkem listopadu rukou svého manžela. Muž ji brutálně zbil poté, co se ho zeptala, zda by mohla navštívit své příbuzné.…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-11-29T08:40:00+01:00",
+      "url": "https://www.denik.cz/svet/vrazda-detske-nevesty-v-iranu-ctrnactileta-divka/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: Ve Španělsku se konají předčasné volby. K moci mohou vynést ultrapravici | Ruský útok v Donecké a Záporožské oblasti zabil 5 lidí a dalších 10 včetně dítěte zranil",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-11-29T07:12:53+00:00",
+      "url": "https://denikn.cz/newsletter/2273047/ve-spanelsku-se-konaji-predcasne-volby-k-moci-mohou-vynest-ultrapravici-rusky-utok-v-donecke-a-zaporozske-oblasti-zabil-5-lidi-a-dalsich-10-vcetne-ditete-zranil/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Status města jen jako symbol. Obce o něj kvůli vyšším výdajům často nestojí",
+      "summary": "V Česku je aktuálně šedesát obcí, které mají více než tři tisíce obyvatel a mohly by tedy usilovat o status města. Zájem o něj je…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-29T07:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/status-mesta-jen-jako-symbol-obce-o-nej-kvuli-vyssim-vydajum-casto-nestoji-379986",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Španělé volí parlament, průzkumy ukazovaly na vítězství pravicové opozice",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-11-29T07:56:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/spanele-voli-parlament-pruzkumy-ukazovaly-na-vitezstvi-pravicove-opozice/2908177",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sjednocení nelze zabránit, varovala čínská vláda Tchaj-wan po místních volbách",
+      "summary": "Čínská vláda v neděli uvedla, že „znovusjednocení“ s Tchaj-wanem nelze zastavit. Reagovala tak na tchajwanské místní volby, v nichž vládnoucí Demokratická pokroková strana (DPP) zdvojnásobila…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T06:48:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/sjednoceni-nelze-zabranit-varovala-cinska-vlada-tchaj-wan.A261129_074803_zahranicni_meli",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Írán využil Muskův Starlink k útokům na americké cíle",
+      "summary": "Írán využil satelitní internetovou službu Starlink společnosti SpaceX k útokům na ozbrojené síly USA poté, co Spojené státy a Izrael na konci února zahájily údery…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T06:05:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-na-zacatku-valky-utocil-na-americke-cile-pomoci-starlinku.A261129_070510_zahranicni_meli",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Čína reagovala na volby na Tchaj-wanu. Sjednocení prý nelze zastavit",
+      "summary": "Čínská vláda v neděli uvedla, že „znovusjednocení“ s Tchaj-wanem nelze zastavit. Reagovala tak na tchajwanské místní volby, v nichž vládnoucí Demokratická pokroková strana (DPP) zdvojnásobila…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-11-29T06:48:15+01:00",
+      "url": "https://www.denik.cz/svet/cina-reagovala-na-volby-na-tchaj-wanu-sjednoceni-pry-nelze-zastavit/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Španělé volí nový parlament, premiérovi socialisté ztrácejí",
+      "summary": "Ve Španělsku se konají předčasné parlamentní volby. Do vládní koalice se může dostat některá z pravicových stran, šlo by navíc o první takový případ od…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-29T04:41:09+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spanele-si-zvoli-novy-parlament-premierovi-socialiste-ztraceji-380045",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Bez povolení ani nůž na máslo. Británie plánuje přísné opatření, které svět neviděl",
+      "summary": "Britské ministerstvo vnitra oznámilo, že připravuje licenční systém pro firmy i jednotlivce prodávající nože a další předměty s čepelí. Vztahovat se má na celý trh,…",
       "source": "Aktuálně.cz",
       "category": "svet",
-      "published_at": "2026-11-29T00:03:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/desetitisice-lidi-v-ulicich-demonstranti-ze-zeme-u-ruska-maji-o-svem-smerovani-jasno/r~aaa2907d2e5462f816cee87ec3336528/",
+      "published_at": "2026-11-29T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/bez-povoleni-ani-nuz-na-maslo-britanie-planuje-prisne-opatreni-ktere-svet-nevidel/r~aaa295b88dc9b9f66ed5896721cf4b20/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Írán na začátku války využil Starlink k útokům na síly USA, píše WP",
+      "summary": "Írán využil satelitní internetovou službu Starlink společnosti SpaceX k útokům na ozbrojené síly USA. Podle zjištění webu The Washington Post (WP) se tak mělo stát…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-29T01:30:55+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-na-zacatku-valky-vyuzil-starlink-k-utokum-na-sily-usa-pise-wp-380044",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -43,26 +153,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Juchelkův debakl. Nespokojený Babiš i tlak SPD poslali ke dnu dva zákony",
-      "summary": "Ministr práce a sociálních věcí Aleš Juchelka (ANO) v průběhu jediného týdne zařadil zpátečku u dvou svých klíčových legislativních plánů. V médiích se spekulovalo, že…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T20:00:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/juchelkuv-debakl-nespokojeny-babis-i-tlak-spd-poslali-ke-dnu-dva-zakony/r~aaa2973a04d5e3f8832cd25b1a6499d3/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Jako bojová zóna. Protesty v albánské Tiraně ze zvrhly ve vlnu násilí",
-      "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty. Ti použili vodní děla,…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T18:42:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/albanie-tirana-protivladni-demonstrace-nasilnosti-demonstrace-zraneni.A261128_191208_zahranicni_ikul",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Netanjahu nabídnul Eisenkotovi vládu jednoty, v jejímž čele se vystřídají",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -93,46 +183,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Černá Hora čelí před vstupem do EU tlaku Chorvatska kvůli klíčovému poloostrovu",
-      "summary": "Chorvatsko stupňuje diplomatický tlak na Černou Horu kvůli vleklému hraničnímu sporu. Činí tak v době, kdy se Podgorica snaží uzavřít do konce roku přístupová jednání…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T17:24:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/media-chorvatsko-zvysuje-tlak-na-cernou-horu-s-blizicim-se-vstupem-do-eu.A261124_144631_zahranicni_rtn",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Petr Fiala: Lidé neměli pocit, že rozumím jejich starostem. Trápí mě to a pracuji na sobě",
-      "summary": "Z čela ODS odešel i proto, že ve straně cítil malou ochotu jít za ním. Dnes Petr Fiala, řadový poslanec, učí v Brně a jezdí…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T17:34:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/petr-fiala-lide-nemeli-pocit-ze-rozumim-jejich-starostem-trapi-me-to-a-pracuji-na-sobe/r~aaa295624e8399b67eeeaa71fcccc0d3/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Jeden z největších útoků. Na Rusko letělo 1200 dronů, zásah dostal i uzel ropovodů",
-      "summary": "Ministerstvo obrany v Moskvě uvedlo, že ruská protivzdušná obrana při rozsáhlém ukrajinském útoku v noci zničila více než 1200 dronů. Média informují o zásazích ropných…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T16:31:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/jeden-z-nejvetsich-utoku-na-rusko-letelo-1200-dronu-zasah-dostal-i-uzel-ropovodu.A261128_144556_zahranicni_bro",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kdo chce lepší péči, může si za ni připlatit. ODS přišla s plánem pro zdravotnictví",
-      "summary": "ODS v rámci své zdravotní reformy představila „volbu pacienta“. Jde o to, že by si lidé měli možnost zaplatit péči navíc – oproti té základní…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T16:59:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/zdravotnictvi-22850dba-908b-4192-badc-0e7f1c003a00/kdo-chce-lepsi-peci-muze-si-za-ni-priplatit-ods-prisla-s-planem-pro-zdravotnictvi/r~aaa29e9b50fbe8f110763ab27b457f3f/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Demonstranti v Albánii zasypali kameny jednu z vládních budov, jsou i ranění",
       "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty, ti použili vodní děla,…",
       "source": "ČT24",
@@ -153,16 +203,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Italský parlament projednává reformu myslivosti, podle kritiků nahrává lovcům",
-      "summary": "Dolní komora italského parlamentu začíná projednávat reformu zákona o myslivosti. Ta lovce staví do role ochránců divoké zvěře i přírody, jejich činnost kvalifikuje jako součást…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-28T15:00:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/italsky-parlament-projednava-reformu-myslivosti-podle-kritiku-nahrava-lovcum-380025",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry",
       "summary": "Už v neděli se ve Španělsku konají předčasné volby a krajně pravicová strana Vox se v nich může spolehnout na podporu mladých lidí. Ti hnutí…",
       "source": "CNN Prima NEWS",
@@ -173,72 +213,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Pracujeme na podobné misi jako v Oleškách, prozradil ukrajinský ombudsman",
-      "summary": "Ukrajinský ombudsman Dmytro Lubinec České televizi řekl, že společně s ruskou ombudsmankou Janou Lantratovovou pracují na podobné humanitární misi, jako byla ta, která umožnila letos…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-28T14:13:29+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pracujeme-na-podobne-misi-jako-v-oleskach-prozradil-ukrajinsky-ombudsman-380033",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Končíte! Premiér vzpurné země posílá domů ruské pohraničníky a jede za Putinem",
-      "summary": "„Jsme vděční ruským pohraničníkům za to, že po všechny ty roky střežili naše hranice. Myslím si ale, že v nadcházejících letech budeme muset plně převzít…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T14:09:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/koncite-premier-vzpurne-zeme-posila-domu-ruske-pohranicniky-a-jede-za-putinem/r~aaa292307ea728ab8718542851a84e89/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Havlíček věří, že rozpočet nakonec schválí všichni poslanci za strany koalice",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
       "published_at": "2026-11-28T13:39:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/havlicek-veri-ze-rozpocet-nakonec-schvali-vsichni-poslanci-za-strany-koalice/2908005",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Každý prezident vyzdobil Hrad jinak. Do Pavlova sídla zamířily davy, tohle běžně nevidí",
-      "summary": "Zájemci o prohlídku běžně nepřístupných prostor Pražského hradu vytvořili v sobotu ráno frontu, která se vinula přes celé Hradčanské náměstí až k rakouskému velvyslanectví. Hrad…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-11-28T13:24:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/prazsky-hrad-otevrel-bezne-nepristupne-prostory-ocekava-tisice-navstevniku/r~aaa296578d68f1fd2635bb1fd70b2df1/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ukrajina hlásí pět mrtvých po ruských útocích, Rusko hlásí zničení více než 1200 dronů",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-11-28T08:57:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-hlasi-pet-mrtvych-po-ruskych-utocich-rusko-hlasi-zniceni-vice-nez-1200-dronu/2907965",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Reuters: Konvoj ruských lodí směřující do Libye se po potopení korvety otočil",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-11-28T08:53:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/reuters-konvoj-ruskych-lodi-smerujici-do-libye-se-po-potopeni-korvety-otocil/2907954",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ministerstvo obrany: Na české muniční iniciativě se nyní podílí devět zemí",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-11-28T07:45:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-obrany-na-ceske-municni-iniciative-se-nyni-podili-devet-zemi/2907952",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -252,7 +232,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 9,
-      "selected": 5,
+      "selected": 6,
       "free_articles_checked": 8
     },
     {
@@ -261,7 +241,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -272,7 +252,7 @@
       "feeds_total": 2,
       "status": "ok",
       "candidates": 5,
-      "selected": 5,
+      "selected": 4,
       "free_articles_checked": 5
     },
     {
@@ -281,7 +261,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 7,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,9 +281,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 6,
-      "free_articles_checked": 7
+      "candidates": 3,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "Deník",
@@ -311,9 +291,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
-      "selected": 3,
-      "free_articles_checked": 3
+      "candidates": 7,
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "iDNES.cz",
@@ -321,9 +301,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 13,
       "selected": 4,
-      "free_articles_checked": 5
+      "free_articles_checked": 4
     },
     {
       "name": "CNN Prima NEWS",
@@ -331,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 5,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -351,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,9 +341,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
-      "selected": 0,
-      "free_articles_checked": 0
+      "candidates": 1,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "Respekt",
@@ -391,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 16,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     }
