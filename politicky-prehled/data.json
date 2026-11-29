@@ -1,24 +1,264 @@
 {
-  "updated_at": "2026-11-29T08:44:04.437635+00:00",
+  "updated_at": "2026-11-29T17:48:11.747618+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Španělé volí. Poprvé od konce diktatury může být ve vládě krajní pravice",
-      "summary": "Ve Španělsku v neděli začaly předčasné volby, které oznámil levicový premiér Pedro Sánchez po rostoucí kritice své vlády zejména kvůli bytové a migrační krizi. Podle…",
+      "title": "„Člověk se u toho zahřeje.“ Pavel pomáhal zdobit vánoční strom na Hradě",
+      "summary": "Prezident Petr Pavel se připojil k pracovníkům, kteří o první adventní neděli zdobili stromek u Pražského hradu. Aby na třináct metrů vysoký strom zavěsil ozdoby,…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T17:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/prezident-petr-pavel-prazsky-hrad-zdobeni-vanocni-strom-plosina.A261129_173124_domaci_ikul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavlova kritika Zůny nadzvedla Macinku. Je to skandální, vzkázal prezidentovi",
+      "summary": "Slova prezidenta Petra Pavla, že vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice, nadzvedla…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T17:12:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/pavlova-kritika-zuny-nadzvedla-macinku-je-to-skandalni-vzkazal-prezidentovi/r~aaa29b57569fb7a55f1e88f05ea9ee95/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Netanjahu a Eisenkot se na vládě národní jednoty neshodli, píše ToI",
+      "summary": "Nedělní jednání izraelského premiéra Benjamina Netanjahua a Gadiho Eisenkota o případném vytvoření vlády národní jednoty patrně zkrachovalo, píše server The Times of Israel (ToI). Někteří…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-29T16:01:06+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/netanjahu-a-eisenkot-se-na-vlade-narodni-jednoty-neshodli-pise-toi-380055",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Mobily ovládat umějí, ale naletí i falešné reklamě. Kritické myšlení u dětí drhne",
+      "summary": "Vyrostly s telefonem v ruce, ke zprovoznění moderních zařízení nepotřebují žádný papírový návod a s novými technologiemi zacházejí často nejlépe z rodiny. Jenže dovednosti potřebné…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T15:43:27+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/skola-zaci-deti-telefon-cteni-kniha.A261126_988897_domaci_pluh",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pryč! křičeli na Sáncheze u urny. Volby ve Španělsku vrcholí",
+      "summary": "Miliony Španělů v neděli míří k předčasným parlamentním volbám, které provází větší zájem než minulé hlasování. Hlavními tématy jsou dostupnost bydlení a životní náklady. Volby…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-11-29T08:31:00+00:00",
+      "published_at": "2026-11-29T14:46:00+00:00",
       "url": "https://www.idnes.cz/zpravy/zahranicni/spanele-jdou-k-volbam-poprve-od-konce-diktatury-muze-byt-ve-vlade-krajni-pravice.A261128_121329_zahranicni_bro",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Ukrajina hlásí dva mrtvé po ruských útocích v Záporoží a Oděse",
+      "title": "Rusko zvýší dovoz paliva z ciziny. Nedostatek existuje, přiznal ministr",
+      "summary": "Rusko navýší dovoz pohonných hmot ze zahraničí, uvedl v neděli ministr energetiky Alexandr Novak. Připustil, že se země v důsledku ukrajinských útoků potýká s nedostatkem…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T14:40:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/rusko-palivo-dovoz-valka-rafinerie-ukrajina.A261129_152617_zahranicni_dtt",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zůna se ohradil proti kritice Pavla. Připomněl stav armády za jeho velení",
+      "summary": "Prezident Petr Pavel se ostře vyhranil proti obranné politice SPD a kroky ministra obrany Jaromíra Zůny označil za škodlivé a destruktivní. Ten se proti slovům…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T14:31:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/je-to-pochvala-pro-spd-reaguje-okamura-na-pavlova-slova-o-skodicim-zunovi.A261129_131612_domaci_jira",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prosecco odolává klimatickým změnám. Vinaře to ale stojí více peněz",
+      "summary": "Jedna z nejprestižnějších vinařských oblastí Itálie ukazuje, že i v době stále extrémnějšího počasí lze produkci vína udržet. Vinaři v kopcích Conegliano Valdobbiadene letos zvládli…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/prosecco-odolava-klimatickym-zmenam-vinare-to-ale-stoji-vice-penez.A261126_130522_eko-zahranicni_ven",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ševčíkovi v rozpočtu vadí schodek i více peněz na obranu. Munzar kritizuje „bobtnající výdaje“",
+      "summary": "Návrh státního rozpočtu na příští rok míří do závěrečného schvalování. Poslanci na druhém čtení přednesli téměř 150 pozměňovacích návrhů za přibližně 380 miliard korun. Podle…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:27:35+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sevcikovi-v-rozpoctu-vadi-schodek-i-vice-penez-na-obranu-munzar-kritizuje-bobtnajici-vydaje-380046",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Výroba léků se musí vrátit do Evropy. Unie schválila největší reformu za 20 let",
+      "summary": "Výpadky antibiotik, závislost na dodavatelích z Asie i rozdíly v tom, jak rychle se pacienti v jednotlivých zemích dostanou k novým lékům. Evropská unie chce…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T14:02:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/vyroba-leku-se-musi-vratit-do-evropy-unie-schvalila-nejvetsi-reformu-za-20-let/r~aaa2912de10881bb242de5b7915f8b6c/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel by nyní opět kandidoval na funkci hlavy státu, jsou naplněny jeho podmínky",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:38:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/pavel-by-nyni-opet-kandidoval-na-funkci-hlavy-statu-jsou-naplneny-jeho-podminky/2908295",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "ČT a ČRo nebudou financované ze státního rozpočtu ani novou daní, uvedla Schillerová",
+      "summary": "Česká televize a Český rozhlas nebudou financované ze státního rozpočtu a zřejmě nepůjde ani o novou daň. Systém, který má nahradit stávající model financování prostřednictvím…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/ct-a-cro-nebudou-financovane-ze-statniho-rozpoctu-ani-novou-dani-uvedla-schillerova/r~aaa2964ce55db086395fe559946d0484/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V Kongu zemřelo na ebolu více než 6000 osob, vyplývá z údajů vlády",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
-      "published_at": "2026-11-29T08:44:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-hlasi-dva-mrtve-po-ruskych-utocich-v-zaporozi-a-odese/2908218",
+      "published_at": "2026-11-29T13:24:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/v-kongu-zemrelo-na-ebolu-vice-nez-6000-osob-vyplyva-z-udaju-vlady/2908286",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zůnovo působení je pro Česko destruktivní, řekl Pavel. Ministr kritiku odmítá",
+      "summary": "Prezident Petr Pavel dnes označil působení ministra obrany Jaromíra Zůny (za SPD) v čele resortu v poslední době za destruktivní a škodící České republice. V…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:15:00+01:00",
+      "url": "https://www.denik.cz/cesko/jaromir-zuna-ministerstvo-obrany-petr-pavel-ukrajina/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezident Pavel: Zůnovo působení vnímám jako destruktivní, škodí České republice",
+      "summary": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v…",
+      "source": "CNN Prima NEWS",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:05:56+01:00",
+      "url": "https://cnn.iprima.cz/prezident-pavel-zunovo-pusobeni-vnimam-jako-destruktivni-skodi-ceske-republice-528447",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel: NATO by mělo reagovat na záměrné narušování vzdušného prostoru",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-29T13:05:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/pavel-nato-by-melo-reagovat-na-zamerne-narusovani-vzdusneho-prostoru/2908278",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezident označil působení Zůny za destruktivní, ministr kritiku odmítl",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-29T12:59:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/prezident-oznacil-pusobeni-zuny-za-destruktivni-ministr-kritiku-odmitl/2908277",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel se opřel do ministra Zůny. Škodí České republice, řekl. Okamura to vidí jako pochvalu SPD",
+      "summary": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-29T12:50:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/skodi-ceske-republice-rekl-prezident-pavel-o-pusobeni-zuny/r~aaa2923d655e5da25839527137509870/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Schillerová pravděpodobně nepodpoří opoziční návrhy k rozpočtu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-29T12:46:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/schillerova-pravdepodobne-nepodpori-opozicni-navrhy-k-rozpoctu/2908273",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zůna v čele obrany dle Pavla škodí Česku. Okamura kritiku označil za pochvalu práce SPD",
+      "summary": "Prezident Petr Pavel vnímá působení Jaromíra Zůny (za SPD) v čele ministerstva obrany v poslední době jako destruktivní a škodící České republice. Uvedl to v…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-29T11:34:47+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/pusobeni-zuny-v-cele-obrany-je-destruktivni-a-skodi-cesku-rekl-pavel-380052",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Modely nového financování veřejnoprávních médií vláda představí v lednu, řekl Šťastný",
+      "summary": "Nedělní debata se věnovala především financování veřejnoprávních médiích. Podle ministra pro sport Borise Šťastného (Motoristé) vláda představí modely nového financování médií veřejné služby v lednu.…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-29T10:30:59+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prezident-pavel-je-hostem-nedelni-debaty-380048",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Portál občana čelil pokusu o kybernetický útok. Preventivně je nepřístupný",
+      "summary": "Web státní správy Portál občana čelil v neděli ráno pokusu o kybernetický útok a je z preventivních důvodů dočasně nepřístupný. Data podle Digitální a informační…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-11-29T11:30:38+01:00",
+      "url": "https://www.denik.cz/cesko/portal-obcana-celil-pokusu-o-kyberneticky-utok-preventivne-je-nepristupny/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ruské údery si vyžádaly čtyři oběti. Kyjev zasáhl podnik v Toljatti",
+      "summary": "Ukrajinské úřady uvedly, že při ruských úderech na Záporoží a Oděsu zemřeli v noci na neděli dva lidé a další byli zraněni. Dvě oběti pak…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-29T10:07:06+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-ukrajine-po-ruskych-utocich-zemreli-dva-lide-uderum-udajne-celil-podnik-v-toljatti-380050",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Portál občana po útoku hackerů nefunguje. Data zůstala v bezpečí, uklidňuje agentura",
+      "summary": "Portál občana čelil v neděli ráno pokusu o kybernetický útok a je z preventivních důvodů nepřístupný. Data podle Digitální a informační agentury neunikla.",
+      "source": "CNN Prima NEWS",
+      "category": "domaci",
+      "published_at": "2026-11-29T10:46:02+01:00",
+      "url": "https://cnn.iprima.cz/portal-obcana-po-utoku-hackeru-nefunguje-528437",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Španělsko hlasuje v předčasných volbách. Průzkumy předpovídají vítězství opozice",
+      "summary": "Ve Španělsku se otevřely volební místnosti a začaly předčasné parlamentní volby. Hlasování, kterého se účastní miliony voličů, se soustředí především na dostupnost bydlení a rostoucí…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-29T10:01:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/spanelsko-hlasuje-v-predcasnych-volbach-podle-pruzkumu-ma-k-vitezstvi-bliz-opozice/r~aaa29a6e01fd5785391a6cd7c3e2845d/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ve Španělsku se konají předčasné parlamentní volby",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-11-29T09:45:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ve-spanelsku-se-konaji-predcasne-parlamentni-volby/2908177",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -33,52 +273,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "R5M: Ve Španělsku se konají předčasné volby. K moci mohou vynést ultrapravici | Ruský útok v Donecké a Záporožské oblasti zabil 5 lidí a dalších 10 včetně dítěte zranil",
-      "summary": "",
-      "source": "Deník N",
-      "category": "domaci",
-      "published_at": "2026-11-29T07:12:53+00:00",
-      "url": "https://denikn.cz/newsletter/2273047/ve-spanelsku-se-konaji-predcasne-volby-k-moci-mohou-vynest-ultrapravici-rusky-utok-v-donecke-a-zaporozske-oblasti-zabil-5-lidi-a-dalsich-10-vcetne-ditete-zranil/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Status města jen jako symbol. Obce o něj kvůli vyšším výdajům často nestojí",
       "summary": "V Česku je aktuálně šedesát obcí, které mají více než tři tisíce obyvatel a mohly by tedy usilovat o status města. Zájem o něj je…",
       "source": "ČT24",
       "category": "domaci",
       "published_at": "2026-11-29T07:00:00+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/status-mesta-jen-jako-symbol-obce-o-nej-kvuli-vyssim-vydajum-casto-nestoji-379986",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Španělé volí parlament, průzkumy ukazovaly na vítězství pravicové opozice",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-11-29T07:56:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/spanele-voli-parlament-pruzkumy-ukazovaly-na-vitezstvi-pravicove-opozice/2908177",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Sjednocení nelze zabránit, varovala čínská vláda Tchaj-wan po místních volbách",
-      "summary": "Čínská vláda v neděli uvedla, že „znovusjednocení“ s Tchaj-wanem nelze zastavit. Reagovala tak na tchajwanské místní volby, v nichž vládnoucí Demokratická pokroková strana (DPP) zdvojnásobila…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-29T06:48:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/sjednoceni-nelze-zabranit-varovala-cinska-vlada-tchaj-wan.A261129_074803_zahranicni_meli",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Írán využil Muskův Starlink k útokům na americké cíle",
-      "summary": "Írán využil satelitní internetovou službu Starlink společnosti SpaceX k útokům na ozbrojené síly USA poté, co Spojené státy a Izrael na konci února zahájily údery…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-29T06:05:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-na-zacatku-valky-utocil-na-americke-cile-pomoci-starlinku.A261129_070510_zahranicni_meli",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -93,132 +293,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Španělé volí nový parlament, premiérovi socialisté ztrácejí",
-      "summary": "Ve Španělsku se konají předčasné parlamentní volby. Do vládní koalice se může dostat některá z pravicových stran, šlo by navíc o první takový případ od…",
+      "title": "Španělé volí nový parlament, účast je zatím vyšší než v roce 2023",
+      "summary": "V předčasných parlamentních volbách ve Španělsku do 14:00 SEČ odhlasovalo 45,7 procenta voličů. Podle dřívějších průzkumů vládní socialisté premiéra Pedra Sáncheze zřejmě skončí těsně za…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-11-29T04:41:09+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/spanele-si-zvoli-novy-parlament-premierovi-socialiste-ztraceji-380045",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Bez povolení ani nůž na máslo. Británie plánuje přísné opatření, které svět neviděl",
-      "summary": "Britské ministerstvo vnitra oznámilo, že připravuje licenční systém pro firmy i jednotlivce prodávající nože a další předměty s čepelí. Vztahovat se má na celý trh,…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-11-29T05:30:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/bez-povoleni-ani-nuz-na-maslo-britanie-planuje-prisne-opatreni-ktere-svet-nevidel/r~aaa295b88dc9b9f66ed5896721cf4b20/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Írán na začátku války využil Starlink k útokům na síly USA, píše WP",
-      "summary": "Írán využil satelitní internetovou službu Starlink společnosti SpaceX k útokům na ozbrojené síly USA. Podle zjištění webu The Washington Post (WP) se tak mělo stát…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-29T01:30:55+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-na-zacatku-valky-vyuzil-starlink-k-utokum-na-sily-usa-pise-wp-380044",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Netanjahu nabízí Eisenkotovi premiérské křeslo na půl volebního období",
-      "summary": "Izraelský premiér Benjamin Netanjahu v sobotu nabídl Gadimu Eisenkotovi, kterého prezident pověřil sestavením nové vlády, vytvořit vládu národní jednoty, v níž by se ve funkci…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-11-28T20:52:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izrael-netanjahu-nabidl-eisenkotovi-vladu-narodni-jednoty.A261128_213057_zahranicni_ikul",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Odběr podzemní vody podraží. Vodárny zvýšené náklady promítnou do cen",
-      "summary": "Cena za odběr podzemní vody se poprvé od roku 2001 zvýší, a to ze dvou na sedm korun za metr krychlový. S vyššími náklady už…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-11-28T20:07:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/odber-podzemni-vody-podrazi-vodarny-zvysene-naklady-promitnou-do-cen-380038",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Osm západních zemí vyzvalo Palestinskou samosprávu k volbám počátkem roku 2027",
-      "summary": "Osm zemí, včetně Francie a Británie, společně vyzvalo Palestinskou samosprávu, aby uspořádala prezidentské a parlamentní volby už v prvním čtvrtletí příštího roku. Informovala o tom…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-28T19:48:31+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/osm-zapadnich-zemi-vyzvalo-palestinskou-samospravu-k-volbam-pocatkem-roku-2027-380043",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Netanjahu nabídnul Eisenkotovi vládu jednoty, v jejímž čele se vystřídají",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-11-28T19:15:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/netanjahu-nabidnul-eisenkotovi-vladu-jednoty-v-jejimz-cele-se-vystridaji/2908101",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Paradox domácích úkolů: Za chyby hrozí pětka, za neodevzdání ne",
-      "summary": "Když se ministr školství Robert Plaga nedávno na sociálních sítích vyjádřil k pravidlům hodnocení domácích úkolů, nechtěně poukázal na zajímavý paradox. Zatímco žákům, kteří úkol…",
-      "source": "Deník",
-      "category": "domaci",
-      "published_at": "2026-11-28T19:02:14+01:00",
-      "url": "https://www.denik.cz/spolecnost/domaci-ukoly/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Protivládní demonstraci v Tiraně provázely násilnosti. Jsou i ranění",
-      "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty, ti použili vodní děla,…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-11-28T18:43:40+01:00",
-      "url": "https://www.denik.cz/evropa/protivladni-demonstraci-v-tirane-provazely-nasilnosti-jsou-i-raneni/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Demonstranti v Albánii zasypali kameny jednu z vládních budov, jsou i ranění",
-      "summary": "Sobotní protivládní protest v albánském hlavním městě Tiraně provázely násilnosti. Demonstranti házeli kameny, zápalné lahve, dýmovnice a zábavní pyrotechniku na policisty, ti použili vodní děla,…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-11-28T15:53:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/demonstranti-v-albanii-zasypali-kameny-jednu-z-vladnich-budov-380035",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Evropská komise odložila zpřísnění hodnocení emisí plug-in hybridů na rok 2030",
-      "summary": "Evropská komise (EK) odložila do roku 2030 změnu způsobu výpočtu emisí některých plug-in hybridních vozů (PHEV). Úprava měla původně začít platit 29. listopadu, nově se…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-11-28T16:40:48+01:00",
-      "url": "https://www.denik.cz/evropa/evropska-komise-odlozila-zprisneni-hodnoceni-emisi-plug-in-hybridu-na-rok-2030/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Krajně pravicový Vox uhranul mladé. Španělsko čekají možná nejdůležitější volby od Francovy éry",
-      "summary": "Už v neděli se ve Španělsku konají předčasné volby a krajně pravicová strana Vox se v nich může spolehnout na podporu mladých lidí. Ti hnutí…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-11-28T15:28:09+01:00",
-      "url": "https://cnn.iprima.cz/krajne-pravicovy-vox-uhranul-mlade-spanelsko-cekaji-mozna-nejdulezitejsi-volby-od-francovy-ery-528329",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Havlíček věří, že rozpočet nakonec schválí všichni poslanci za strany koalice",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-11-28T13:39:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/havlicek-veri-ze-rozpocet-nakonec-schvali-vsichni-poslanci-za-strany-koalice/2908005",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -231,8 +311,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
-      "selected": 6,
+      "candidates": 11,
+      "selected": 7,
       "free_articles_checked": 8
     },
     {
@@ -241,7 +321,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -251,9 +331,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 5,
-      "selected": 4,
-      "free_articles_checked": 5
+      "candidates": 10,
+      "selected": 6,
+      "free_articles_checked": 8
     },
     {
       "name": "Novinky.cz",
@@ -261,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -281,9 +361,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
-      "selected": 1,
-      "free_articles_checked": 1
+      "candidates": 7,
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "Deník",
@@ -292,8 +372,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 5
+      "selected": 4,
+      "free_articles_checked": 4
     },
     {
       "name": "iDNES.cz",
@@ -301,9 +381,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
-      "selected": 4,
-      "free_articles_checked": 4
+      "candidates": 14,
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -311,9 +391,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 1,
-      "free_articles_checked": 1
+      "candidates": 10,
+      "selected": 2,
+      "free_articles_checked": 2
     },
     {
       "name": "E15",
@@ -321,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -341,8 +421,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 1,
-      "selected": 1,
+      "candidates": 3,
+      "selected": 0,
       "free_articles_checked": 1
     },
     {
@@ -361,7 +441,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 0,
+      "candidates": 1,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +451,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +461,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     }
