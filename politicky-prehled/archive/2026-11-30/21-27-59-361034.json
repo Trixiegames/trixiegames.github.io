@@ -1,0 +1,459 @@
+{
+  "updated_at": "2026-11-30T21:27:59.361034+00:00",
+  "window_hours": 24,
+  "articles": [
+    {
+      "title": "Albánií zmítá další vlna protestů, byl zraněn opoziční poslanec",
+      "summary": "Albánií zmítá další silná vlna protestů. V sobotu a neděli si Albánie připomínala dny nezávislosti a osvobození od nacistické okupace. Namísto oslav konce války ale…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-30T21:21:57+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/albanii-zmita-dalsi-vlna-protestu-byl-zranen-opozicni-poslanec-380085",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusko chystá další útoky na ukrajinské mosty a logistiku, uvedl Zelenskyj",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-11-30T21:17:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/rusko-chysta-dalsi-utoky-na-ukrajinske-mosty-a-logistiku-uvedl-zelenskyj/2908988",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Měli jsme být uklízeči, pomozte!“ prosí Filipínci v ruských uniformách. Nejde o první případ",
+      "summary": "Do Ruska odjeli za prací, místo toho skončili ve vojenském výcvikovém táboře. Skupina Filipínců nyní ve videu prosí svou vládu, aby je dostala zpět domů.…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T21:01:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/meli-jsme-byt-uklizeci-pomozte-prosi-filipinci-v-ruskych-uniformach-nejde-o-prvni-pripad/r~aaa29437a49ceeb108a14c2df47a3d46/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sarkozy neuspěl s odvoláním proti pětiletému vězení za spiknutí. Odvolá se výš",
+      "summary": "Pařížský odvolací soud v pondělí 30. listopadu potvrdil bývalému francouzskému prezidentovi Nicolasi Sarkozymu pětiletý trest vězení, když jej uznal vinným ze zločinného spolčení v souvislosti…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-11-30T20:50:16+01:00",
+      "url": "https://www.denik.cz/evropa/sarkozy-neuspel-s-odvolanim-proti-petiletemu-vezeni-za-spiknuti-odvola-se-vys/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Bůh na straně bagrů? Podle Trumpa seslal bouři, aby pomohl jeho golfovému snu",
+      "summary": "Když americký prezident Donald Trump při svých letech vrtulníkem Marine One z Bílého domu pohlédne dolů na poloostrov Hains Point, nevidí jen sto šest let…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T19:38:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/boure-golfovy-areal-washington-usa-donald-trump-prezident-buh-zasah-soudkyne-park-vystavba.A261130_175852_zahranicni_mikp",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Portál občana a veřejné správy a eDoklady zůstávají po kyberútoku dál nedostupné",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-30T20:21:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/-portal-obcana-a-verejne-spravy-a-edoklady-zustavaji-po-kyberutoku-dal-nedostupne/2908251",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Neomlouvám se za to, že se mi líbí ženy.“ Poslanec ANO vysvětluje večer se striptérkami",
+      "summary": "Proč se poslanec ANO Denis Doksanský ocitl v pražském nočním klubu s go-go tanečnicemi? Bývalý pastor v rozhovoru pro Aktuálně.cz tvrdí, že podnik navštívil poprvé…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-30T20:08:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/neomlouvam-se-za-to-ze-se-mi-libi-zeny-poslanec-ano-vysvetluje-vecer-se-stripterkami/r~aaa29975e64df8d634a9010951f00097/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vyšší důchody ve skluzu. Novela jde do sněmovny, hrozí i mimořádná schůze",
+      "summary": "Vláda spěchá s prosazením důchodové novely. Počítá s výplatou mimořádné dvoutisícové dávky každému penzistovi a taky s lednovým zvýšením důchodů u seniorů nad 80 let.…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-30T19:03:07+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyssi-duchody-ve-skluzu-novela-jde-do-snemovny-hrozi-i-mimoradna-schuze-380090",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Má odpověď na všechno“. Moskevská kina lákají na Putinův každoroční pořad",
+      "summary": "Moskevská kina před filmy promítají krátkou upoutávku propagující pořad ruského prezidenta Vladimira Putina „Přímá linka“, během něhož mu mohou občané položit otázku. Zobrazuje tři kočovníky,…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T18:52:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-putin-film-kina-propaganda.A261130_173418_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pět let vězení pro Sarkozyho, rozhodl francouzský odvolací soud",
+      "summary": "Pařížský odvolací soud v pondělí potvrdil bývalému francouzskému prezidentovi Nicolasi Sarkozymu pětiletý trest vězení v kauze zločinného spolčení. Krátce předtím jej uznal vinným ze spáchání…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T18:44:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/parizsky-odvolaci-soud-poslal-byvaleho-prezidenta-sarkozyho-na-pet-let-do-vezeni.A261130_152004_zahranicni_pluh",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Jsme ve slepé uličce, řekl Eisenkot o vládních jednáních s Netanjahuem",
+      "summary": "Jednání se stranou Likud Benjamina Netanjahua o vládě národní jednoty jsou ve slepé uličce. Uvedl to Gadi Eisenkot, kterého prezident po říjnových volbách pověřil sestavením…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T18:44:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/netanjahu-eisenkot-izrael-volby-jednani.A261130_193443_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Tajemná žena v Berlíně. Dostala se až k Zelenskému. Teď stojí před soudem za špionáž",
+      "summary": "Byla na každé důležité akci, kde se v Berlíně mluvilo o Ukrajině. Navenek kritizovala Rusko, ale podle obžaloby tajně pomáhala důstojníkovi ruské vojenské rozvědky GRU.…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T19:40:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/tajemna-zena-v-berline-dostala-se-az-k-zelenskemu-ted-stoji-pred-soudem-za-spionaz/r~aaa29b28abf3e01d9f03813ba115f5db/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Polský prezident Nawrocki vetoval návrhy zákonů o zmírnění zákazu potratů",
+      "summary": "Polský prezident Karol Nawrocki vetoval dva schválené návrhy zákonů o zmírnění takřka úplného zákazu potratů. Informovala o tom agentura Reuters s tím, že Nawrockého veto…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-30T17:52:12+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/polsky-prezident-nawrocki-vetoval-navrhy-zakonu-o-zmirneni-zakazu-potratu-380091",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel pokračuje ve „střelbě“ na Zůnu. Babiš svým postojem překvapuje",
+      "summary": "Vypadá to, že prezidentovi Petru Pavlovi skutečně došla trpělivost s tím, jak vypadá česká armáda pod velením ministra obrany za SPD Jaromíra Zůny. Pokud si…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-30T18:29:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/pavel-pokracuje-ve-strelbe-na-zunu-babis-svym-postojem-prekvapuje/r~aaa291459cf49bace705985b579b8462/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Školy se brání změnám přijímaček na střední. Deváťáci si na výsledky počkají",
+      "summary": "Nejdřív testy, teprve potom přihlášky. A to rovnou na pět škol. Velkou změnu v přihlašování na střední školy chystá ministerstvo školství, má v tom i…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-11-30T17:17:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/skoly-se-brani-zmenam-prijimacek-na-stredni-devataci-si-na-vysledky-pockaji.A261130_173755_domaci_mls",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "CIA Oswalda před atentátem na Kennedyho roky sledovala, desetiletí to tajila",
+      "summary": "Americká Ústřední zpravodajská služba (CIA) po desetiletí zatajovala informace o Leem Harveym Oswaldovi, který je považován za vraha prezidenta Johna Fitzgeralda Kennedyho. Tvrdí to nová…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T18:16:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/cia-oswalda-pred-atentatem-na-kennedyho-roky-sledovala-desetileti-to-tajila/r~aaa2922c0829e41a96cace3cd265fd03/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "CIA tajila údaje o Oswaldovi, považovaném za Kennedyho vraha",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-11-30T17:56:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/cia-tajila-udaje-o-oswaldovi-povazovanem-za-kennedyho-vraha/2908933",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Piráti chtějí jednat o připravenosti Česka na krize, koalice se neshodne",
+      "summary": "Poslanci Pirátů volají po auditu, který by pomohl odhalit, jak je Česko připraveno na krize a bezpečnostní hrozby. V rámci spuštění programu jsmeready.cz to uvedla…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-11-30T16:51:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/pirati-jsmeready-cz-cesko-pripravenost-krize.A261130_143441_domaci_mul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Merz a Meloniová nevidí dohodu o unijním rozpočtu na obzoru",
+      "summary": "Dohoda ohledně unijního rozpočtu na léta 2028 až 2034 je ještě daleko a jednání budou složitá. V pondělí se na tom shodli na tiskové konferenci…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-11-30T17:42:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/merz-a-meloniova-nevidi-dohodu-o-unijnim-rozpoctu-na-obzoru/r~aaa29d8f269c960896e423f04dae873f/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Češi se cítí bezpečně, ale mají obavy z války, vyplývá z průzkumu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-30T17:21:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/cesi-se-citi-bezpecne-ale-maji-obavy-z-valky-vyplyva-z-pruzkumu/2908911",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Předseda Senátu Vystrčil přednese letošní adventní projev v pátek 18. prosince",
+      "summary": "Předseda Senátu Miloš Vystrčil (ODS) letos přednese adventní projev v pátek 18. prosince, v den 30. výročí ustavující schůze české horní parlamentní komory. O termínu…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-11-30T17:07:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/predseda-senatu-vystrcil-prednese-letosni-adventni-projev-v-patek-18-prosince/r~aaa29c4cf52b7cfe4e5a5361987bd0f2/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sarkozy bral miliony od arabského diktátora, rozhodl soud ve Francii. Odsedět si má pět let",
+      "summary": "Pařížský odvolací soud v pondělí potvrdil bývalému francouzskému prezidentovi Nicolasi Sarkozymu pětiletý trest vězení v kauze zločinného spolčení. Krátce předtím jej uznal vinným ze spáchání…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-11-30T16:46:38+01:00",
+      "url": "https://cnn.iprima.cz/francouzsky-soud-potvrdil-sarkozymu-petilete-vezeni-kvuli-spiknuti-s-libyi-528553",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Estonsko uzavřelo hranici s Ruskem",
+      "summary": "Estonsko v pondělí uzavřelo poslední hraniční přechody s Ruskem. Uzavírka potrvá nejméně půl roku. Podle Tallinnu opatření reaguje na ruské nepřátelské aktivity, včetně sabotážních útoků…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-30T15:32:17+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/estonsko-uzavira-hranici-s-ruskem-380086",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zůna se bude v nejbližších dnech zabývat Haratkovými námitkami proti odvolání",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-30T15:53:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/zuna-se-bude-v-nejblizsich-dnech-zabyvat-haratkovymi-namitkami-proti-odvolani/2899665",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Turek dostal v exekučním řízení kvůli omluvě Hnutí Duha pokutu 30.000 Kč",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-11-30T15:31:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/turek-dostal-v-exekucnim-rizeni-kvuli-omluve-hnuti-duha-pokutu-30000-kc/2886636",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pařížský soud potvrdil trest vězení pro exprezidenta Sarkozyho",
+      "summary": "Pařížský odvolací soud potvrdil pětiletý trest vězení pro francouzského exprezidenta Nicolase Sarkozyho za podíl na zločinném spolčení. Nižší instance ho minulý rok uznala vinným z…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-11-30T14:13:49+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/parizsky-soud-potvrdil-trest-pro-exprezidenta-sarkozyho-380081",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda má nového poradce pro národní bezpečnost. Funkci dostal Jakub Landovský",
+      "summary": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda vrchního ředitele sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského. Novinářům to po zasedání řekl premiér…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-11-30T14:07:58+01:00",
+      "url": "https://www.denik.cz/cesko/jakub-landovsky-jmenovan-poradce-pro-narodni-bezpecnost/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Landovský bude novým poradcem pro národní bezpečnost, oznámil Babiš",
+      "summary": "Poradcem pro národní bezpečnost jmenovala v pondělí vláda šéfa sekce obranné politiky a strategie ministerstva obrany Jakuba Landovského, oznámil premiér Andrej Babiš (ANO). Landovský, který…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-11-30T12:31:28+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/landovsky-bude-novym-poradcem-pro-narodni-bezpecnost-pise-denik-n-380077",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Španělsko ovládla pravice. Výsledek otřese celou Evropou, shodují se analytici",
+      "summary": "Španělské parlamentní volby z 29. listopadu po osmi letech ukončily vládu socialistického premiéra Pedra Sáncheze. Povolební analýzy deníků The Guardian, El País i serveru Politico…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-11-30T12:58:04+01:00",
+      "url": "https://www.denik.cz/evropa/spanelsko-volby-vysledky-vitezstvi-krajni-pravice/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    }
+  ],
+  "unavailable_sources": [],
+  "sources": [
+    {
+      "name": "ČT24",
+      "site": "https://ct24.ceskatelevize.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 17,
+      "selected": 6,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "iROZHLAS",
+      "site": "https://www.irozhlas.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 16,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "ČTK / České noviny",
+      "site": "https://www.ceskenoviny.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 24,
+      "selected": 6,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "Novinky.cz",
+      "site": "https://www.novinky.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Seznam Zprávy",
+      "site": "https://www.seznamzpravy.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 18,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Aktuálně.cz",
+      "site": "https://zpravy.aktualne.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 7,
+      "free_articles_checked": 7
+    },
+    {
+      "name": "Deník",
+      "site": "https://www.denik.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 8,
+      "selected": 3,
+      "free_articles_checked": 4
+    },
+    {
+      "name": "iDNES.cz",
+      "site": "https://www.idnes.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 6,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "CNN Prima NEWS",
+      "site": "https://cnn.iprima.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 1,
+      "free_articles_checked": 1
+    },
+    {
+      "name": "E15",
+      "site": "https://www.e15.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 6,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Forum 24",
+      "site": "https://www.forum24.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Deník N",
+      "site": "https://denikn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Respekt",
+      "site": "https://www.respekt.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 8,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Hospodářské noviny",
+      "site": "https://hn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "TN.cz",
+      "site": "https://tn.nova.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 7,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Blesk",
+      "site": "https://www.blesk.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 0,
+      "free_articles_checked": 0
+    }
+  ]
+}
