@@ -1,10 +1,100 @@
 {
-  "updated_at": "2026-12-04T23:54:59.780189+00:00",
+  "updated_at": "2026-12-05T07:42:04.459296+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Ruské večerní údery na ukrajinská města včetně Kyjeva si vyžádaly šest mrtvých",
-      "summary": "Ruská armáda v pátek večer znovu útočila drony i balistickými střelami na ukrajinská města včetně Kyjeva, při úderech na metropoli zahynuli dva lidé a nejméně…",
+      "title": "V Hormuzském průlivu se zřítila americká F-16. Pilot je v pořádku, řekl Trump",
+      "summary": "U Hormuzského průlivu se zřítila americká stíhačka F-16. Pilot je v pořádku, uvedli v noci americký prezident Donald Trump a regionální velitelství amerických sil (CENTCOM).…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-05T07:39:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/blizky-vychod-zritila-stihacka-pilot-je-v-poradku-trump-usa.A261205_070714_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: V ruském jaderném centru došlo k výbuchu | Babiš po jednání s prezidentem zkritizoval Zůnu | Fond audiovize zastavil příjem žádostí o filmové pobídky na neurčito",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-05T07:18:27+00:00",
+      "url": "https://denikn.cz/newsletter/2280144/v-ruskem-jadernem-centru-doslo-k-vybuchu-babis-po-jednani-s-prezidentem-zkritizoval-zunu-fond-audiovize-zastavil-prijem-zadosti-o-filmove-pobidky-na-neurcito/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Poprvé od strůjce holocaustu. Izrael se chystá na první popravu od Eichmanna",
+      "summary": "Izraelští vojenští prokurátoři chtějí poprvé využít nový zákon, který umožňuje odsoudit Palestince k trestu smrti oběšením. Pokud soud trest potvrdí a rozsudek bude vykonán, půjde…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-05T08:15:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/moralni-reakce-nebo-posveceni-smrti-izrael-chysta-prvni-popravu-od-eichmanna/r~aaa293adb7e48c2facbfc46ce4c4d624/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Bílý dům má mluvčího, Trump vybral Waltze. Předchůdkyně byla terčem vtipů",
+      "summary": "Americký velvyslanec při OSN Mike Waltz se od ledna stane novým tiskovým mluvčím Bílého domu. Oznámil to v sobotu americký prezident Donald Trump na své…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-05T06:33:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-tiskovy-mluvci-bileho-domu-americky-velvyslanec-osn-waltz.A261205_073346_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump reaguje na spory kolem letiště. Les v Kalifornii pojmenoval po Johnu Waynovi",
+      "summary": "Americký prezident Donald Trump v pátek podepsal exekutivní příkaz, kterým pojmenoval les v Kalifornii po herci Johnu Waynovi. Učinil tak poté, co podrobil kritice rozhodnutí…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-05T07:17:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-reaguje-na-spory-kolem-letiste-les-v-kalifornii-pojmenoval-po-johnu-waynovi/r~aaa2963656ea51f259b233bb30f9661f/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ministr dopravy uvažuje o automatických pokutách",
+      "summary": "Ministr dopravy Ivan Bednárik (za SPD) chce automatické pokuty za jízdu po dálnici bez platné známky. Podkladem mají být záznamy z kamer policie či celníků,…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-05T06:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ministr-dopravy-uvazuje-o-automatickych-pokutach-380208",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zelenskyj odhalil plán na „balíček vítězství”. Moskva by dostala na výběr",
+      "summary": "Ukrajinský prezident Volodymyr Zelenskyj prozradil, že na začátku druhého funkčního období Donalda Trumpa – tedy již téměř před dvěma lety – navrhl americkému prezidentovi plán,…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-05T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/zelenskyj-odhalil-plan-na-balicek-vitezstvi-moskva-by-dostala-na-vyber/r~aaa2996d54d5987a745bee2028340bf2/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump nařídil pojmenovat les v Kalifornii po herci Johnu Waynovi",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-05T04:29:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/trump-naridil-pojmenovat-les-v-kalifornii-po-herci-johnu-waynovi/2911124",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Na Blízkém východě se zřítila americká stíhačka, pilot je v pořádku",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-05T02:02:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/na-blizkem-vychode-se-zritila-americka-stihacka-pilot-je-v-poradku/2911121",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ruské večerní údery na ukrajinská města včetně Kyjeva zabily šest lidí",
+      "summary": "Ruská armáda v pátek večer a v noci na sobotu znovu zaútočila na Kyjev drony a balistickými střelami. Podle vojenské správy hlavního města zahynuli při…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-04T22:09:39+00:00",
@@ -63,26 +153,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "„Naprostý ničema.“ Trump se obul do bývalého poradce, kterého soud posílá do vězení",
-      "summary": "Americký soud v pátek uložil bývalému poradci prezidenta Donalda Trumpa Johnu Boltonovi trest šesti měsíců vězení za nezákonné nakládání s tajnými dokumenty, uvedly agentury. Bývalý…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-04T20:38:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/naprosty-nicema-trump-se-obul-do-byvaleho-poradce-ktereho-soud-posila-do-vezeni/r~aaa29842ec3ca946afbdd69ae7309192/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Francie vyhostila švédského akademika kvůli jeho výrokům o Hamásu",
-      "summary": "Francie do Švédska deportovala propalestinského ekologického akademika Andrease Malma, jenž napsal knihu o vyhození ropovodu do vzduchu a čelil kritice kvůli výrokům o útoku palestinského…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-04T19:24:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/francie-svedsko-izrael-palestina-ekologie-7-rijen-malm-hamas-ekologie.A261204_193625_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Bývalý Trumpův poradce Bolton byl odsouzen k šesti měsícům vězení",
       "summary": "Americký soud v pátek uložil bývalému poradci prezidenta Donalda Trumpa Johnu Boltonovi trest šest měsíců vězení za nezákonné nakládání s tajnými dokumenty, uvedly agentury. Bývalý…",
       "source": "Deník",
@@ -93,62 +163,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Registr problémových fanoušků nabral skluz. Ministr prozradil, odkdy by mohl fungovat",
-      "summary": "Záběry fanoušků Slavie, kteří v květnu při derby se Spartou vtrhli na hřiště, obletěly svět. Ihned poté začala veřejnost volat po větším bezpečí na stadionech.…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-04T19:57:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/registr-problemovych-fanousku-nabral-skluz-ministr-prozradil-odkdy-by-mohl-fungovat/r~aaa2993d0cd27ed0db9ad42a28095c03/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Příští předsedkyní Světového ekonomického fóra bude Lagardeová",
-      "summary": "Prezidentka Evropské centrální banky (ECB) Christine Lagardeová byla dnes jednomyslně zvolena příští předsedkyní Světového ekonomického fóra (WEF). O hlasování správní rady organizace informovala na webu.",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-04T18:57:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/sefka-ecb-lagardeova-byla-zvolena-pristi-predsedkyni-svetoveho-ekonomickeho-fora.A261204_195508_eko-zahranicni_remy",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Sněmovna zpřísnila pravidla pro ukrajinské uprchlíky. Zkrátí zvýšenou dávku",
       "summary": "Uprchlíci z Ukrajiny budou dostávat vyšší humanitární dávku kratší dobu a o dočasnou ochranu přijdou, pokud stráví víc než měsíc mimo schengenský prostor. Poslanci v…",
       "source": "Deník",
       "category": "domaci",
       "published_at": "2026-12-04T19:00:00+01:00",
       "url": "https://www.denik.cz/cesko/lex-ukrajina-zprisneni-pravidel-pro-uprchliky/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rusové mají do Evropy otevřené dveře. Laxním přístupem šokují tři země",
-      "summary": "Zatímco evropské vlády varují před ruskou hybridní válkou a snaží se omezit možnosti Moskvy ohrožovat jejich bezpečnost, statisíce Rusů dál dostávají víza do schengenského prostoru.…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-04T18:59:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/rusove-maji-do-evropy-otevrene-dvere-laxnim-pristupem-sokuji-tri-zeme/r~aaa29c9407a890b90762569732793dc0/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Je jen otázkou času, kdy ruské rakety zasáhnou i Česko, naznačil prezident Pavel",
-      "summary": "Prezident Petr Pavel v pátečních telefonátech s předsedkyní Evropské komise Ursulou von der Leyenovou a polským premiérem Donaldem Tuskem odsoudil hybridní útoky na území evropských…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-04T17:34:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/cesko-prezident-petr-pavel-evropa-polsko.A261204_180159_domaci_pluh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Do stavu armády se po Pavlovi pustil i Řehka. Výroky podle něj mají faktickou oporu",
-      "summary": "Bývalý náčelník generálního štábu Armády ČR a nově zvolený senátor za hnutí STAN Karel Řehka souhlasí s výroky prezidenta Petra Pavla o stavu armády. Faktickou…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-04T18:25:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/do-stavu-armady-se-po-pavlovi-pustil-i-rehka-maji-podle-nej-faktickou-oporu/r~aaa29f2b4470b205eac410a2d50f3e50/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -173,52 +193,22 @@
       "importance_kind": "pending"
     },
     {
+      "title": "Řehka souhlasí s výroky Pavla o stavu armády, mají podle něj faktickou oporu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-04T17:57:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/rehka-souhlasi-s-vyroky-pavla-o-stavu-armady-maji-podle-nej-faktickou-oporu/2910968",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
       "title": "Eisenkot během několika dnů představí novou vládu, může být i menšinová",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-04T17:35:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/eisenkot-behem-nekolika-dnu-predstavi-novou-vladu-muze-byt-i-mensinova/2909294",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Politolog: Babiš se přístupem ke sporu Pavla a Zůny snaží odložit problém",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-04T17:17:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/politolog-babis-se-pristupem-ke-sporu-pavla-a-zuny-snazi-odlozit-problem/2910947",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Změna vedení je namístě.“ Klempíř odvolal ředitelku Národního institutu pro kulturu",
-      "summary": "Ministr kultury Oto Klempíř (za Motoristy) v pátek odvolal ředitelku Národního institutu pro kulturu Kateřinu Churtajevu. Ta to potvrdila. Podle Klempíře je namístě změna vedení.…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-04T16:25:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/zmena-vedeni-je-namiste-klempir-odvolal-reditelku-narodniho-institutu-pro-kulturu/r~aaa29a909dbd57ab4152da481804ae7c/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Netanjahu učinil ústupky a poprvé připustil vznik komise vyšetřující útok Hamásu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-04T16:23:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/netanjahu-ucinil-ustupky-a-poprve-pripustil-vznik-komise-vysetrujici-utok-hamasu/2910931",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Spojené státy pozvaly Putina na summit G20. Místo ruského prezidenta dorazí Lavrov",
-      "summary": "Americký prezident Donald Trump neočekává účast svého ruského protějšku Vladimira Putina na prosincovém summitu skupiny G20 v Miami. Rusko zastoupí vysoce postavený představitel, řekl v…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-04T16:15:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/spojene-staty-pozvaly-putina-na-summit-g20-rusky-prezident-ale-nejspis-nedorazi/r~aaa292f169b23ac71b3b30a40a34c7a8/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -241,26 +231,6 @@
       "url": "https://www.respekt.cz/informacni-servis/babis-zuna-musi-travit-vic-casu-rizenim-resortu-nez-cestami-do-zahranici-2026-12-04-13-25",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Rusko se vrátilo k imperiálnímu myšlení, řekl ČT eurokomisař Kubilius",
-      "summary": "Rusko je největší hrozbou, Ukrajina brání celou Evropskou unii a to řídí naše uvažování, řekl eurokomisař pro obranu Andrius Kubilius v rozhovoru se zpravodajkou ČT…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-04T10:39:07+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-se-vratilo-k-imperialnimu-mysleni-rekl-ct-eurokomisar-kubilius-380202",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "R5M: Policie zasahovala u podnikatele Rittiga | Pavel zintenzivnil útok na ministra obrany Zůnu | Soud nechal podezřelé z požáru v Pardubicích ve vazbě",
-      "summary": "https://denikn.cz/newsletter/2278671/policie-zasahovala-u-podnikatele-rittiga-pavel-zintenzivnil-utok-na-ministra-obrany-zunu-soud-nechal-podezrele-z-pozaru-v-pardubicich-ve-vazbe/?ref=mpm",
-      "source": "Deník N",
-      "category": "domaci",
-      "published_at": "2026-12-04T06:06:34+00:00",
-      "url": "https://denikn.cz/newsletter/2278671/policie-zasahovala-u-podnikatele-rittiga-pavel-zintenzivnil-utok-na-ministra-obrany-zunu-soud-nechal-podezrele-z-pozaru-v-pardubicich-ve-vazbe/?ref=mpm",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -273,7 +243,7 @@
       "status": "ok",
       "candidates": 14,
       "selected": 3,
-      "free_articles_checked": 4
+      "free_articles_checked": 5
     },
     {
       "name": "iROZHLAS",
@@ -281,7 +251,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 23,
+      "candidates": 20,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -292,8 +262,8 @@
       "feeds_total": 2,
       "status": "ok",
       "candidates": 22,
-      "selected": 3,
-      "free_articles_checked": 8
+      "selected": 4,
+      "free_articles_checked": 7
     },
     {
       "name": "Novinky.cz",
@@ -301,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 19,
+      "candidates": 17,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,9 +291,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 7,
-      "free_articles_checked": 7
+      "candidates": 6,
+      "selected": 4,
+      "free_articles_checked": 5
     },
     {
       "name": "Deník",
@@ -333,7 +303,7 @@
       "status": "ok",
       "candidates": 8,
       "selected": 5,
-      "free_articles_checked": 7
+      "free_articles_checked": 6
     },
     {
       "name": "iDNES.cz",
@@ -341,8 +311,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
-      "selected": 5,
+      "candidates": 13,
+      "selected": 4,
       "free_articles_checked": 7
     },
     {
@@ -351,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 9,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -361,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 2,
+      "candidates": 1,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 8,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -391,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 6,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -401,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 1,
+      "candidates": 0,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -411,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
