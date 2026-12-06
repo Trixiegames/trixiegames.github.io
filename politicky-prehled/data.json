@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-05T23:15:47.160419+00:00",
+  "updated_at": "2026-12-06T03:58:37.106138+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "OpenAI a Anthropic zrychlí zavádění pojistek před zneužitím svých systémů AI",
+      "summary": "Americké společnosti OpenAI a Anthropic ve společném prohlášení uvedly, že urychlují zavádění ochranných opatření na svých komerčně dostupných a interních modelech umělé inteligence (AI), aby…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-05T23:54:07+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/openai-a-anthropic-zrychli-zavadeni-pojistek-pred-zneuzitim-svych-systemu-ai-380237",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "První vojenská poprava v USA od roku 1961. Vraha zastřelili tam, kde sám zabíjel",
       "summary": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu 13 lidí na téže texaské…",
@@ -283,16 +293,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Ozbrojenci, kteří v Pákistánu zajali dvacet lidí a osm zabili, jsou dle vlády mrtví",
-      "summary": "Všichni útočníci, kteří v pákistánské provincii Balúčistán zajali dvacet rukojmích a osm z nich zabili, jsou po smrti, uvedly v sobotu v podvečer SELČ dle…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-05T08:50:06+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ozbrojenci-v-pakistanu-zajali-dve-desitky-lidi-vcetne-australanu-je-osm-mrtvych-380220",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Při útoku v Pákistánu zemřelo osm lidí, armáda ozbrojence později „zneškodnila“",
       "summary": "Ozbrojenci v pákistánské provincii Balúčistán zajali dvě desítky lidí, včetně nejméně dvou Australanů. Osm lidí zemřelo. Uvedli to v sobotu pákistánští představitelé a australské úřady.…",
       "source": "Aktuálně.cz",
@@ -341,7 +341,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 10,
       "selected": 5,
       "free_articles_checked": 8
     },
