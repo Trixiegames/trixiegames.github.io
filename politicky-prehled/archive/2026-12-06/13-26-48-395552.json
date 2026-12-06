@@ -1,0 +1,439 @@
+{
+  "updated_at": "2026-12-06T13:26:48.395552+00:00",
+  "window_hours": 24,
+  "articles": [
+    {
+      "title": "Okamura by v žádném případě nesouhlasil s výměnou Zůny na postu ministra",
+      "summary": "Předseda SPD Tomio Okamura by v žádném případě nesouhlasil s výměnou Jaromíra Zůny (za SPD) na postu ministra obrany. Pro krok nevidí důvod. Volič SPD…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-06T13:11:10+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/okamura-by-v-zadnem-pripade-nesouhlasil-s-vymenou-zuny-na-postu-ministra-380244",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kdo je největší Čech? Havel skončil druhý, prezident Pavel se dělí o místo s Cimrmanem",
+      "summary": "Češi dostali jednoduchou otázku a žádnou nabídku jmen. Nejčastěji sáhli po prvním československém prezidentovi Tomáši Garriguu Masarykovi. Za ním se seřadili Václav Havel a Karel…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T14:00:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/kdo-je-nejvetsi-cech-havel-skoncil-druhy-prezident-pavel-se-deli-o-misto-s-cimrmanem/r~aaa2932ed9bec541402c88caff9580ee/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "ANO by podle průzkumu vyhrálo volby, vládní Motoristé by ale ze Sněmovny vypadli",
+      "summary": "Sněmovní volby by v listopadu vyhrálo vládní hnutí ANO se ziskem 31,6 procenta hlasů. S odstupem následují opoziční hnutí STAN s podporou 17,2 procenta a…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T13:59:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/ano-by-podle-pruzkumu-vyhralo-volby-vladni-motoriste-by-ale-ze-snemovny-vypadli/r~aaa2906a97a019fd45a251ad9a8ffd56/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kulturní organizace chtějí návrat Churtajevy do čela institutu a odchod Klempíře",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-06T13:53:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/kulturni-organizace-chteji-navrat-churtajevy-do-cela-institutu-a-odchod-klempire/2911551",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Stát zváží zákaz prodeje kratomu. Regulovaný prodej nefunguje, řekl Vojtěch",
+      "summary": "Stát zváží zákaz prodeje kratomu. V nedělní debatě České televize to řekl ministr zdravotnictví Adam Vojtěch (ANO). Osobně je pro přesunutí kratomu na seznam psychoaktivních…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-06T13:40:21+01:00",
+      "url": "https://www.denik.cz/cesko/stat-zvazi-zakaz-prodeje-kratomu-regulovany-prodej-nefunguje-rekl-vojtech/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sánchez slíbil hladké předání moci ve Španělsku. Země podle něj pokročila",
+      "summary": "Končící španělský premiér Pedro Sánchez uvedl, že zajistí příkladné předání moci nové vládě, kterou zřejmě povedou pravicové strany. Sánchez to řekl v den výročí schválení…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-06T13:31:04+01:00",
+      "url": "https://www.denik.cz/evropa/sanchez-slibil-hladke-predani-moci-spanelsko-vlada/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vojtěch chce omezit noční prodej alkoholu. Z obchodů by mohl zmizet i kratom",
+      "summary": "Ministr zdravotnictví Adam Vojtěch (ANO) v příštích týdnech představí návrh na regulaci nočního prodeje alkoholu v obchodech. O jeho případném zavedení by rozhodovaly obce, kterým…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T13:31:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/vecerky-a-pumpy-bez-alkoholu-v-noci-vojtech-chysta-zakon-rozhodnou-obce/r~aaa297634efcd2117208598a57af6c21/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vojtěch chce obcím umožnit zakázat noční prodej alkoholu. O osudu kratomu mlží",
+      "summary": "Ministr zdravotnictví Adam Vojtěch v Nedělní debatě České televize prohlásil, že v dohledné době představí návrh na regulaci nočního prodeje alkoholu v obchodech. „Zákon už…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T12:09:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/nedelni-debata-vojtech-sebelova-ano-stan-kubek-zdravotnictvi.A261206_115951_domaci_lupr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Jak Rusko převychovává ukrajinské děti? Nová jména, pas, povinný vojenský výcvik",
+      "summary": "Od začátku invaze v roce 2022 odvezly ruské úřady z Ukrajiny desítky tisíc dětí. Výzkumný tým americké Yaleovy univerzity zdokumentoval přes 38 tisíc případů přesunu…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-06T13:00:00+01:00",
+      "url": "https://www.denik.cz/evropa/jak-rusko-prevychovava-ukrajinske-deti-nova-jmena-pas-povinny-vojensky-vycvik/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Írán nebude mít do konce měsíce žádné příjmy z ropy, tvrdí šéf CIA Ratcliffe",
+      "summary": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl v sobotu dle stanice NBC News ředitel americké Ústřední zpravodajské služby (CIA) John Ratcliffe.…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-06T11:52:10+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-nebude-mit-do-konce-mesice-zadne-prijmy-z-ropy-tvrdi-sef-cia-ratcliffe-380243",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kvóty na cizince snižují Čechům mzdy, míní Okamura. Zůny v čele obrany se nevzdá",
+      "summary": "Šéf SPD Tomio Okamura vyloučil výměnu ministra obrany Jaromíra Zůny a prohlásil, že Česko nebude ručit za evropskou půjčku Ukrajině. Zkritizoval i vyšší kvóty pro…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T11:50:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/debata-nacher-kuka-okamura-zuna.A261206_104401_domaci_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Okamura se za Zůnu postavil. Výměnu ministra obrany v žádném případě nepřipustí",
+      "summary": "Předseda SPD Tomio Okamura by v žádném případě nesouhlasil s výměnou Jaromíra Zůny (za SPD) na postu ministra obrany. Pro výměnu nevidí důvod. Volič SPD…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T12:44:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/okamura-se-za-zunu-postavil-vymenu-ministra-obrany-v-zadnem-pripade-nepripusti/r~aaa294bc275fc3667289e0b9bf2b3939/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vojtěch chystá návrh na regulaci času prodeje alkoholu v obchodech",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-06T12:35:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/vojtech-chysta-navrh-na-regulaci-casu-prodeje-alkoholu-v-obchodech/2911521",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump rozdává milosti. Udělil ji i významné jazzové zpěvačce odsouzené v roce 1947",
+      "summary": "Americký prezident Donald Trump udělil milost zesnulé jazzové zpěvačce Billie Holidayové, která byla v roce 1947 odsouzena za držení drog. Stalo se tak takřka 70…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T11:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-omilostnil-zesnulou-jazzovou-zpevacku-billie-holidayovou.A261206_110738_zahranicni_lupr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Odpovědí na temnotu je světlo.“ Tisíce lidí uctily na Bondi Beach oběti masakru",
+      "summary": "Tisíce lidí zaplnily v neděli pláž Bondi Beach v australském Sydney, aby uctily oběti loňského teroristického útoku na oslavu židovského svátku chanuka. Střelba si vyžádala…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T11:36:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/odpovedi-na-temnotu-je-svetlo-tisice-lidi-uctily-na-bondi-beach-obeti-masakru/r~aaa29fe028e737cd2dbec5d7a0ddcdf4/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vojtěch chce regulovat noční prodej alkoholu v obchodech. Dle Šebelové je to funkční",
+      "summary": "Ministr zdravotnictví Adam Vojtěch (ANO) v příštích týdnech představí návrh na regulaci nočního prodeje alkoholu v obchodech. Řekl to v Nedělní debatě na ČT. Zavádět…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-06T10:30:41+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nedelni-debata-o-situaci-ve-zdravotnictvi-380241",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "ANO stále vládne před Starosty a ODS. Do Sněmovny by šli lidovci, Motoristé ne",
+      "summary": "Hnutí ANO si udržuje dominantní náskok s podporou přesahující 31 procent, zjistil volební model agentury STEM pro CNN Prima NEWS. Druhé místo v něm obsadili…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-06T10:29:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/lidovci-pruzkum-ano-preference-stem-listopad-babis-grolich.A261206_110953_domaci_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump zmátl veřejnost. Mluvil o nutnosti vyhrát volby, které už proběhly",
+      "summary": "Americký prezident Donald Trump vyvolal rozruch poté, co varoval, že pokud republikáni nevyhrají volby konané 3. listopadu, lidé přijdou o svou zemi. Americké midterms však…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T10:17:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/donald-trump-volby-do-kongresu-usa-iran-venezuela-prohlaseni.A261206_111741_zahranicni_onbu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Izrael zabil v Gaze náčelníka vojenského křídla Hamásu, oznámila armáda",
+      "summary": "Izraelská armáda v neděli ráno uvedla, že při nočním úderu provedeném spolu s tajnou službou Šin Bet v Pásmu Gazy zabila náčelníka vojenského křídla palestinské…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T09:58:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/izrael-v-gaze-uderil-na-vojenskeho-sefa-hamasu-velitel-mrtev.A261206_072723_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Hlavice 220 kilo, dosah 110 kilometrů. Ukrajina dokončila a otestovala vlastní HIMARS",
+      "summary": "Jde o domácí alternativu ke slavným americkým raketometům HIMARS. Ukrajinský systém Vilcha-M má dosah až 110 kilometrů a úspěšně dokončil vojskové zkoušky. Vývoj vlastních raketových…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T10:00:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/hlavice-220-kilo-dosah-110-kilometru-ukrajina-dokoncila-a-otestovala-vlastni-himars/r~aaa290f29b8a3eb7770a4a1df8dc4639/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš přiletěl do Vietnamu, přivezl zástupce desítek českých firem",
+      "summary": "Český premiér Andrej Babiš v neděli přiletěl na třídenní návštěvu Vietnamu, věnovanou zejména rozšíření možností spolupráce českých firem v této stomilionové východoasijské zemi. Babiše doprovází…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-06T09:50:29+01:00",
+      "url": "https://www.denik.cz/svet/babis-priletel-do-vietnamu-privezl-zastupce-desitek-ceskych-firem/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pokud nyní prohraju, už na prezidentku kandidovat nebudu, řekla Le Penová",
+      "summary": "Vůdkyně francouzské krajně pravicové strany Národní sdružení Marine Le Penová nebude znovu kandidovat na prezidentku, pokud ve volbách v roce 2027 prohraje. Řekla to v…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T08:32:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/le-penova-narodni-sdruzeni-francie-macron-meloni-lci.A261206_090455_zahranicni_onbu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: Rusko zasáhlo na Ukrajině desítky míst | Novináři se u soudu brání proti zabavení telefonů | Zůna: Čeští vojenští policisté už nebudou vyšetřovat ruské válečné zločiny",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-06T07:01:56+00:00",
+      "url": "https://denikn.cz/newsletter/2280758/rusko-zasahlo-na-ukrajine-desitky-mist-novinari-se-u-soudu-brani-proti-zabaveni-telefonu-zuna-cesti-vojensti-policiste-uz-nebudou-vysetrovat-ruske-valecne-zlociny/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Izrael potvrdil smrt šéfa ozbrojenců Hamásu. Zemřel při nočním úderu v Gaze",
+      "summary": "Izraelská armáda v neděli ráno uvedla, že při nočním úderu provedeném spolu s tajnou službou Šin Bet v Pásmu Gazy zabila náčelníka vojenského křídla palestinské…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-06T07:58:38+01:00",
+      "url": "https://www.denik.cz/svet/izrael-gaza-utok-smrt-velitel-hamas-nafiz-sabih/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Příznivci venezuelské vlády napadli konvoj Machadové. Rodríguezová vyzvala ke klidu",
+      "summary": "Prozatímní venezuelská prezidentka Delcy Rodríguezová vyzvala k ukončení politického násilí poté, co příznivci vlády v sobotu napadli konvoj opoziční političky a nositelky Nobelovy ceny za…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-06T03:52:33+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/priznivci-venezuelske-vlady-napadli-konvoj-machadove-rodriguezova-vyzvala-ke-klidu-380239",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "OpenAI a Anthropic zrychlí zavádění pojistek před zneužitím svých systémů AI",
+      "summary": "Americké společnosti OpenAI a Anthropic ve společném prohlášení uvedly, že urychlují zavádění ochranných opatření na svých komerčně dostupných a interních modelech umělé inteligence (AI), aby…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-05T23:54:07+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/openai-a-anthropic-zrychli-zavadeni-pojistek-pred-zneuzitim-svych-systemu-ai-380237",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V USA popravili bývalého vojáka odsouzeného za vraždu 13 lidí",
+      "summary": "Na vojenské základně Fort Hood popravčí četa zastřelila bývalého majora americké armády Nidala Hasana, odsouzeného k trestu smrti za vraždu třinácti lidí na téže texaské…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-05T19:33:06+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-usa-popravili-byvaleho-vojaka-odsouzeneho-za-vrazdu-13-lidi-380235",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    }
+  ],
+  "unavailable_sources": [],
+  "sources": [
+    {
+      "name": "ČT24",
+      "site": "https://ct24.ceskatelevize.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 6,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "iROZHLAS",
+      "site": "https://www.irozhlas.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 14,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "ČTK / České noviny",
+      "site": "https://www.ceskenoviny.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 2,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "Novinky.cz",
+      "site": "https://www.novinky.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Seznam Zprávy",
+      "site": "https://www.seznamzpravy.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Aktuálně.cz",
+      "site": "https://zpravy.aktualne.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 6,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "Deník",
+      "site": "https://www.denik.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 15,
+      "selected": 5,
+      "free_articles_checked": 7
+    },
+    {
+      "name": "iDNES.cz",
+      "site": "https://www.idnes.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 14,
+      "selected": 7,
+      "free_articles_checked": 7
+    },
+    {
+      "name": "CNN Prima NEWS",
+      "site": "https://cnn.iprima.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "E15",
+      "site": "https://www.e15.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 4,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Forum 24",
+      "site": "https://www.forum24.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 15,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Deník N",
+      "site": "https://denikn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 1,
+      "selected": 1,
+      "free_articles_checked": 1
+    },
+    {
+      "name": "Respekt",
+      "site": "https://www.respekt.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Hospodářské noviny",
+      "site": "https://hn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "TN.cz",
+      "site": "https://tn.nova.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Blesk",
+      "site": "https://www.blesk.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    }
+  ]
+}
