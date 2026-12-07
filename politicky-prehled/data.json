@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:51:45.639156+00:00",
+  "updated_at": "2026-12-07T03:28:31.336788+00:00",
   "window_hours": 24,
   "articles": [
     {
@@ -9,6 +9,16 @@
       "category": "svet",
       "published_at": "2026-12-06T22:40:00+01:00",
       "url": "https://zpravy.aktualne.cz/zahranici/tajemny-americky-stroj-letel-na-otocku-do-moskvy-spekuluje-se-o-duvodu/r~aaa2999c17c6ee96580216a79aeff978/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina stabilizovala frontu a ústupky Rusku nejsou na místě, tvrdí Drapatyj",
+      "summary": "Ukrajinské armádě se podle hlavního velitele Mychajla Drapatyje podařilo stabilizovat frontovou linii a snížit vlastní ztráty o čtvrtinu. Generál proto nevidí důvod k územním ústupkům…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-06T21:33:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-stabilizovala-frontu-ustupky-nebudou-rusko.A261206_220943_zahranicni_balu",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -89,26 +99,6 @@
       "category": "domaci",
       "published_at": "2026-12-06T19:04:20+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babisova-vlada-uraduje-bezmala-rok-personalni-zmeny-premier-nechysta-380254",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Bar Moskva, kokosová vodka. Zbytky wagnerovců ovládly středoafrické Bangui",
-      "summary": "V baru Moskva, který ve středoafrické metropoli Bangui provozují Rusové, se schází místní mládež a s pivem či vodkou v ruce sleduje fotbalový zápas. Na…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-06T18:29:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/bar-moskva-kokosova-vodka-zbytky-wagnerovcu-ovladly-stredoafricke-bangui.A261204_093601_zahranicni_bro",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Babiš navštívil v Hanoji známou železniční uličku. Kvůli němu v ní nejezdily vlaky",
-      "summary": "Od našich zpravodajů ve Vietnamu – O tom, že návštěva premiéra Andreje Babiše (ANO) je ve Vietnamu významnou, už není pochyb. Vedle toho, že v…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-06T17:21:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/babis-hanoj-zastavene-vlaky-zazitek-ve-slavne-ulicce.A261206_172100_domaci_balu",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -243,32 +233,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Jak Rusko převychovává ukrajinské děti? Nová jména, pas, povinný vojenský výcvik",
-      "summary": "Od začátku invaze v roce 2022 odvezly ruské úřady z Ukrajiny desítky tisíc dětí. Výzkumný tým americké Yaleovy univerzity zdokumentoval přes 38 tisíc případů přesunu…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-06T13:00:00+01:00",
-      "url": "https://www.denik.cz/evropa/jak-rusko-prevychovava-ukrajinske-deti-nova-jmena-pas-povinny-vojensky-vycvik/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Írán nebude mít do konce měsíce žádné příjmy z ropy, tvrdí šéf CIA Ratcliffe",
       "summary": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl v sobotu dle stanice NBC News ředitel americké Ústřední zpravodajské služby (CIA) John Ratcliffe.…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-06T11:52:10+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-nebude-mit-do-konce-mesice-zadne-prijmy-z-ropy-tvrdi-sef-cia-ratcliffe-380243",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Kultura se nedělá v Nostickém paláci.“ Ochotníci se pustili do Klempíře kvůli odvolání Churtajevy",
-      "summary": "Volné sdružení východočeských divadelníků nesouhlasí s pátečním odvoláním Kateřiny Churtajevy z funkce ředitelky Národního institutu pro kulturu. V prohlášení kritizuje politické zásahy do vedení kulturních…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-06T11:10:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/kultura-se-nedela-v-nostickem-palaci-ochotnici-se-pustili-do-klempire-kvuli-odvolani-churtajevy/r~aaa299763c427d855498b7eb5f8dd157/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -321,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 19,
+      "candidates": 18,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -341,9 +311,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 6,
-      "free_articles_checked": 8
+      "candidates": 7,
+      "selected": 5,
+      "free_articles_checked": 7
     },
     {
       "name": "Deník",
@@ -351,9 +321,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 13,
+      "selected": 4,
+      "free_articles_checked": 4
     },
     {
       "name": "iDNES.cz",
@@ -361,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 15,
+      "selected": 4,
+      "free_articles_checked": 5
     },
     {
       "name": "CNN Prima NEWS",
@@ -431,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
