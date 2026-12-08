@@ -1,34 +1,194 @@
 {
-  "updated_at": "2026-12-07T15:15:38.882153+00:00",
+  "updated_at": "2026-12-08T04:25:43.146236+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Klempíř odvolal ředitele Památníku Lidice Stehlíka. Vadila mu slova o vlastizradě",
-      "summary": "Ministr kultury Oto Klempíř (za Motoristy) rozhodl o odvolání Eduarda Stehlíka z funkce ředitele Památníku Lidice, státní příspěvkové organizace ministerstva. Důvodem odvolání je podle úřadu…",
-      "source": "iDNES.cz",
+      "title": "Česko neuspělo ve Štrasburku ve dvou případech týkajících se práv Romů",
+      "summary": "Evropský soud pro lidská práva (ECHR) ve Štrasburku v pondělí zamítl žádosti české vlády o nové projednání případů smrti Stanislava Tomáše v Teplicích a protiromského…",
+      "source": "ČT24",
       "category": "domaci",
-      "published_at": "2026-12-07T15:10:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/ministr-kultury-oto-klempir-dnes-odvolal-eduarda-stehlika-z-funkce-reditele-pamatniku-lidice.A261207_142802_domaci_iluj",
+      "published_at": "2026-12-07T23:59:17+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/soud-ve-strasburku-zamitl-zadost-ceska-o-nove-projednani-smrti-stanislava-tomase-a-utoku-na-romy-380290",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Londýn posílí ukrajinskou obranu. Dodá více střel Storm Shadow",
-      "summary": "Spojené království poskytne Ukrajině bránící se ruské invazi další střely s plochou dráhou letu Storm Shadow. Dnes to u příležitosti návštěvy ukrajinského prezidenta Volodymyra Zelenského…",
+      "title": "Zelenskyj odmítl nazvat Trumpa přítelem",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-07T23:59:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/zelenskyj-odmitl-nazvat-trumpa-pritelem/2912289",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump mluví o stažení vojáků z Evropy, pokud Kongres neschválí financování vlády",
+      "summary": "Americký prezident Donald Trump v pondělí večer pohrozil, že pokud Kongres neschválí zákon prodlužující financování vlády, nechá stáhnout americké vojáky z Asie a Evropy a…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T23:01:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-mluvi-o-stazeni-vojaku-z-evropy-pokud-kongres-neschvali-financovani-vlady/r~aaa2954b5ad49e2642f6a58d0e5ae643/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropský soud zamítl žádost Česka. Rozsudek o smrti muže po zákroku policie platí",
+      "summary": "Evropský soud pro lidská práva (ECHR) ve Štrasburku v pondělí zamítl žádosti české vlády o nové projednání případů smrti Stanislava Tomáše v Teplicích a protiromského…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T22:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/evropsky-soud-zamitl-zadost-ceska-rozsudek-o-smrti-muze-po-zakroku-policie-plati/r~aaa2935c7e459f9cbf5e8fd8972ec066/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Klíčová etapa boje. Evropský soud zamítl nové projednání smrti zesnulého Roma",
+      "summary": "Evropský soud pro lidská práva (ECHR) ve Štrasburku v pondělí zamítl žádosti vlády ČR o nové projednání případů smrti Stanislava Tomáše v Teplicích a protiromského…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-07T21:20:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/soud-zamitl-zadost-o-nove-projednani-smrti-stanislava-tomase-a-utoku-na-romy.A261207_222038_domaci_tmps",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Jste zloděj.“ Francouzský miliardář Bolloré dostal u soudu facku",
+      "summary": "Francouzského miliardáře Vincenta Bollorého v pondělí při příchodu k soudu udeřil do tváře postarší muž. Čtyřiasedmdesátiletý Bolloré v Paříži čelí obžalobě z údajného uplácení prezidenta…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T21:23:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/jste-zlodej-francouzsky-miliardar-bollore-dostal-u-soudu-facku/r~aaa299a3c89348b273264dcfa1b372ed/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Více učitelů i stipendií. Nová opatření francouzské vlády mají zastavit protesty",
+      "summary": "Francouzská vláda uvolní 700 milionů eur (v přepočtu přes 17 miliard korun) do vzdělání, aby ukončila skoro tři měsíce trvající protesty studentů, které dosud provázely…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-07T19:18:01+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/vice-ucitelu-i-stipendii-nova-opatreni-francouzske-vlady-maji-zastavit-protesty-380285",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Konsolidační balíček může přinést přes sto miliard korun, uvedla Schillerová",
+      "summary": "Vládní konsolidační balíček by nakonec mohl v roce 2028 vylepšit hospodaření státu o více než sto miliard korun, řekla ČT ministryně financí Alena Schillerová (ANO).…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-07T19:05:01+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/konsolidacni-balicek-muze-prinest-pres-sto-miliard-korun-uvedla-schillerova-380281",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Jsi zloděj!“ Miliardář Bolloré schytal před soudní síní v Paříži pořádnou facku",
+      "summary": "Francouzský miliardář a mediální magnát Vincent Bolloré schytal u vchodu do budovy soudu v Paříži pořádnou facku. Starší muž v obleku na něj před zahájením…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-07T14:58:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/britanie-ukrajina-vetsi-pocet-strel-storm-shadow-britsky-premier.A261207_152527_zahranicni_sile",
+      "published_at": "2026-12-07T19:05:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/pariz-facka-bollore-rocard-bosio-africarail-soud-obzaloba.A261207_193309_zahranicni_tmps",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Armáda Česko sama neubrání. Experti popsali šest slabin, poučit se lze z Ukrajiny",
-      "summary": "Připravenost armády nestačí. Česko musí posílit také krizové řízení, strategickou komunikaci a spolupráci se samosprávami, firmami i občanskou společností. Na šest slabin českého systému odolnosti…",
+      "title": "Íránské gardy hlásí výbuchy tří tankerů v Hormuzu. Pluly prý nepovolenou trasou",
+      "summary": "Íránské revoluční gardy tvrdí, že tři ropné tankery za poslední hodinu v Hormuzském průlivu najely na miny a explodovaly. V pondělí večer to napsala agentura…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T20:02:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/iranske-gardy-hlasi-vybuchy-tri-tankeru-v-hormuzu-pluly-pry-nepovolenou-trasou/r~aaa299a657fe16e63c20153b6537f156/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Je to poslední kapka.“ Milion chvilek a Kupka požadují Klempířův odchod",
+      "summary": "Spolek Milion chvilek považuje odvolání Eduarda Stehlíka z postu ředitele Památníku Lidice za politické názory jako nepřijatelné. Žádá proto odchod ministra kultury Oto Klempíře (Motoristé)…",
       "source": "iDNES.cz",
       "category": "domaci",
-      "published_at": "2026-12-07T14:42:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/armada-cesko-sama-neubrani-experti-popsali-sest-slabin-poucit-se-lze-z-ukrajiny.A261207_141239_domaci_ikro",
+      "published_at": "2026-12-07T18:45:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/milion-chvilek-stehlik-klempir-vyhazov-ministerstvo-lidice.A261207_191956_domaci_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Šéf NATO věří, že organizace zůstane silná, i když ve Francii zvítězí odpůrce aliance",
+      "summary": "Šéf NATO Mark Rutte dnes slíbil, že bude neúnavně pracovat na tom, aby aliance zůstala silná, bez ohledu na výsledek francouzských prezidentských voleb příští rok.…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T18:10:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/mark-rutte-nato-silne-francouzske-volby.A261207_183214_zahranicni_sile",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pokračování Turkových „parazitů“. Odborníci si stěžuji na ministra Červeného u premiéra i na Hradě",
+      "summary": "Už už to vypadalo, že se ředitel Výzkumného ústavu pro krajinu Libor Hort dočká schůzky s ministrem životního prostředí Igorem Červeným. Před několika dny přišel…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-07T19:00:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/pokracovani-turkovych-parazitu-odbornici-si-stezuji-na-ministra-cerveneho-u-premiera-i-na-hrade/r~aaa297ce8198f2172120166fc7a527a5/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V zářijových volbách jí to ještě nevyšlo. AfD ale dál sílí, teď už by většinu měla sama",
+      "summary": "Strana Alternativa pro Německo (AfD) by nyní ve spolkové zemi Sasko-Anhaltsko získala 48 procent hlasů a poprvé by dosáhla na většinu v zemském sněmu. V…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-07T17:48:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/afd-sasko-anhaltsko-pruzkum-volby-premier-magdeburk-insa-nius.A261207_183310_zahranicni_dtt",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ve válce na Ukrajině podle Rutteho padlo asi 700.000 ruských vojáků",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-07T18:43:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ve-valce-na-ukrajine-podle-rutteho-padlo-asi-700000-ruskych-vojaku/2912220",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "U republikánů sílí vůle odvolat ministra obchodu kvůli jeho nečinnosti kolem Nvidie",
+      "summary": "Stále více zákonodárců Republikánské strany je nespokojených s americkým ministrem obchodu Howardem Lutnickem kvůli jeho roli v kauze společnosti Nvidia, jejíž šéf Jensen Huang měl…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-07T17:15:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/u-republikanu-sili-vule-odvolat-ministra-obchodu-kvuli-jeho-necinnosti-kolem-nvidie-380279",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V Izraeli se rodí nová vláda. Macinka naznačil, jak se zachová Babišův kabinet",
+      "summary": "Izrael čeká možná největší politická změna za poslední roky. Vládu Benjamina Netanjahua má vystřídat kabinet bývalého generála Gadiho Eisenkota, který v neděli oznámil, že se…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-07T18:15:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/v-izraeli-se-rodi-nova-vlada-macinka-naznacil-jak-se-zachova-babisuv-kabinet/r~aaa295da28da04d2389c71a45ca8dbd0/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Starostové obcí v ČR jsou rozpolcení nad omezením nočního prodeje alkoholu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-07T17:52:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/starostove-obci-v-cr-jsou-rozpolceni-nad-omezenim-nocniho-prodeje-alkoholu/2912203",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Jak ochránit německou elektrickou síť? Příkladem může být Ukrajina",
+      "summary": "Sabotáže, drony a hackerské útoky – hybridní hrozby výrazně narůstají. Jednou z klíčových oblastí zájmu je také zásobování energií. Odborníci považují Ukrajinu za vzor, pokud…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-07T16:30:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/jak-ochranit-nemeckou-elektrickou-sit-prikladem-muze-byt-ukrajina-380276",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -37,7 +197,7 @@
       "summary": "Bývalý člen představenstva Mostecké uhelné společnosti (MUS) Antonio Koláček nepůjde za podvedení státu při ovládnutí těžební firmy do vězení. Odvolací soud mu v pondělí pravomocně…",
       "source": "iDNES.cz",
       "category": "domaci",
-      "published_at": "2026-12-07T14:24:00+00:00",
+      "published_at": "2026-12-07T16:27:00+00:00",
       "url": "https://www.idnes.cz/zpravy/domaci/kauza-mostecka-uhelna-manazer-kolacek-podvod-trileta-podminka.A261207_141701_domaci_jira",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
@@ -63,26 +223,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Nová světová válka. Chraňte civilisty, apelovala stovka zemí včetně Česka",
-      "summary": "Od našeho zpravodaje v Jordánsku Představitelé více než sta států světa se v pondělí na jordánském pobřeží Mrtvého moře zúčastnili konference Humanity in War (Humanita…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-07T14:00:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/nova-svetova-valka-chrante-civilisty-apelovala-stovka-zemi-vcetne-ceska.A261207_110157_zahranicni_bro",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Česko navštíví indický premiér Módí. Pozval jej Babiš, setká se i s Pavlem",
-      "summary": "Indický premiér Naréndra Módí navštíví ve čtvrtek a v pátek Prahu, kde ho čeká setkání s premiérem Andrejem Babišem a prezidentem Petrem Pavlem. O cestě…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-07T13:56:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/indicky-premier-navsteva-cesko-setkani-s-babisem-a-pavlem.A261207_143710_domaci_jira",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Provoz z Ruska do Lotyšska prudce narůstá po estonském uzavření hranic",
       "summary": "Když Estonsko uzavřelo pozemní hranici s Ruskem, politici doufali, že Lotyšsko bude následovat jeho příkladu. Lotyšský premiér Andris Kulbergs však místo toho reagoval na Estonsko…",
       "source": "ČT24",
@@ -93,172 +233,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Pozor na novičok, upozorňuje německá rozvědka. Varování souvisí s Ukrajinou",
-      "summary": "Tajná služba německé spolkové země Durynsko varuje před rizikem ruských útoků nervově paralytickou látkou novičok v Německu, ohroženi jsou podle ní zejména představitelé společností dodávajících…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-07T14:49:19+01:00",
-      "url": "https://www.denik.cz/evropa/nemecko-novicok-varovani-utoky-rusko-tajna-sluzba/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Smějeme se jim,“ říkají Rusové o Trumpových vyslancích Witkoffovi a Kushnerovi",
-      "summary": "Ruští představitelé se údajně pohrdavě vyjadřují o snaze vyslanců amerického prezidenta Donalda Trumpa Jareda Kushnera a Steva Witkoffa dosáhnout dohody o ukončení války na Ukrajině.…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-07T14:41:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/smejeme-se-jim-rikaji-rusove-o-trumpovych-vyslancich-witkoffovi-a-kushnerovi/r~aaa29dcb7698a1a3165cd78ae798e7fd/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Durynská rozvědka varuje před možnými útoky novičokem v Německu",
-      "summary": "Tajná služba německé spolkové země Durynsko varuje před rizikem ruských útoků nervově paralytickou látkou novičok v Německu, ohroženi jsou podle ní zejména představitelé společností dodávajících…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-07T13:40:17+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/durynska-rozvedka-varuje-pred-moznymi-utoky-novicokem-v-nemecku-380275",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Klempíř odvolal Stehlíka, důvodem jsou vyjádření na akci Dialog 4:36",
+      "title": "Klempíř odvolal ředitele Památníku Lidice Stehlíka kvůli slovům o vlastizradě",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
       "published_at": "2026-12-07T14:40:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/klempir-odvolal-stehlika-duvodem-jsou-vyjadreni-na-akci-dialog-436/2912062",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ministr kultury odvolal Eduarda Stehlíka z vedení Památníku Lidice",
-      "summary": "Ministr kultury Oto Klempíř (za Motoristy) v pondělí rozhodl o odvolání Eduarda Stehlíka z funkce ředitele Památníku Lidice, státní příspěvkové organizace ministerstva.",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-07T14:38:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/ministr-kultury-odvolal-eduarda-stehlika-z-vedeni-pamatniku-lidice/r~aaa29a83187e0c005adb27c864d9d81f/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Dillí oznámilo návštěvu Módího v ČR 10. a 11. prosince",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-07T14:13:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/dilli-oznamilo-navstevu-modiho-v-cr-10-a-11-prosince/2912036",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Koláček z MUS do vězení nepůjde. Soud mu dal podmínku a zabavil miliony",
-      "summary": "Někdejší člen představenstva Mostecké uhelné společnosti (MUS) Antonio Koláček nepůjde za podvedení státu při ovládnutí těžební firmy do vězení. Odvolací soud mu pravomocně změnil původní…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-07T13:09:23+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kolacek-z-mus-do-vezeni-nepujde-soud-mu-dal-podminku-a-zabavil-miliony-380271",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Soud zmírnil manažerovi MUS Koláčkovi vězení na podmínku",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-07T13:49:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/soud-zmirnil-manazerovi-mus-kolackovi-vezeni-na-podminku/2911781",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Německá rozvědka varuje před útoky novičokem. Ohrožení má spojitost s Ukrajinou",
-      "summary": "Tajná služba německé spolkové země Durynsko varuje před rizikem ruských útoků nervově paralytickou látkou novičok v Německu. Ohroženi jsou podle ní zejména představitelé společností dodávajících…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-12-07T13:38:55+01:00",
-      "url": "https://cnn.iprima.cz/nemecka-rozvedka-varuje-pred-utoky-novicokem-ohrozeni-ma-spojitost-s-ukrajinou-529172",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Světlo a barvy v Notre-Dame. Nové vitráže vnášejí do katedrály současné umění",
-      "summary": "V šesti kaplích jižní lodi pařížské katedrály Notre-Dame v pondělí byla za přítomnosti francouzského prezidenta Emmanuela Macrona odhalena nová vitrážová okna. Ta nahrazují monochromní vitráže…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-07T12:22:07+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/kultura/svetlo-a-barvy-v-notre-dame-nove-vitraze-vnaseji-do-katedraly-soucasne-umeni-380270",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "SPD je na resortu obrany trojským koněm Ruska, píše web Aktuality.sk",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-07T12:50:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/spd-je-na-resortu-obrany-trojskym-konem-ruska-pise-web-aktualitysk/2911983",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruská firma chce měnit holuby v biodrony. Opatří je mozkovými implantáty",
-      "summary": "Ruská neurotechnologická společnost Neiry tvrdí, že dokáže pomocí mozkových implantátů ovládat holuby na dálku. Z opeřenců plánuje vytvořit alternativu ke klasickým dronům. Odborníci zpochybňují spolehlivost…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-07T12:33:55+01:00",
-      "url": "https://www.denik.cz/evropa/rusko-chce-vyuzivat-holzby-jako-drony/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Soud znovu zprostil Dominika Feriho obžaloby z dalšího znásilnění",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-07T12:15:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/soud-znovu-zprostil-dominika-feriho-obzaloby-z-dalsiho-znasilneni/2911784",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Během několika hodin zemřela celá rodina. Australskou policii zaměstnává podivný případ",
-      "summary": "Australská policie vyšetřuje případ záhadných úmrtí celé rodiny v rozmezí několika hodin. V neděli 29. listopadu se při kontrole podvodních pastí na kraby utopil 45letý…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-12-07T12:13:53+01:00",
-      "url": "https://cnn.iprima.cz/behem-nekolika-hodin-zemrela-cela-rodina-policii-zamestnava-podivny-pripad-529093",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Slovenský starosta nezvládá číst. Bydlím v chatrči, ale krást nebudu, hájí se",
-      "summary": "Nově zvolený starosta slovenské Cigeľky Slavomír Šivák na sebe upozornil hned při prvním slavnostním vystoupení ve funkci. Při čtení nástupního projevu se opakovaně zadrhával, některá…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-07T11:03:08+01:00",
-      "url": "https://www.denik.cz/evropa/novy-slovensky-starosta-cilgelka-slavomir-sivak-nezvlada-cist/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Obvodní soud znovu osvobodil Dominika Feriho v případu znásilnění",
-      "summary": "Obvodní soud pro Prahu 3 v pondělí opětovně zprostil bývalého poslance Dominika Feriho obžaloby z dalšího znásilnění. Skutek popsaný v obžalobě podle soudu nebyl trestným…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-07T11:03:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/soud-znovu-resi-obzalobu-vuci-ferimu-zalobkyne-zada-prisnejsi-trest/r~aaa2986e2bf19580fd9d21109e8f2ce6/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Slámová zůstává v čele Státního fondu audiovize, pobídky jsou uzavřeny",
-      "summary": "Veronika Slámová zůstává po schůzce s ministrem kultury Otou Klempířem (za Motoristy) ve funkci ředitelky Státního fondu audiovize (SFA). Filmové pobídky jsou v tuto chvíli…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-07T09:58:32+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/slamova-zustava-v-cele-statniho-fondu-audiovize-pobidky-jsou-uzavreny-380265",
+      "url": "https://www.ceskenoviny.cz/zpravy/klempir-odvolal-reditele-pamatniku-lidice-stehlika-kvuli-slovum-o-vlastizrade/2912062",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -273,7 +253,9 @@
       "importance_kind": "pending"
     }
   ],
-  "unavailable_sources": [],
+  "unavailable_sources": [
+    "Blesk"
+  ],
   "sources": [
     {
       "name": "ČT24",
@@ -281,9 +263,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 17,
-      "selected": 5,
-      "free_articles_checked": 7
+      "candidates": 19,
+      "selected": 6,
+      "free_articles_checked": 8
     },
     {
       "name": "iROZHLAS",
@@ -291,7 +273,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 20,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,8 +283,8 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 16,
-      "selected": 7,
+      "candidates": 15,
+      "selected": 6,
       "free_articles_checked": 8
     },
     {
@@ -321,7 +303,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,9 +313,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
-      "selected": 3,
-      "free_articles_checked": 3
+      "candidates": 11,
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "Deník",
@@ -341,9 +323,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
-      "selected": 3,
-      "free_articles_checked": 3
+      "candidates": 15,
+      "selected": 0,
+      "free_articles_checked": 0
     },
     {
       "name": "iDNES.cz",
@@ -351,9 +333,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 13,
       "selected": 6,
-      "free_articles_checked": 7
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -361,9 +343,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
     },
     {
       "name": "E15",
@@ -371,7 +353,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 4,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +373,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 7,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -401,7 +383,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -411,7 +393,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 1,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -428,10 +410,10 @@
     {
       "name": "Blesk",
       "site": "https://www.blesk.cz/",
-      "feeds_ok": 1,
+      "feeds_ok": 0,
       "feeds_total": 1,
-      "status": "ok",
-      "candidates": 13,
+      "status": "unavailable",
+      "candidates": 0,
       "selected": 0,
       "free_articles_checked": 0
     }
