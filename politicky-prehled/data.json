@@ -1,281 +1,279 @@
 {
-  "updated_at": "2026-12-09T02:36:13.051573+00:00",
+  "updated_at": "2026-12-09T16:37:32.150998+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Íránská policie začala tvrději trestat kavárny kvůli ženám bez hidžábu",
-      "summary": "Šéf íránské policie v úterý prohlásil, že policie začala uplatňovat přísnější postihy vůči kavárnám a restauracím, které nedohlížejí na to, aby ženy dodržovaly povinnost nosit…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-09T01:09:05+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iranska-policie-zacala-tvrdeji-trestat-kavarny-kvuli-zenam-bez-hidzabu-380318",
+      "title": "Zastupitelé Lidic zvou Klempíře k jednání. Přehodnoťte Stehlíkovo odvolání, žádají",
+      "summary": "Všichni zastupitelé Lidic v čele se starostkou Veronikou Kellerovou (Sdružení nezávislých Lidice) žádají ministra kultury Otu Klempíře (za Motoristy) v otevřeném dopise, aby přehodnotil pondělní…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-09T16:24:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/zastupitele-lidic-zadaji-ministra-klempire-aby-prehodnotil-stehlikovo-odvolani.A261209_171441_domaci_aoc",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Prezident Petr Pavel zahájí dnes v Písku dvoudenní návštěvu v Pošumaví",
+      "title": "Kdo dělá během vystoupení reklamu politikům, na dotace nemá nárok, řekl Klempíř",
+      "summary": "Ministr kultury Oto Klempíř (Motoristé) byl hostem pořadu Deníku.cz 15 minut Kateřiny Perknerové. V něm se vyjádřil k personálním rošádám ve vedení kulturních institucí i…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-09T17:16:55+01:00",
+      "url": "https://www.denik.cz/cesko/ministr-kulturu-oto-klempir-cenzura-nebude-dotace-jen-pro-nekoho/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Francie dodala Ukrajině další stíhačky Mirage. Přidá i rakety a letecké bomby",
+      "summary": "Ukrajina nedávno obdržela od Francie další stíhačky Mirage a příslušnou munici, uvedl ukrajinský ministr obrany Jevhenij Chmara po jednání s francouzskou ministryní obrany Catherine Vautrinovou.…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-09T16:12:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-dostala-od-francie-dalsi-stihacky-mirage.A261209_164533_zahranicni_lupr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Podpora v nezaměstnanosti klesne. Sněmovna kývla i na lepší penzijko",
+      "summary": "Sněmovna ve středu schválila novelu zákoníku práce, která počítá se snížením podpory v nezaměstnanosti. Lidem do 52 let v prvních dvou měsících klesne z 80…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-09T16:10:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/poslanecka-snemovna-mimoradna-schuze-predlohy-zmeny-podpora-v-nezamestnanosti.A261208_161606_domaci_ikro",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Premiér hodnotí ministry. Tejc chce méně obstrukcí, Bednárik přiznal odklad D35",
+      "summary": "Premiér Andrej Babiš (ANO) si dnes předvolává ministry své vlády na roční zhodnocení jejich práce. Jako první přijel na Úřad vlády ministr spravedlnosti Jeroným Tejc…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-09T16:01:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/ministri-u-babise-na-koberecku-nic-mi-nevytkl-apeloval-na-rychlost-chvali-si-tejc.A261209_140159_domaci_mul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Češi se mají na co těšit. V Egyptě vyroste 14 nových turistických center",
+      "summary": "Egypt patří k nejoblíbenějším cílům českých turistů. Láká je teplým a čistým mořem, dostupností a levnými zájezdy. Teď chce země svou turistickou nabídku výrazně rozšířit.…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-09T17:00:00+01:00",
+      "url": "https://www.denik.cz/cestovani-po-svete/egypt-turisticka-centra/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Méně Hitlera, více Bismarcka.“ Vítězná AfD chce otřást Německem. Podle znalců narazí",
+      "summary": "„Hluboký zlom pro náš národ.“ Tak německý kancléř Friedrich Merz (CDU) označil nástup prvního zemského premiéra z řad strany Alternativa pro Německo (AfD) do úřadu.…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-09T16:34:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/mene-hitlera-vice-bismarcka-co-chce-vitezna-afd-zmenit-a-kde-narazi/r~aaa29a39cb2acd779cb3c1871e31eb09/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Blíže k vládě. Eisenkot uzavřel koaliční dohodu s ultraortodoxními židy",
+      "summary": "Gadi Eisenkot, pověřený sestavením nové izraelské vlády, ve středu uzavřel koaliční dohodu s ultraortodoxní židovskou stranou o jejím vstupu do kabinetu. Oznámila to Eisenkotova centristická…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-09T15:28:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/gadi-eisenkot-benjamin-netanjahu-izraelske-volby-2026.A261209_142549_zahranicni_onbu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropská komise navrhuje zákaz klecového chovu drůbeže. Týkat se má i dovozu",
+      "summary": "Evropská komise chce postupně zakázat klecový chov drůbeže. Reaguje mimo jiné na evropskou občanskou iniciativu End the Cage Age (Konec doby klecové), kterou podpořilo 1,4…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-09T16:27:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/evropska-komise-navrhuje-zakaz-klecoveho-chovu-drubeze-tykat-se-ma-i-dovozu/r~aaa29dd7228193a8c370147b879a38e8/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Srbští studenti navrhli kandidáta na premiéra. Vybrali lékaře Gašiće",
+      "summary": "Srbské studentské hnutí, které vyhrálo říjnové parlamentní volby, nominovalo jako kandidáta na příštího premiéra málo známého lékaře Jugoslava Gašiće. Informovala o tom ve středu agentura…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-09T16:26:36+01:00",
+      "url": "https://www.denik.cz/evropa/srbsti-studenti-navrhli-kandidata-na-premiera-vybrali-lekare-gasice/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Odvolání se nebojím. Udělal bych to znovu, říká k vyhazovu Stehlíka Klempíř",
+      "summary": "Ministr kultury Oto Klempíř (Motoristé) byl hostem pořadu Deníku.cz 15 minut Kateřiny Perknerové. Právě v těchto dnech ministr sklízí tvrdou kritiku za náhlé odvolání ředitele…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-09T16:24:32+01:00",
+      "url": "https://www.denik.cz/cesko/ministr-oto-klemir-odvolani-eduard-stehlik-pamatnik-lidice/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel čekal hladší spolupráci s Babišovou vládou. Cestu ke komunikaci ale našli",
+      "summary": "Prezident Petr Pavel doufal, že spolupráce s vládou bude hladší, vypadá to ale, že našli způsob, jak spolu komunikovat. Pavel to ve středu řekl na…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-09T16:19:32+01:00",
+      "url": "https://www.denik.cz/cesko/pavel-cekal-hladsi-spolupraci-s-babisovou-vladou-cestu-ke-komunikaci-ale-nasli/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "NSS zamítl žalobu Chorušic proti vymezení akceleračních zón pro zdroje energie",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-09T00:29:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/prezident-petr-pavel-zahaji-dnes-v-pisku-dvoudenni-navstevu-v-posumavi/2912822",
+      "published_at": "2026-12-09T16:16:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/nss-zamitl-zalobu-chorusic-proti-vymezeni-akceleracnich-zon-pro-zdroje-energie/2912818",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Nejvyšší správní soud projedná žalobu obce na Mělnicku kvůli akcelerační zóně",
+      "title": "Trump tlačí na Fed přes poradkyni Harpovou, píše CNBC",
+      "summary": "Poradkyně amerického prezidenta Donalda Trumpa Natalie Harpová poslala členům vedení americké centrální banky (Fed) e-mail s Trumpovým požadavkem na snížení úrokových sazeb, uvedla stanice CNBC.…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-09T15:13:11+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-tlaci-fed-ke-snizeni-urokovych-sazeb-pise-cnbc-380340",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sněmovna schválila změny, které mají zatraktivnit penzijní spoření",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-09T00:28:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/nejvyssi-spravni-soud-projedna-zalobu-obce-na-melnicku-kvuli-akceleracni-zone/2912818",
+      "published_at": "2026-12-09T16:11:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-schvalila-zmeny-ktere-maji-zatraktivnit-penzijni-sporeni/2913173",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Soud v Pardubicích začne projednávat případ podvodů falešného call centra",
+      "title": "Sněmovna v úterý na mimořádné schůzi projedná mj. působení vojáků v zahraničí",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-09T00:28:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/soud-v-pardubicich-zacne-projednavat-pripad-podvodu-falesneho-call-centra/2912820",
+      "published_at": "2026-12-09T16:05:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-v-utery-na-mimoradne-schuzi-projedna-mj-pusobeni-vojaku-v-zahranici/2913169",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Babiš dnes zahájí hodnotící schůzky se svými ministry",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-09T00:22:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/babis-dnes-zahaji-hodnotici-schuzky-se-svymi-ministry/2912670",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ředitel komunikace Bílého domu odchází. Neubránil se vychválení Trumpovy vlády",
-      "summary": "Ředitel komunikace Bílého domu Steven Cheung v úterý oznámil, že začátkem roku 2027 odejde ze své funkce a přesune se do soukromého sektoru. Cheung působil…",
+      "title": "Rudé plameny až do nebes. Ukrajinské drony zapálily ropný sklad v Rusku",
+      "summary": "Ukrajinské drony v noci na středu zasáhly ropný sklad ve stanici Dinskaja v ruském Krasnodarském kraji, kde následně vypukl požár. Ruské útoky mezitím zabily v…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-08T22:15:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/reditel-komunikace-bileho-domu-cheung-oznamil-odchod-do-soukromeho-sektoru.A261208_214337_zahranicni_balu",
+      "published_at": "2026-12-09T15:02:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-valka-ropna-stanice.A261209_112831_zahranicni_dtt",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "„Na tom ji utopí.“ Úřad chce odebrat bezpečnostní prověrku Kateřině Jacques",
-      "summary": "Jak už deník Aktuálně.cz v poslední době popsal, kolem Kateřiny Bursíkové Jacques, hlavní ombudsmanky ministerstva obrany, je velmi živo. Podle dostupných informací je zřejmé, že…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-08T22:43:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/na-tom-ji-utopi-urad-chce-odebrat-bezpecnostni-proverku-katerine-jacques/r~aaa2902d4cf1e885a0a572c31a512d08/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Íránská policie varuje kavárny, za nenošení hidžábu ženám hrozí přísnější tresty",
-      "summary": "Šéf íránské policie v úterý prohlásil, že policie začala uplatňovat přísnější postihy vůči kavárnám a restauracím, které nedohlížejí na to, aby ženy dodržovaly povinnost nosit…",
+      "title": "EAHU nebo EU: Arménie má příští rok uspořádat referendum o výběru",
+      "summary": "Arménie příští rok uspořádá referendum, ve kterém voliči vyberou, zda má země setrvat v Euroasijské hospodářské unii (EAHU) vedené Ruskem, anebo vstoupit do Evropské unie.…",
       "source": "Aktuálně.cz",
       "category": "svet",
-      "published_at": "2026-12-08T21:54:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/iranska-policie-varuje-kavarny-za-nedodrzovani-hidzabu-zenam-hrozi-prisnejsi-tresty/r~aaa292a64a208192a20a83204311d547/",
+      "published_at": "2026-12-09T15:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/eahu-nebo-eu-armenie-ma-pristi-rok-usporadat-referendum-o-vyberu/r~aaa2973f38f4e2414d3731e847ba76a6/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Udělejte vše pro zastavení vzniku nové vlády, burcuje své příznivce Netanjahu",
-      "summary": "Izraelský premiér Benjamin Netanjahu v úterý vyzval k účasti na středečním protestu proti vznikající vládě Gadiho Eisenkota. Netanjahu vyzval ve videovzkazu své příznivce, aby udělali…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-08T20:28:28+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/udelejte-vse-pro-zastaveni-vzniku-nove-vlady-burcuje-sve-priznivce-netanjahu-380317",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Polák chtěl pomáhat ruské rozvědce. Místo toho naletěl polským agentům",
-      "summary": "Na tři roky do vězení poslal polský soud muže, který se domníval, že informace o průmyslovém podniku či vojenském objektu předává ruským tajným službám. Ve…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-08T21:20:56+01:00",
-      "url": "https://www.denik.cz/evropa/polak-chtel-pomahat-ruske-rozvedce-misto-toho-naletel-polskym-agentum/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Írán nečekaně vypíná celý stát. Oficiální důvod zní nevinně, hrozí však kolaps",
-      "summary": "Írán sedí na druhých největších zásobách zemního plynu na světě, přesto musí uprostřed pracovního týdne plošně zavřít úřady a školy, aby ušetřil palivo. Rozhodnutí teheránské…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-08T19:52:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/iran-nepracovni-den-ekonomicke-problemy-chripka-plyn-uspory.A261208_203107_zahranicni_dtt",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Sportovní kluby zaskočily změny v dotacích. Agentura podmínky upravila",
-      "summary": "Rozporuplné reakce vyvolaly podmínky dotační výzvy Můj klub 2027. Přestože ministr sportu Boris Šťastný (Motoristé) oznámil, že do sportu půjde příští rok rekordních deset miliard…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-08T19:45:59+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sportovni-kluby-zaskocily-zmeny-v-dotacich-agentura-podminky-upravila-380316",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Zůna rezignaci nezvažuje, odmítá i výtky premiéra",
-      "summary": "Ministr obrany Jaromír Zůna (za SPD) odmítl kritiku premiéra Andreje Babiše (ANO), že by měl věnovat víc času vnitřnímu řízení svého resortu a méně času…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-08T19:30:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zuna-rezignaci-nezvazuje-odmita-i-vytky-premiera-380315",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Představitelé USA, Ukrajiny, EU a NATO budou jednat o poválečném uspořádání",
-      "summary": "Vojenští zástupci USA, Ukrajiny, EU, NATO a dalších pěti evropských států budou jednat v Bruselu o poválečném bezpečnostním uspořádání. Informoval o tom Jared Kushner, americký…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-08T18:55:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/brusel-jednani-polvalecne-usporadani-usa-ukrajina-nato-eu.A261208_192800_zahranicni_balu",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rutte: Ruské návrhy vrátit hranice NATO do roku 1997 jsou nepřijatelné",
+      "title": "Ruské útoky na Ukrajinu zabily jednoho člověka a další zranily, uvedli činitelé",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
-      "published_at": "2026-12-08T19:37:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/rutte-ruske-navrhy-vratit-hranice-nato-do-roku-1997-jsou-neprijatelne/2912760",
+      "published_at": "2026-12-09T15:11:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-na-ukrajinu-zabily-jednoho-cloveka-a-dalsi-zranily-uvedli-cinitele/2913135",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Netanjahu vyzval k protestu proti nové vládě. Slibuje tvrdou opozici",
-      "summary": "Izraelský premiér Benjamin Netanjahu v úterý vyzval k účasti na středečním protestu proti vznikající vládě Gadiho Eisenkota. Netanjahu vyzval ve videovzkazu své příznivce, aby udělali…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-08T19:36:59+01:00",
-      "url": "https://www.denik.cz/svet/netanjahu-vyzval-k-protestu-proti-nove-vlade-slibuje-tvrdou-opozici/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nevzdávám se, budu bojovat! Netanjahu svolává protesty proti nové vládě",
-      "summary": "Izraelský premiér Benjamin Netanjahu v úterý vyzval své příznivce, aby se ve středu zúčastnili protestu proti vznikající vládě Gadiho Eisenkota. Ve videovzkazu je požádal, aby…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-08T18:30:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/netanjahu-protest-nova-vlada-opozice-izraelsko-eisenkot.A261208_191219_zahranicni_dtt",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Občanské svobody v EU slábnou. Omezení se týkají poloviny lidí, uvádí zpráva",
-      "summary": "Více než polovina obyvatel Evropské unie žije ve státech, kde úřady omezují právo svobodně mluvit, protestovat a sdružovat se. Vyplývá to z nové výroční zprávy…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-08T19:00:00+01:00",
-      "url": "https://www.denik.cz/evropa/evropska-unie-obcanske-svobody-slabnou-vyrocni-zprava-civicus-monitor/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Putinova tvář na Times Square. Reklama zve na debatu s ruským vůdcem",
-      "summary": "Na náměstí Times Square v samém srdci New Yorku se objevila reklama na čtvrteční debatu ruského prezidenta Vladimira Putina s krajany a novináři v přímém…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-08T18:53:19+01:00",
-      "url": "https://www.denik.cz/svet/putinova-tvar-na-times-square-reklama-zve-na-debatu-s-ruskym-vudcem/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Tvrdý odpor v koalici proti plánu Adama Vojtěcha. Zase to zkouší, namítají Motoristé",
-      "summary": "Ve vládní koalici doutná další rozepře. Ministr zdravotnictví Adam Vojtěch (ANO) chce zakázat noční prodej alkoholu v obchodech. A to i přes tvrdý odpor koaličních…",
-      "source": "Aktuálně.cz",
+      "title": "Tejc uvedl, že ministerstvo je čtyřikrát výkonnější než za předchozí vlády",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-08T18:49:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/tvrdy-odpor-v-koalici-proti-planu-adama-vojtecha-zase-to-zkousi-namitaji-motoriste/r~aaa2917ba77cf334c86c092f3c578f9b/",
+      "published_at": "2026-12-09T15:07:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/-tejc-uvedl-ze-ministerstvo-je-ctyrikrat-vykonnejsi-nez-za-predchozi-vlady-/2912670",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Klempíř rozhodl. Novým ředitelem Národní galerie Praha bude Aleš Seifert",
-      "summary": "Novým ředitelem Národní galerie Praha (NGP) se stane šéf Alšovy jihočeské galerie Aleš Seifert. Ministr kultury Oto Klempíř (za Motoristy) mu dal přednost před prozatímní…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-08T17:41:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/novy-reditel-narodni-galerie-ales-seifert-klempir.A261208_180511_domaci_fohl",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Klempíř vybral nového ředitele Národní galerie Praha, bude jím Aleš Seifert",
-      "summary": "Novým ředitelem Národní galerie Praha (NGP) se stane šéf Alšovy jihočeské galerie Aleš Seifert. Ministr kultury Oto Klempíř (za Motoristy) mu dal přednost před prozatímní…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-08T17:54:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/klempir-vybral-noveho-reditele-narodni-galerie-praha-bude-jim-ales-seifert/r~aaa291eb2ae719c7ab6dac62409ab8f4/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Generál se vysmívá premiérce, je pro něj měkká. Ženy chce bez sukní, uráží gaye",
-      "summary": "„Mussolini je státník, antifašismus pro mě nedává smysl. Postižené děti by měly mít vlastní třídy. Nejlepší ženy nejsou ani ty s dlouhými sukněmi, ani s…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-08T17:32:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/antifasismus-nedava-smysl-nejlepsi-zeny-jsou-ty-bez-sukne-italii-tahne-nekorektni-general/r~aaa29d0f68fb501edcb79facd999d72d/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Podruhé za tři dny a bez vysvětlení. Vládní letadlo USA přistálo v Moskvě",
-      "summary": "Americký vládní letoun, který už v neděli večer krátce přistál v Moskvě, v úterý znovu přiletěl z Rigy na moskevské letiště Vnukovo. Strávil tam asi…",
+      "title": "Arménie uspořádá referendum o výběru mezi unií vedenou Ruskem a EU, řekl premiér",
+      "summary": "Arménie příští rok uspořádá referendum, ve kterém voliči vyberou, zda má země setrvat v Euroasijské hospodářské unii (EAHU) vedené Ruskem, anebo vstoupit do Evropské unie.…",
       "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-08T16:06:42+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/podruhe-za-tri-dny-a-bez-vysvetleni-vladni-letadlo-usa-pristalo-v-moskve-380310",
+      "published_at": "2026-12-09T13:59:59+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/armenie-usporada-referendum-o-vyberu-mezi-unii-vedenou-ruskem-a-eu-380338",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Zbrojovky hlásí rekordní tržby. Roli má rusko-ukrajinská válka i přezbrojování Evropy",
-      "summary": "Tržby evropských zbrojních společností dosahují rekordních hodnot. K jejich růstu přispívá válka na Ukrajině i přezbrojování Evropy. Vyplývá to z nejnovější zprávy Stockholmského mezinárodního ústavu…",
+      "title": "Eisenkot uzavřel koaliční dohodu s ultraortodoxní stranou, píší agentury",
+      "summary": "Gadi Eisenkot, pověřený sestavením nové izraelské vlády, uzavřel koaliční dohodu s ultraortodoxní židovskou stranou Sjednocený judaismus tóry (UTJ) o jejím vstupu do kabinetu. Oznámila to…",
       "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-08T15:34:41+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zbrojovky-hlasi-rekordni-trzby-roli-ma-rusko-ukrajinska-valka-i-prezbrojovani-evropy-380304",
+      "published_at": "2026-12-09T13:45:09+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/eisenkot-uzavrel-koalicni-dohodu-s-ultraortodoxni-stranou-pisi-agentury-380336",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "ANO by podle průzkumu vyhrálo volby. STAN dosáhl svého rekordu",
-      "summary": "Sněmovní volby by nyní podle průzkumu agentury NMS pro server Novinky.cz vyhrálo vládní hnutí ANO s 31,7 procenty hlasů. Na druhém místě by skončilo opoziční…",
-      "source": "Deník",
-      "category": "domaci",
-      "published_at": "2026-12-08T15:18:56+01:00",
-      "url": "https://www.denik.cz/cesko/ano-by-podle-pruzkumu-vyhralo-volby-stan-dosahl-sveho-rekordu/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "USA se krátí čas. Trump hrozí Evropě a Ukrajině, má speciální podmínku",
-      "summary": "Americký prezident Donald Trump pohrozil zastavením další zahraniční pomoci včetně vojenské podpory Ukrajiny a stažením amerických vojáků z Evropy, Asie a dalších částí světa. Podmínil…",
-      "source": "Aktuálně.cz",
+      "title": "Ukrajina poprvé čelně sestřelila ruský proudový dron strojem s AI",
+      "summary": "Ukrajina provedla první zaznamenané čelní zachycení ruského útočného dronu Geran-5 s proudovým pohonem pomocí bezpilotního stíhacího letounu.",
+      "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-08T08:33:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/usa-se-krati-cas-trump-hrozi-evrope-a-ukrajine-ma-specialni-podminku/r~aaa2966dca0663d0bb6ed5aac237ea05/",
+      "published_at": "2026-12-09T12:59:32+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-poprve-celne-sestrelila-rusky-proudovy-dron-strojem-s-ai-380334",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Splnil jsem přes čtvrtinu úkolů, řekl Tejc po schůzce s Babišem",
+      "summary": "Premiér Andrej Babiš (ANO) ve středu ve Strakově akademii otevřel sérii hodnoticích schůzek s ministry své vlády. Výsledky ročního působení kabinetu chce shrnout na tiskové…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-09T10:23:42+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-zahaji-hodnotici-schuzky-se-svymi-ministry-380330",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vnitro nevydá zprávu o extremismu, píší Seznam Zprávy",
+      "summary": "Ministerstvo vnitra přestalo vydávat zprávy o extremismu. Informace o předsudečně motivované nenávisti začlení do širších materiálů vnitra, zaměřených komplexně na vnitřní bezpečnost. Rozhodla o tom…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-09T10:10:55+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vnitro-nevyda-zpravu-o-extremismu-pisi-seznam-zpravy-380328",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Když Rus žádá o české občanství, je přísnost na místě, rozhodl Ústavní soud. Stížnost zamítl",
+      "summary": "Ústavní soud těsným poměrem hlasů zamítl návrh na zrušení zpřísněných podmínek pro ruské žadatele o české občanství podaný skupinou 17 senátorů. Rozlišování na základě státního…",
+      "source": "CNN Prima NEWS",
+      "category": "domaci",
+      "published_at": "2026-12-09T09:55:16+01:00",
+      "url": "https://cnn.iprima.cz/kdyz-rus-zada-o-ceske-obcanstvi-je-prisnost-na-miste-ustavni-soud-zamitl-stiznost-senatoru-529360",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: Tünde Bartha končí u Babiše | Siegmund z AfD se stal premiérem Saska-Anhaltska | Ředitelem Národní galerie Praha bude Seifert",
+      "summary": "https://denikn.cz/newsletter/2283604/tunde-bartha-konci-u-babise-siegmund-z-afd-se-stal-premierem-saska-anhaltska-reditelem-narodni-galerie-praha-bude-seifert/",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-09T06:05:20+00:00",
+      "url": "https://denikn.cz/newsletter/2283604/tunde-bartha-konci-u-babise-siegmund-z-afd-se-stal-premierem-saska-anhaltska-reditelem-narodni-galerie-praha-bude-seifert/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
   ],
-  "unavailable_sources": [
-    "Blesk"
-  ],
+  "unavailable_sources": [],
   "sources": [
     {
       "name": "ČT24",
@@ -283,9 +281,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 16,
+      "candidates": 19,
       "selected": 6,
-      "free_articles_checked": 6
+      "free_articles_checked": 7
     },
     {
       "name": "iROZHLAS",
@@ -293,7 +291,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 20,
+      "candidates": 19,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -303,7 +301,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 31,
+      "candidates": 29,
       "selected": 5,
       "free_articles_checked": 8
     },
@@ -313,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -323,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -333,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 6,
-      "free_articles_checked": 6
+      "candidates": 5,
+      "selected": 3,
+      "free_articles_checked": 4
     },
     {
       "name": "Deník",
@@ -343,9 +341,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 17,
       "selected": 5,
-      "free_articles_checked": 7
+      "free_articles_checked": 5
     },
     {
       "name": "iDNES.cz",
@@ -353,8 +351,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
-      "selected": 5,
+      "candidates": 17,
+      "selected": 6,
       "free_articles_checked": 6
     },
     {
@@ -363,9 +361,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 0,
-      "free_articles_checked": 0
+      "candidates": 9,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "E15",
@@ -373,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -383,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -393,9 +391,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
-      "selected": 0,
-      "free_articles_checked": 0
+      "candidates": 9,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "Respekt",
@@ -413,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -423,17 +421,17 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
     {
       "name": "Blesk",
       "site": "https://www.blesk.cz/",
-      "feeds_ok": 0,
+      "feeds_ok": 1,
       "feeds_total": 1,
-      "status": "unavailable",
-      "candidates": 0,
+      "status": "ok",
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     }
