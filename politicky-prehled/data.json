@@ -1,284 +1,304 @@
 {
-  "updated_at": "2026-12-11T00:07:47.296919+00:00",
+  "updated_at": "2026-12-11T15:00:29.924361+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Prezident Pavel přijme ráno na Hradě indického premiéra Módího",
+      "title": "„Ministerstvo destrukce kultury.“ Milion chvilek v Praze žádá demisi Klempíře",
+      "summary": "Před pražským ministerstvem kultury se v pátek odpoledne sešly podle odhadu reportéra vyšší stovky lidí na demonstraci proti ministru Otovi Klempířovi (za Motoristy sobě) kvůli…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T14:56:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/klempir-demonstrace-ministerstvo-kultury-zuna-milion-chvilek.A261211_122311_domaci_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pod okny ministra Klempíře demonstruje Minář se stovkami lidí",
+      "summary": "Dění ohledně odvolání ředitele Památníku Lidice Eduarda Stehlíka má pokračování. Před ministerstvem kultury začala v pátek po třetí hodině odpoledne demonstrace Milion chvilek pro demokracii.…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T15:48:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/pod-okny-ministra-klempire-demonstruje-minar-se-stovkami-lidi/r~aaa29d73ea1c4377c72cd6883d4300b1/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Výbuch auta v Kyjevě, zemřeli čtyři lidé. Obětí je i brigádní generál",
+      "summary": "V centru ukrajinské metropole vybuchl osobní automobil, informoval starosta Kyjeva Vitalij Kličko. Ukrajinská policie uvedla, že zahynuli čtyři lidé. Ukrajinská generální prokuratura klasifikovala výbuch auta…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T14:35:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kyjev-ukrajina-vybuch-auto.A261211_110501_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Česko nechce, aby půjčka Ukrajině zatížila rozpočet EU, uvedla Schillerová",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-11T00:07:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/prezident-pavel-prijme-rano-na-hrade-indickeho-premiera-modiho/2912400",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Stát hledá miliardy v sektorových daních. Na řadě je i hazard",
-      "summary": "Vláda hledá příjmy, které mají pomoci snížit schodek státního rozpočtu. Vedle bank, pojišťoven nebo zbrojařů se mluví také o vyšším zdanění hazardu. Sázkové společnosti upozorňují,…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-10T23:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/domaci/stat-hleda-miliardy-v-sektorovych-danich-na-rade-je-i-hazard.A261210_155712_ekonomika_ven",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Světoví lídři doufají v „otevření nové kapitoly“ ve vztazích s Izraelem",
-      "summary": "Novému izraelskému premiérovi Gadimu Eisenkotovi gratulují k zisku důvěry jeho kabinetu světoví lídři. Na sociálních sítích mu gratulovali francouzský prezident Emmanuel Macron, německý kancléř Friedrich…",
-      "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-10T22:53:18+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/svetovi-lidri-doufaji-v-otevreni-nove-kapitoly-ve-vztazich-s-izraelem-380387",
+      "published_at": "2026-12-11T15:14:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/cesko-nechce-aby-pujcka-ukrajine-zatizila-rozpocet-eu-uvedla-schillerova/2914271",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Indický premiér po 40 letech v Praze. Vztahy posílí na strategické, řekl Módí",
-      "summary": "Objem obchodu mezi Indií a Českem by se mohl do pěti let ztrojnásobit, uvedl po dnešním jednání s premiérem Andrejem Babišem (ANO) v Praze indický…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-10T21:32:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/narendra-modi-premier-babis-strakova-akademie-vlada-jednani.A261209_175309_domaci_linh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Gadi Eisenkot se stal 15. premiérem Izraele, jeho blok v Knesetu získal 58 hlasů",
-      "summary": "Bývalý náčelník izraelské armády Gadi Eisenkot ve čtvrtek sesadil Benjamina Netanjahua z funkce premiéra, když získal souhlas parlamentu pro křehkou menšinovou vládu, která ukončuje dlouholetou…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-10T21:06:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/gadi-eisenkot-se-stal-15-premierem-izraele-jeho-blok-v-knesetu-ziskal-58-hlasu.A261210_212125_zahranicni_remy",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Izrael má nového premiéra. Eisenkot vystřídal Netanjahua, který slibuje návrat",
-      "summary": "Bývalý náčelník generálního štábu izraelské armády Gadi Eisenkot ve čtvrtek vystřídal Benjamina Netanjahua v čele izraelské vlády. Parlament vyslovil důvěru jeho menšinovému kabinetu, čímž skončila…",
+      "title": "Český zbrojař investuje na východě NATO. Bude vyrábět výbušniny proti Rusku",
+      "summary": "Česká zbrojařská skupina Czechoslovak Group (CSG) investuje 51 milionů eur do výstavby továrny na výbušniny v Estonsku. Závod má začít fungovat v roce 2028 a…",
       "source": "Aktuálně.cz",
       "category": "svet",
-      "published_at": "2026-12-10T22:00:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/izrael-ma-noveho-premiera-eisenkot-vystridal-netanjahua-ktery-slibuje-navrat/r~aaa29bfd1d2106d44abc35ee53f4ad6e/",
+      "published_at": "2026-12-11T15:11:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/cesky-zbrojar-investuje-na-vychode-nato-bude-vyrabet-vybusniny-proti-rusku/r~aaa29f85e328babe1ffeb36fa76a792d/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Izrael má novou vládu. Eisenkotův kabinet dostal důvěru parlamentu",
-      "summary": "Bývalý náčelník generálního štábu izraelské armády Gadi Eisenkot dnes vystřídal Benjamina Netanjahua v čele izraelské vlády. Parlament vyslovil důvěru jeho menšinovému kabinetu, čímž skončila dlouholetá…",
+      "title": "Meghan, Harry či Blair. Hacker zveřejnil pasy slavných, úřady ověřují jejich pravost",
+      "summary": "Britská vláda vyšetřuje tvrzení výzkumníka Eatona Zveareho, že se přes chyby v systémech šesti zemí dostal k pasovým a vízovým údajům milionů lidí. Na webu…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T14:03:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/britanie-vysetruje-zavere-data-pasy-vizove-zadosti-miliony-lidi-kyberbezpecnost.A261211_143621_zahranicni_dtt",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vozidla CV90 pro armádu ČR nezvládla minové testy, dodávky obrněnců se zpozdí",
+      "summary": "Nová pásová bojová vozidla pěchoty CV90, která má české armádě dodat švédská společnost BAE Systems Hägglunds, zatím neuspěla při zkouškách odolnosti proti explozím min a…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T13:34:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vozidla-cv90-pro-ceskou-armadu-neuspela-v-minovych-testech-dodavky-se-zpozdi.A261211_142731_domaci_iluj",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Útok byl velmi závažný. Nad systémy máme kontrolu, prohlásil Metnar",
+      "summary": "Ministr vnitra Lubomír Metnar na tiskové konferenci oznámil, že kybernetický útok na weby tohoto úřadu byl velmi závažný. Ministerstvo ve čtvrtek přijalo bezpečnostní opatření a…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T12:57:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/kyberneticke-utoky-ministerstvo-vnitra-odpojene-systemy-ministr.A261211_092642_domaci_vank",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Spotřební daň z cigaret se zvýší dvojnásobně. Schillerová dohodu vítá",
+      "summary": "Minimální spotřební daň z cigaret se zvýší více než dvojnásobně. Po měsících vyjednávání se na tom dohodli ministři financí zemí EU. Česko na jednání zastupovala…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T12:50:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/domaci/ministri-financi-eu-se-dohodli-na-postupnem-zvyseni-dane-z-cigaret.A261211_134058_ekonomika_tbr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Okamura stojí za Zůnou. Tvrdí, že ministr obrany plní své úkoly na výbornou",
+      "summary": "Předseda vládního hnutí SPD Tomio Okamura v pátek znovu odmítl tlak na odvolání Jaroslava Zůny (za SPD) z funkce ministra obrany, očekává ale, že tento…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T13:46:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/okamura-stoji-za-zunou-tvrdi-ze-ministr-obrany-plni-sve-ukoly-na-vybornou/r~aaa299e4bd30429737c8af4ccdb6bd7e/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Opozice má podle Babiše „plnou pusu řečí“, ale pro kyberbezpečnost nic neudělala",
+      "summary": "Nynější opozice pro zvýšení odolnosti proti kybernetickým hrozbám neudělala vůbec nic, uvedl premiér Andrej Babiš (ANO) ve vyjádření pro ČTK. Reagoval tak na výtky vůči…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T13:34:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/opozice-ma-podle-babise-plnou-pusu-reci-ale-pro-kyberbezpecnost-nic-neudelala/r~aaa2993e6d6a6d26b97344a79f2c53cc/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Slovensko po kybernetickém útoku v ČR provádí údržbu dvou informačních systémů",
+      "summary": "Slovenské ministerstvo vnitra v pátek oznámilo údržbu a preventivní kontrolu dvou veřejných informačních systémů, a to v souvislosti s kybernetickým útokem v Česku. Úřad napsal,…",
       "source": "Deník",
       "category": "svet",
-      "published_at": "2026-12-10T21:32:20+01:00",
-      "url": "https://www.denik.cz/svet/izrael-ma-novou-vladu-eisenkotuv-kabinet-dostal-duveru-parlamentu/",
+      "published_at": "2026-12-11T13:15:24+01:00",
+      "url": "https://www.denik.cz/evropa/slovensko-po-kybernetickem-utoku-v-cr-provadi-udrzbu-dvou-informacnich-systemu/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Von der Leyenová nebude usilovat o třetí mandát v čele Evropské komise",
-      "summary": "Předsedkyně Evropské komise Ursula von der Leyenová nebude po skončení svého druhého mandátu usilovat o další zvolení do čela unijní exekutivy. Oznámila to ve čtvrtek…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-10T20:25:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/von-der-leyenova-mandnat-evropska-komise-babicka-politico-nastupce.A261210_211845_zahranicni_votr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Vláda Eisenkota získala důvěru izraelského Knesetu",
-      "summary": "Menšinové vládě bývalého náčelníka generálního štábu Gadiho Eisenkota izraelský parlament vyslovil důvěru, informují ve čtvrtek večer agentura Reuters a izraelská média. Pro nový kabinet bylo…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-10T20:24:35+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/vlada-eisenkota-ziskala-duveru-izraelskeho-knesetu-pisi-media-a-agentury-380385",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Meloniová varovala Ukrajinu před rozšířením války s Ruskem do Středomoří",
-      "summary": "Italská premiérka Giorgia Meloniová ve čtvrtek varovala Ukrajinu před rozšířením války s Ruskem na Libyi a Středozemní moře. V proslovu v parlamentu se tak vrátila…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-10T20:19:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/meloniova-varovala-ukrajinu-pred-rozsirenim-valky-s-ruskem-do-stredozemniho-more.A261210_204719_zahranicni_tmps",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Vstřícnost nikam nevedla.“ Zelenskyj přestal šetřit Trumpa, experti vysvětlují jeho plán",
-      "summary": "Ukrajinský prezident Volodymyr Zelenskyj opět výrazně přitvrdil vůči Donaldu Trumpovi. Jen tento týden zpochybnil jejich přátelství a prohlásil, že americká administrativa nechce, aby Ukrajina vyhrála…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-10T20:57:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/vstricnost-nikam-nevedla-zelenskyj-prestal-setrit-trumpa-experti-vysvetluji-jeho-plan/r~aaa29793daf6e6d5c50b0d7c1bbc80b4/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Otevírá se nová kapitola česko-indických vztahů, shodli se Babiš a Módí",
-      "summary": "Čtvrteční setkání premiéra Andreje Babiše (ANO) s indickým protějškem Naréndrou Módím bylo historické, otevřelo novou kapitolu v česko-indických vztazích, prohlásili oba státníci. Podle Babiše jsou…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-10T18:26:27+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vyjadreni-babise-a-modiho-po-jednani-380372",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Takový seschlý, ale čiperný.“ Vietnamci chválí Babiše, našinci obraceli oči v sloup",
-      "summary": "Dva vládní speciály, tři nabité dny v subtropech a obrovská pozornost z geograficky vzdálené, ale přece jen svým způsobem blízké země. Premiér a šéf hnutí…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-10T19:16:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/takovy-seschly-ale-ciperny-vietnamci-chvali-babise-nasinci-obraceli-oci-v-sloup/r~aaa29a99f7a1ae493700f8ead8501c63/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Módí poprvé v Česku. Babiš přivítal indického premiéra na Strakově akademii",
-      "summary": "Premiér Andrej Babiš (ANO) přijal ve čtvrtek večer na Úřadu vlády ČR indického předsedu vlády Naréndru Módího. Uvítací ceremoniál se uskutečnil na zahradě Strakovy akademie.…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-10T19:04:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/modi-poprve-v-cesku-babis-privital-indickeho-premiera-na-strakove-akademii/r~aaa290a1faa9da8878b3383dc364d122/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Normální i nenormální, zhodnotil Merz první jednání za účasti Siegmunda z AfD",
-      "summary": "Normální a nenormální zároveň bylo dle německého kancléře Friedricha Merze čtvrteční zasedání premiérů 16 spolkových zemí. Nenormální podle něj bylo proto, že u stolu poprvé…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-10T18:02:25+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/normalni-i-nenormalni-zhodnotil-merz-prvni-jednani-za-ucasti-siegmunda-z-afd-380383",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Obchod mezi Indií a ČR by mohl vzrůst trojnásobně, uvedl v Praze Módí",
+      "title": "Němečtí poslanci schválili zastropování cen pohonných hmot, bude platit od ledna",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-10T18:52:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/obchod-mezi-indii-a-cr-by-mohl-vzrust-trojnasobne-uvedl-v-praze-modi/2912036",
+      "category": "svet",
+      "published_at": "2026-12-11T12:58:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/nemecti-poslanci-schvalili-zastropovani-cen-pohonnych-hmot-bude-platit-od-ledna/2914195",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Na weby ministerstva vnitra někdo zaútočil. Nejdou ani stránky policie a hasičů",
-      "summary": "Na weby ministerstva vnitra někdo zaútočil, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek večer na síti X. Informace bude postupně…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-10T18:21:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/na-weby-ministerstva-vnitra-nekdo-zautocil-nejdou-ani-stranky-policie-a-hasicu/r~aaa29d075ae1660a7f6d939ec1ff5325/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Na weby ministerstva vnitra někdo zaútočil. Dočasně odpojilo své systémy",
-      "summary": "Na weby ministerstva vnitra někdo zaútočil, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek 10. prosince večer na síti X.Informace bude…",
+      "title": "Útok hackerů na vnitro: Kdy si lidé opět vyřídí doklady, proč se nebát o data",
+      "summary": "Ministerstvo vnitra ve čtvrtek kvůli kybernetickému útoku preventivně odstavilo z provozu všechny své propojené systémy. Nyní jejich činnost postupně oživuje, zatím však odstávka komplikuje zejména…",
       "source": "Deník",
       "category": "domaci",
-      "published_at": "2026-12-10T18:18:39+01:00",
-      "url": "https://www.denik.cz/cesko/na-weby-ministerstva-vnitra-nekdo-zautocil-docasne-odpojilo-sve-systemy/",
+      "published_at": "2026-12-11T12:49:17+01:00",
+      "url": "https://www.denik.cz/cesko/utok-hackeru-ministerstvo-vnitra-kdy-pujdou-weby-obcanka-ridicak/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
-      "summary": "Na weby resortu vnitra někdo zaútočil, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek v podvečer. Informace bude postupně upřesňovat, dodalo.…",
-      "source": "ČT24",
+      "title": "Okamura: Zůna plní úkoly na výbornou, tlaku na jeho odvolání nepodlehneme",
+      "summary": "Předseda vládního hnutí SPD Tomio Okamura v pátek znovu odmítl tlak na odvolání Jaroslava Zůny (za SPD) z funkce ministra obrany, očekává ale, že tento…",
+      "source": "Deník",
       "category": "domaci",
-      "published_at": "2026-12-10T17:15:39+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
+      "published_at": "2026-12-11T12:40:22+01:00",
+      "url": "https://www.denik.cz/cesko/okamura-zuna-plni-ukoly-na-vybornou-tlaku-na-jeho-odvolani-nepodlehneme/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Ministerstvo vnitra čelí útoku hackerů. Nedostupné jsou i weby policie a hasičů",
-      "summary": "Na weby ministerstva vnitra zaútočili hackeři, ministerstvo přijalo bezpečnostní opatření a dočasně odpojilo své systémy, uvedlo ve čtvrtek večer na síti X. Informace bude postupně…",
+      "title": "Pavel jednal s indickým premiérem Módím o rozvoji strategické spolupráce",
+      "summary": "O možnostech, jak rozvíjet strategickou spolupráci mezi Českem a Indií, jednali v pátek na Pražském hradě indický premiér Naréndra Módí s prezidentem Petrem Pavlem. Módí…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-11T12:35:31+01:00",
+      "url": "https://www.denik.cz/cesko/pavel-jednal-s-indickym-premierem-modim-o-rozvoji-strategicke-spoluprace/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Známé firmy, které dál vydělávají v Rusku. Jejich zboží dobře znáte i z Česka",
+      "summary": "Pepsi, Marlboro, tyčinka Mars, Nescafé nebo platební karta od UniCredit či Raiffeisenbank. To jsou jen některé ze značek typických pro západní giganty, které po agresi…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T12:11:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/krvava-dan-za-zisk-ktere-zapadni-firmy-zivi-ruskou-valecnou-masinerii-pusobi-i-v-cesku/r~aaa2936807b715bff49a12fe9b8949e4/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Výbuch auta v Kyjevě zabil ukrajinského generála, píší média",
+      "summary": "Páteční exploze automobilu v centru Kyjeva připravila o život ukrajinského generála a tři další osoby. Informuje o tom britský server BBC či agentura Reuters s…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-11T10:19:23+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-kyjeve-vybuchl-automobil-zahynuli-ctyri-lide-380397",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Data milionů Britů v ohrožení. Mám i kopie pasů prince Harryho a Meghan, tvrdí expert",
+      "summary": "Britská vláda vyšetřuje tvrzení bezpečnostního experta, který uvedl, že získal přístup k údajům o pasech nebo žádostech o víza milionů lidí včetně několika významných osobností…",
       "source": "CNN Prima NEWS",
       "category": "domaci",
-      "published_at": "2026-12-10T18:10:36+01:00",
-      "url": "https://cnn.iprima.cz/ministerstvo-vnitra-celi-utoku-hackeru-nedostupne-jsou-i-weby-policie-a-hasicu-529534",
+      "published_at": "2026-12-11T10:32:41+01:00",
+      "url": "https://cnn.iprima.cz/data-milionu-britu-v-ohrozeni-mam-i-kopie-pasu-prince-harryho-a-meghan-tvrdi-expert-529579",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Vojtěch s Babišem mluvil o centralizaci péče či kompetencích zdravotníků",
+      "title": "Kvůli kyberútoku na ministerstvo vnitra úřady omezily vydávání osobních dokladů",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-10T18:06:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/vojtech-s-babisem-mluvil-o-centralizaci-pece-ci-kompetencich-zdravotniku/2913853",
+      "published_at": "2026-12-11T10:24:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/-kvuli-kyberutoku-na-ministerstvo-vnitra-urady-omezily-vydavani-osobnich-dokladu-/2913857",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Parlament vyslovil důvěru nové vládě, Netanjahua střídá Eisenkot",
+      "title": "Hackeři ochromili státní správu. Co víme o výpadku",
+      "summary": "Po čtvrtečním kybernetickém útoku na weby ministerstva vnitra jsou odpojené jejich systémy. V pátek to dopadne na všechny, kdo si vyřizují nové doklady nebo co…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-11T10:13:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/hackeri-ochromili-statni-spravu-co-zpusobil-vypadek-serveru-ministerstva-vnitra/r~aaa293569b93539b6cd92b1d4505c8c1/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Británie vyšetřuje tvrzení experta, že pronikl k datům milionů lidí",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
-      "published_at": "2026-12-10T17:40:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/parlament-vyslovil-duveru-nove-vlade-netanjahua-strida-eisenkot/2911744",
+      "published_at": "2026-12-11T10:06:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/britanie-vysetruje-tvrzeni-experta-ze-pronikl-k-datum-milionu-lidi/2914081",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Praha chce po vládě možnost regulovat krátkodobé pronájmy typu Airbnb",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-10T17:08:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/praha-chce-po-vlade-moznost-regulovat-kratkodobe-pronajmy-typu-airbnb/2913823",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Komplexní koaliční změna financování televize a rozhlasu asi bude až po Vánocích",
-      "summary": "Komplexní koaliční změna vládního návrhu, který má změnit způsob financování České televize (ČT) a Českého rozhlasu (ČRo), zřejmě nebude připravená dříve než po Vánocích. Při…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-10T16:00:20+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/komplexni-koalicni-zmena-financovani-televize-a-rozhlasu-asi-bude-az-po-vanocich-380379",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Koupila dívku a udělala z ní služku. V Berlíně řeší otřesný případ otroctví",
-      "summary": "V Berlíně se rozplétá otřesný případ novodobého otroctví. Dnes jedenačtyřicetiletá Srbka podle státního zastupitelství koupila v roce 2015 v Srbsku desetiletou dívku od jejích rodičů…",
+      "title": "Putin v živém vysílání zapomněl slova ruské hymny. Verš nakonec převyprávěl",
+      "summary": "Ruský prezident Vladimir Putin se během každoročního televizního pořadu, v němž reaguje na otázky svých občanů, pokusil citovat státní hymnu. Nedokázal si však vybavit její…",
       "source": "Deník",
       "category": "svet",
-      "published_at": "2026-12-10T16:36:20+01:00",
-      "url": "https://www.denik.cz/evropa/koupila-divku-a-udelala-z-ni-sluzku-v-berline-resi-otresny-pripad-otroctvi/",
+      "published_at": "2026-12-11T09:27:34+01:00",
+      "url": "https://www.denik.cz/evropa/prezident-vladimir-putin-v-zivem-vysilani-zapomnel-slova-ruske-hymny-vers-nakonec-prevypravel/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Znečištění životního prostředí stojí EU stovky miliard eur ročně, uvádí studie",
-      "summary": "Evropská unie každoročně vynakládá stovky miliard eur na řešení dopadů znečištění životního prostředí, zejména v oblasti zdravotní péče. Vyplývá to ze studie Evropské agentury pro…",
+      "title": "Rok od zákazu sociálních sítí pro děti v Austrálii. Slabinou zůstává ověřování věku",
+      "summary": "Austrálie má za sebou rok od zákazu používání sociálních sítí pro děti do šestnácti let. Jde o první liberálně demokratický stát, který podobné opatření zavedl.…",
       "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-10T15:20:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/znecisteni-zivotniho-prostredi-stoji-eu-stovky-miliard-eur-rocne-uvadi-studie-380370",
+      "published_at": "2026-12-11T08:10:45+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rok-od-zakazu-socialnich-siti-pro-deti-v-australii-slabinou-zustava-overovani-veku-380389",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Němci hledají poslance, kteří pomohli Siegmundovi k moci. Vládu má čistě mužskou",
-      "summary": "Ulrich Siegmund z Alternativy pro Německo (AfD) získal při volbě premiéra spolkové země Sasko-Alhatsko 44 hlasů, přestože jeho strana disponuje pouze 39 mandáty. Podpořilo ho…",
-      "source": "Deník",
+      "title": "Starosta Cannes a kandidát na prezidenta se označil za protijed na extrémy",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
       "category": "svet",
-      "published_at": "2026-12-10T13:33:11+01:00",
-      "url": "https://www.denik.cz/evropa/nemci-hledaji-poslance-kteri-pomohl-siegmundovi-k-moci-jeho-vlada-bude-muzska-a-ma-kontroverzni-jmena/",
+      "published_at": "2026-12-11T08:59:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/starosta-cannes-a-kandidat-na-prezidenta-se-oznacil-za-protijed-na-extremy/2914049",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Letiště v Singapuru napadli hackeři. Mají data o milionech cestujících",
-      "summary": "Singapurské letiště Changi vyšetřuje kybernetický bezpečnostní incident, při kterém se někdo neoprávněně dostal k osobním údajům souvisejícím s rezervacemi letenek. Informovala o tom ve čtvrtek…",
+      "title": "Kyberútok vyřadil weby vnitra. Lidé si dnes nevyřídí občanky ani řidičáky",
+      "summary": "Kvůli odstávce webů vnitra po kybernetickém útoku si v pátek lidé nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra. Úřad…",
       "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-11T08:50:04+01:00",
+      "url": "https://www.denik.cz/cesko/kyberutok-vyradil-weby-vnitra-lide-si-dnes-nevyridi-obcanky-ani-ridicaky/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vnitro po kyberútoku zprovoznilo základní registry, nefunguje vydávání dokladů",
+      "summary": "Odstávka webů ministerstva vnitra po kybernetickém útoku je preventivní, stát má nadále k systému přístup, řekl ministr vnitra Lubomír Metnar (ANO). Útok byl podle něj…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-11T06:36:49+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: Záhadná česká firma má v Sýrii opravit elektrárnu za dvě miliardy | Červený potvrdil, že ustoupil Tykačovi | Izraelský parlament vyslovil důvěru Eizenkotově vládě",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-11T06:02:21+00:00",
+      "url": "https://denikn.cz/newsletter/2286471/zahadna-ceska-firma-ma-v-syrii-opravit-elektrarnu-za-dve-miliardy-cerveny-potvrdil-ze-ustoupil-tykacovi-netanjahuova-era-skoncila-izraelsky-parlament-vyslovil-duveru-eizenkotove-vlade/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V Rusku mění náborové příspěvky do armády. Méně dostávají i rodiny padlých",
+      "summary": "Ruské regiony začaly upravovat jednorázové výplaty za podepsání smlouvy s ministerstvem obrany, píše server Meduza s tím, že částky se oblast od oblasti liší. V…",
+      "source": "ČT24",
       "category": "svet",
-      "published_at": "2026-12-10T12:19:49+01:00",
-      "url": "https://www.denik.cz/svet/singapur-letiste-hackeri-utok-data-cestujicich-letenky-pasy/",
+      "published_at": "2026-12-11T06:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-rusku-meni-naborove-prispevky-do-armady-mene-dostavaji-i-rodiny-padlych-380298",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropané kvůli drahým energiím šetří na jídle a zdravotní péči. Češi věří jádru",
+      "summary": "Drahé energie snižují kupní sílu Evropanů a nutí je omezovat i běžné výdaje. Podle průzkumu Evropské investiční banky omezilo 38 procent respondentů výdaje na potraviny…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropane-kvuli-drahym-energiim-setri-na-jidle-a-zdravotni-peci-cesi-veri-jadru-380365",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -291,8 +311,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
-      "selected": 7,
+      "candidates": 18,
+      "selected": 5,
       "free_articles_checked": 7
     },
     {
@@ -301,7 +321,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 19,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,7 +331,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 23,
+      "candidates": 17,
       "selected": 5,
       "free_articles_checked": 8
     },
@@ -321,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -342,8 +362,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 5
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "Deník",
@@ -352,8 +372,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 9,
-      "selected": 5,
-      "free_articles_checked": 5
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "iDNES.cz",
@@ -361,9 +381,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 22,
-      "selected": 5,
-      "free_articles_checked": 5
+      "candidates": 14,
+      "selected": 6,
+      "free_articles_checked": 7
     },
     {
       "name": "CNN Prima NEWS",
@@ -381,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,9 +421,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 0,
-      "free_articles_checked": 0
+      "candidates": 13,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "Respekt",
@@ -411,7 +431,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -421,7 +441,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 2,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -431,7 +451,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -441,7 +461,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 20,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     }
