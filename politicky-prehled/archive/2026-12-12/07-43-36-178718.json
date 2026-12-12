@@ -1,0 +1,402 @@
+{
+  "updated_at": "2026-12-12T07:43:36.178718+00:00",
+  "window_hours": 24,
+  "articles": [
+    {
+      "title": "R5M: Útočníci státní správu ochromili pomocí chyby v systémech Microsoft | Ruské útoky v Záporoží zabily 25 lidí | Trump hovořil s Putinem o novoročním příměří",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-12T07:36:29+00:00",
+      "url": "https://denikn.cz/newsletter/2287736/utocnici-statni-spravu-ochromili-zrejme-pomoci-chyby-v-systemech-microsoft-ruske-utoky-v-zaporozi-zabily-25-lidi-trump-hovoril-s-putinem-o-novorocnim-primeri/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kyberútok projedná krizový štáb ministerstva, některé portály stále nefungují",
+      "summary": "Čtvrteční kybernetický útok na weby ministerstva vnitra v sobotu ráno projedná krizový štáb resortu. Úřady po celé zemi musely v pátek omezit nebo úplně zastavit…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-12T08:18:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/kyberutok-projedna-krizovy-stab-ministerstva-nektere-portaly-stale-nefunguji/r~aaa29cbdb8e67fb4f15c595cb95c7da9/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "SÚKL kvůli podezření na kyberútok odstavil eRecept a další služby",
+      "summary": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept. Při průběžném bezpečnostním monitoringu byly zjištěny provozní…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-12T07:12:47+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sukl-kvuli-podezreni-na-kyberutok-odstavil-erecept-a-dalsi-sluzby-380418",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Státní zdravotní ústav hlásí kyberútok, pozastavil službu eRecept",
+      "summary": "Státní ústav pro kontrolu léčiv (SÚKL) kvůli podezření na kybernetický útok dočasně odstavil v pátek večer systém eRecept. Při průběžném bezpečnostním monitoringu byly zjištěny provozní…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-12T08:04:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/erecept-a-dalsi-sluzby-sukl-jsou-omezene-kvuli-podezreni-na-kyberutok/r~aaa29d42f5f44c87ae452b9edacea1de/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pozitivní obraz Česka v EU se začíná otřásat, míní eurokomisař Síkela",
+      "summary": "Jozef Síkela je ve funkci eurokomisaře pro mezinárodní partnerství již dva roky. Obává se, že se během té doby pozice Česka v Evropské unii změnila…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-12T07:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/pozitivni-obraz-ceska-v-eu-se-zacina-otrasat-mini-eurokomisar-sikela-380408",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Slovensko mění trestní právo, opozice varuje před oslabením boje proti korupci",
+      "summary": "Slovenský parlament v sobotu schválil změny v trestním právu, který podle opozice a generálního prokurátora Maroše Žilinky oslabí boj proti korupci. O předloze, kterou ve…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-12T07:49:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/slovensko-meni-trestni-pravo-opozice-varuje-pred-oslabenim-boje-proti-korupci/r~aaa299bb327b97cb365d1af4aad6cdec/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ministerstvo navrhuje vládě zákaz prodeje kratomu od července příštího roku",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-12T07:35:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-navrhuje-vlade-zakaz-prodeje-kratomu-od-cervence-pristiho-roku/2911538",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Analytici chválí vládu za penzijní spoření, kritizují schodek rozpočtu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-12T07:35:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/analytici-chvali-vladu-za-penzijni-sporeni-kritizuji-schodek-rozpoctu/2914477",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Slovenský parlament schválil novelu, jež podle opozice oslabí boj proti korupci",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-12T07:14:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/slovensky-parlament-schvalil-novelu-jez-podle-opozice-oslabi-boj-proti-korupci/2914485",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusové na Donbasu útočí na evakuační auta, dle dobrovolníků využívají AI",
+      "summary": "Rusové na ukrajinském Donbase v posledních týdnech opakovaně útočí na vozidla, která evakuují civilisty. Bezpilotní stroje zasáhly také auta s logem humanitární mise. Dobrovolníci se…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-12T06:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusove-na-donbasu-utoci-na-evakuacni-auta-dle-dobrovolniku-vyuzivaji-ai-380411",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Havel pojmenoval deziluzi z devadesátek, říká Luděk Niedermayer",
+      "summary": "Na závěr končícího roku, kdy jsme si připomněli výročí narození Václava Havla, si v další sérii rozhovorů přiblížíme některé okolnosti jeho působení. V aktuálním dílu…",
+      "source": "Deník",
+      "category": "domaci",
+      "published_at": "2026-12-12T07:00:00+01:00",
+      "url": "https://www.denik.cz/cesko/havel-pojmenoval-deziluzi-z-devadesatek-rika-ludek-niedermayer/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Země EU se nedohodly na změnách emisních povolenek. Česko odmítlo kompromis",
+      "summary": "Členské země Evropské unie na ministerském jednání v Bruselu nedosáhly dohody o revizi unijního systému obchodování s emisními povolenkami (EU ETS). Podle agentury Reuters to…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-12T06:53:35+01:00",
+      "url": "https://www.denik.cz/evropa/zeme-eu-se-nedohodly-na-zmenach-emisnich-povolenek-cesko-odmitlo-kompromis/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Opoziční lídři vidí rok vlády Andreje Babiše jako měsíce oslabování státu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-12T06:50:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/opozicni-lidri-vidi-rok-vlady-andreje-babise-jako-mesice-oslabovani-statu/2914480",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Opravdové domácí auto, nebo dokonalý podvod? Rusové rozebrali novou Ladu a nestačili se divit",
+      "summary": "Mohlo by se zdát, že po letech přešlapování na místě se i sankcemi zmítaný ruský autoprůmysl konečně dostává na úroveň 21. století. Lada před pár…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-12T06:32:00+01:00",
+      "url": "https://zpravy.aktualne.cz/ekonomika/auto/nove-automobily/opravdove-domaci-auto-nebo-dokonaly-podvod-rusove-rozebrali-novou-ladu-a-nestacili-se-divit/r~aaa2912f1e4532d4756be05eb75074fe/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajince děsí tichý zabiják. Ze zničených budov uniká do ovzduší toxický azbest",
+      "summary": "Ruské útoky na Ukrajině ničí budovy, při jejichž výstavbě se po desetiletí používal životu nebezpečný azbest. Jeho mikroskopická vlákna se tak dostávají do ovzduší, půdy…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-12T04:30:00+01:00",
+      "url": "https://www.denik.cz/evropa/ukrajina-tichy-zabijak-ovzdusi-zamorene-azbestem/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Senát USA schválil návrh, který odvrací shutdown",
+      "summary": "Americký Senát v pátek schválil rozpočtový návrh, který na poslední chvíli odvrací hrozbu omezení chodu federálních úřadů kvůli nedostatku financí, takzvaný shutdown. Informovaly o tom…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-12T02:43:01+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/senat-usa-schvalil-navrh-ktery-odvraci-shutdown-380415",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Země EU nedosáhly dohody o revizi systému obchodování s emisními povolenkami",
+      "summary": "Členské země Evropské unie na ministerském jednání v Bruselu nedosáhly dohody o revizi unijního systému obchodování s emisními povolenkami (EU ETS). Podle agentury Reuters to…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-12T01:30:53+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zeme-eu-nedosahly-dohody-o-revizi-systemu-obchodovani-s-emisnimi-povolenkami-380414",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Výbuch auta v Kyjevě, zemřeli čtyři lidé. Obětí je i brigádní generál",
+      "summary": "V centru ukrajinské metropole vybuchl osobní automobil, informoval starosta Kyjeva Vitalij Kličko. Ukrajinská policie uvedla, že zahynuli čtyři lidé. Ukrajinská generální prokuratura klasifikovala výbuch auta…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T21:57:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kyjev-ukrajina-vybuch-auto.A261211_110501_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Za výbuchem auta v Kyjevě zřejmě stála osoba s vazbami na Rusko, uvedl Zelenskyj",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-11T22:55:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/za-vybuchem-auta-v-kyjeve-zrejme-stala-osoba-s-vazbami-na-rusko-uvedl-zelenskyj-/2914127",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Po střelbě v islámském centru v Milwaukee jsou dva mrtví včetně útočníka",
+      "summary": "Policie zasahuje po střelbě v islámském centru v Milwaukee v americkém státě Wisconsin. Podle kanceláře starosty je na místě zřejmě několik obětí. Po střelbě v…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T21:41:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/policie-zasahuje-po-strelbe-v-islamskem-centru-v-milwaukee-na-miste-jsou-obeti.A261211_222430_zahranicni_hega",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zneužití pravomoci? Maďarsko vyšetřuje misi v Čadu spojovanou se synem Orbána",
+      "summary": "Maďarská prokuratura kvůli podezření ze zneužití pravomocí vyšetřuje zrušenou vojenskou misi v Čadu, s níž byl spojován syn bývalého premiéra Viktora Orbána, napsala média v…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T21:34:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/madarska-prokuratura-vysetruje-misi-v-cadu-spojovanou-s-orbanovym-synem.A261211_204511_zahranicni_tmps",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V islámském centru v americkém Milwaukee se střílelo. Na místě jsou oběti",
+      "summary": "Policie zasahuje po střelbě v islámském centru v Milwaukee v americkém státě Wisconsin. Podle kanceláře starosty je na místě zřejmě několik obětí. Agentura AP s…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-11T22:02:54+01:00",
+      "url": "https://www.denik.cz/svet/v-islamskem-centru-v-americkem-se-strilelo-milwaukee-na-miste-jsou-obeti/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zelenskyj v Miami? Macron chce, aby Trump pozval ukrajinského prezidenta na summit G20",
+      "summary": "Francouzský prezident Emmanuel Macron v pátek vyzval svého amerického protějška Donalda Trumpa, aby pozval ukrajinského prezidenta Volodymyra Zelenského na summit G20, který se příští týden…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-11T20:39:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/macron-vyzval-trumpa-aby-pozval-zelenskeho-na-summit-g20-na-floride/r~aaa292b99520d2921902d926350f389d/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    }
+  ],
+  "unavailable_sources": [
+    "E15",
+    "Blesk"
+  ],
+  "sources": [
+    {
+      "name": "ČT24",
+      "site": "https://ct24.ceskatelevize.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 5,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "iROZHLAS",
+      "site": "https://www.irozhlas.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "ČTK / České noviny",
+      "site": "https://www.ceskenoviny.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 19,
+      "selected": 5,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "Novinky.cz",
+      "site": "https://www.novinky.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Seznam Zprávy",
+      "site": "https://www.seznamzpravy.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Aktuálně.cz",
+      "site": "https://zpravy.aktualne.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 7,
+      "selected": 5,
+      "free_articles_checked": 5
+    },
+    {
+      "name": "Deník",
+      "site": "https://www.denik.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 16,
+      "selected": 4,
+      "free_articles_checked": 5
+    },
+    {
+      "name": "iDNES.cz",
+      "site": "https://www.idnes.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 20,
+      "selected": 3,
+      "free_articles_checked": 4
+    },
+    {
+      "name": "CNN Prima NEWS",
+      "site": "https://cnn.iprima.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 6,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "E15",
+      "site": "https://www.e15.cz/",
+      "feeds_ok": 0,
+      "feeds_total": 1,
+      "status": "unavailable",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Forum 24",
+      "site": "https://www.forum24.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 15,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Deník N",
+      "site": "https://denikn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 1,
+      "free_articles_checked": 1
+    },
+    {
+      "name": "Respekt",
+      "site": "https://www.respekt.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 5,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Hospodářské noviny",
+      "site": "https://hn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "TN.cz",
+      "site": "https://tn.nova.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 14,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Blesk",
+      "site": "https://www.blesk.cz/",
+      "feeds_ok": 0,
+      "feeds_total": 1,
+      "status": "unavailable",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    }
+  ]
+}
