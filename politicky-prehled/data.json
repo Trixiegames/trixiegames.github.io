@@ -1,34 +1,204 @@
 {
-  "updated_at": "2026-12-13T13:25:21.692434+00:00",
+  "updated_at": "2026-12-14T05:03:48.774797+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Dal bych si jedničku s hvězdičkou, chválil se Macinka. Jste nemocnej, řekl Bartošovi",
-      "summary": "V nedělní debatě v České televizi (ČT) zástupci opozice i vládní koalice bilancovali působení kabinetu Andreje Babiše. Podle ministra zahraničí Petra Macinky (Motoristé) bude nutná…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-13T13:11:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/dal-bych-si-jednicku-s-hvezdickou-rekl-macinka-pote-pripustil-zmeny-na-obrane.A261213_104800_domaci_jira",
+      "title": "Putin chce změnit zákon a udržet si „velmi cennou“ šéfku centrální banky",
+      "summary": "Předsedkyni ruské centrální banky Elviře Nabiullinové v létě skončí její třetí a podle zákona poslední funkční období. Reuters ale píše, že se chystá novelizace zákona,…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-14T05:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/putin-chce-zmenit-zakon-a-udrzet-si-velmi-cennou-sefku-centralni-banky-380395",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Hnutí STAN dotahuje ANO. Motoristé mimo Sněmovnu, lidovci zpět, ukázal průzkum",
-      "summary": "Podpora hnutí ANO dál klesá, zatímco hnutí STAN posiluje a stahuje jeho náskok. Podle listopadového volebního modelu agentury Kantar CZ, který v neděli zveřejnila Česká…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-13T13:10:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/hnuti-stan-stahuje-naskok-ano-motoriste-opet-mimo-snemovnu-ukazal-pruzkum.A261213_130335_domaci_vank",
+      "title": "Začíná třetí světová válka? Konflikty na Ukrajině a Blízkém východě se nebezpečně prolínají",
+      "summary": "Současné ozbrojené konflikty se stále více prolínají a jejich důsledky zasahují i do vzdálených částí světa, upozorňuje deník The New York Times. Přestože zatím nejde…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-14T05:45:21+01:00",
+      "url": "https://cnn.iprima.cz/zacina-treti-svetova-valka-konflikty-na-ukrajine-a-blizkem-vychode-se-nebezpecne-prolinaji-529474",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Je to byrokratický orgán, nepomáhá nám, kritizoval Babiš NÚKIB po kyberútocích",
-      "summary": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) dostatečně nepomáhá proti kyberútokům, je to byrokratický orgán, soudí premiér Andrej Babiš (ANO). V neděli v pořadu…",
+      "title": "Nová izraelská vláda chce zlepšit mezinárodní vztahy, píše Deutsche Welle",
+      "summary": "Nová izraelská vláda začala oslovovat spojence a sousedy v naději, že napraví vztahy poškozené za Netanjahuovy administrativy, píše Deutsche Welle. Izrael obnoví vztahy s Irskem…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-14T04:40:42+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/nova-izraelska-vlada-chce-zlepsit-mezinarodni-vztahy-pise-deutsche-welle-380452",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Cílem je porazit Rusko během pěti kol.“ Expert popsal možnou strategii NATO",
+      "summary": "Případná válka Severoatlantické aliance (NATO) s Ruskem by podle ukrajinského vojenského experta rozhodně nevypadala jako současné boje na Ukrajině. Zatímco Ukrajinci se snaží odolávat ruským…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-14T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/cilem-je-porazit-rusko-behem-peti-kol-expert-popsal-moznou-strategii-nato/r~aaa29dd34baf81093361edb6de08205c/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda projedná návrh na zákaz prodeje kratomu, Babiš zhodnotí ministry",
+      "summary": "Úplný zákaz prodeje kratomu projedná vláda. Ministr zdravotnictví za hnutí ANO Adam Vojtěch předkládá na jednání vlády návrh na přeřazení kratomu mezi psychoaktivni látky. Zcela…",
       "source": "iDNES.cz",
       "category": "domaci",
-      "published_at": "2026-12-13T12:55:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/je-to-byrokraticky-organ-nepomaha-nam-kritizoval-babis-nukib-po-kyberutocich.A261213_095914_domaci_vank",
+      "published_at": "2026-12-14T04:15:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vlada-navrh-na-uplny-zakaz-prodeje-kratomu.A261214_042707_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Na Floridě začíná summit skupiny zemí G20",
+      "summary": "Hlavy států a vlád zemí skupiny předních světových ekonomik G20 se v pondělí a úterý sejdou na summitu v Miami na Floridě. Hostitelem je americký…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-14T03:34:01+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-floride-zacina-summit-skupiny-zemi-g20-380454",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Si Ťin-pching vyzval EU k dialogu o obchodní nerovnováze s Čínou",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-14T04:12:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/si-tin-pching-vyzval-eu-k-dialogu-o-obchodni-nerovnovaze-s-cinou/2915145",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusko v roce 2027 zesílí hybridní útoky proti Evropě, varuje britský armádní šéf",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-14T02:22:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/rusko-v-roce-2027-zesili-hybridni-utoky-proti-evrope-varuje-britsky-armadni-sef/2915141",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda projedná kybernetický útok na ministerstvo vnitra či zákaz prodeje kratomu",
+      "summary": "Kybernetický útok, kvůli kterému minulý týden odstavilo ministerstvo vnitra některé své systémy, projedná v pondělí vláda. Na programu má i zákaz prodeje kratomu od července…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-13T23:14:50+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-projedna-kyberneticky-utok-na-ministerstvo-vnitra-ci-zakaz-prodeje-kratomu-380451",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Dvojí výhoda pro pracanty v důchodu. Platí menší odvody a stoupne jim penze",
+      "summary": "Pracovat v důchodu se vyplatí dvakrát. Senioři ušetří na odvodech a od ledna 2028 si polepší i na výši penze. Nově se jim za další…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-13T23:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/domaci/dvoji-vyhoda-pro-pracanty-v-duchodu-plati-mensi-odvody-a-stoupne-jim-penze.A261211_164148_ekonomika_ven",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Služby omezené kvůli kyberútoku budou od pondělí fungovat normálně, sdělilo vnitro",
+      "summary": "Služby, které ministerstvo vnitra od čtvrtka omezilo kvůli kybernetickému útoku, by měly od pondělí fungovat bez problémů. Po nedělním jednání krizového štábu to České televizi…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-13T20:38:58+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kulturní organizace vyzvaly Babiše, aby navrhl odvolání Klempíře",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-13T20:39:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/kulturni-organizace-vyzvaly-babise-aby-navrhl-odvolani-klempire/2915087",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Podvodné e-shopy zneužívají nákupy vánočních dárků, pomáhá jim i AI",
+      "summary": "Policie, banky i úřady varují před podvody, kterým mohou být vystaveni zákazníci při nákupu vánočních dárků. Počet nebezpečných e-shopů před svátky výrazně roste. Jen Česká…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-13T19:33:30+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/podvodne-e-shopy-zneuzivaji-nakupy-vanocnich-darku-pomaha-jim-i-ai-380442",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kandidát na francouzského prezidenta Lisnard zahájil kampaň",
+      "summary": "Pravicový prezidentský kandidát David Lisnard v Lyonu oficiálně zahájil prezidentskou kampaň před zraky dvanácti tisíc svých příznivců. Podle posledních průzkumů by ve druhém kole porazil…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-13T19:14:13+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kandidat-na-francouzskeho-prezidenta-lisnard-zahajil-kampan-380443",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "EU chystá konec návykových sítí a AI pro děti. Omezení mají být přísná",
+      "summary": "Konec nekonečného scrollování a návykových triků? Evropská unie chystá nařízení Kids Act, které má dětem zajistit bezpečnější, méně návykový a méně agresivní internet. Platformy, hry…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-13T18:30:00+01:00",
+      "url": "https://www.denik.cz/evropa/eu-chysta-konec-navykovych-siti-a-ai-pro-deti-omezeni-maji-byt-prisna/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusko se připravilo na odražení evropského útoku, tvrdí Putin",
+      "summary": "Rusko se připravilo na odražení evropského útoku, prohlásil podle webu Independent ruský prezident Vladimir Putin. V rozhovoru s ruskou televizní stanicí Vesti, ze kterého britský…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-13T18:15:00+01:00",
+      "url": "https://www.denik.cz/evropa/rusko-se-pripravilo-na-odrazeni-evropskeho-utoku-tvrdi-putin/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Srbsko po explozích v továrně zpřísnilo ochranu armády a zbrojovek",
+      "summary": "Srbsko zpřísnilo bezpečnostní opatření v objektech armády a zbrojního průmyslu, uvedl v neděli předseda parlamentu a úřadující prezident země Aleksandar Čupić. Situace ve městě Barič,…",
+      "source": "Deník",
+      "category": "svet",
+      "published_at": "2026-12-13T18:12:11+01:00",
+      "url": "https://www.denik.cz/evropa/srbsko-po-explozich-v-tovarne-zprisnilo-ochranu-armady-a-zbrojovek/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Gaza si vybírá daň. Mezi izraelskými vojáky přibývá sebevražd, tisíce trpí traumaty",
+      "summary": "Bojové operace posledních tří let stále silněji doléhají na izraelskou armádu. Od začátku letošního roku spáchalo sebevraždu 23 vojáků a důstojníků, což je nejvyšší roční…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-13T16:29:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/mezi-izraelskymi-vojaky-pribyva-sebevrazd-tisice-trpi-traumaty.A261202_160146_zahranicni_meli",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Nevyřešil by to.“ Babiš překvapil důvodem, proč Klempíř nemůže mluvit o televizi a rozhlase",
+      "summary": "Přestože už bylo z dřívějších náznaků premiéra Andreje Babiše zřejmé, že budoucnost České televize a Českého rozhlasu není v rukou ministra kultury Oto Klempíře, pod…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-13T17:24:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/aktualne-promeny-ceska/nevyresil-by-to-babis-prekvapil-duvodem-proc-klempir-nemuze-mluvit-o-televizi-a-rozhlase/r~aaa29a3a60ec902e86d6b6f77cd48bb4/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nový šéf izraelské diplomacie slíbil změnu přístupu, Palestina teď ale nevznikne",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-13T15:33:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/novy-sef-izraelske-diplomacie-slibil-zmenu-pristupu-palestina-ted-ale-nevznikne/2914982",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -41,206 +211,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/ct-babisova-vlada-dostala-v-pruzkumu-kantaru-prumernou-znamku-tri-minus/2914933",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Útočí na ně v tramvajích i na ulici. Ukrajinci se u „hlavního spojence“ bojí i mluvit",
-      "summary": "Polská média v posledních měsících pravidelně popisují různé formy nepřátelského chování vůči Ukrajincům žijícím v Polsku – od nadávek a urážení až po útok nožem.…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-13T13:34:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/utoci-na-ne-v-tramvajich-i-na-ulici-ukrajinci-se-u-hlavniho-spojence-boji-i-mluvit/r~aaa29beff7663ad122c23354bace1819/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Babiš obvinil NÚKIB z toho, že prý „dost nepomáhá proti kyberútokům“",
-      "summary": "Premiér Andrej Babiš (ANO) tvrdí, že Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) „dostatečně nepomáhá s bojem proti kybernetickým útokům“, jde podle něj o…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-13T12:02:55+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-obvinil-nukib-z-toho-ze-pry-dost-nepomaha-proti-kyberutokum-380440",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Žádné porodnice rušit nebudeme, ujišťoval Babiš. Slíbil debatu s hejtmany",
-      "summary": "Premiér Andrej Babiš (ANO) ve svém pravidelném nedělním videu, které zveřejnil na sociální síti, řekl, že porodnice nelze rušit bez debaty s hejtmany. Postup ministerstva…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-13T11:57:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/zadne-porodnice-rusit-nebudeme-reagoval-babis-na-plan-resortu-zdravotnictvi.A261213_101013_domaci_vank",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kantar: ANO oslabilo na 29 pct, STAN posílil na 24,5 pct a stáhl jeho náskok",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-13T12:48:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/kantar-ano-oslabilo-na-29-pct-stan-posilil-na-245-pct-a-stahl-jeho-naskok/2914920",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Lékaři v Gaze zachránili dítě z těla mrtvé matky. Bojuje o život",
-      "summary": "Lékaři v Pásmu Gazy přivedli na svět chlapce poté, co jeho matka i otec zemřeli při izraelském náletu. Dítě při útoku zasáhla střepina, která pronikla…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-13T12:40:00+01:00",
-      "url": "https://www.denik.cz/svet/pasmo-gazy-porod-zachrana-ditete/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Babiš kritizuje NÚKIB kvůli kyberútokům. Opozice útoky osoudila",
-      "summary": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB) dostatečně nepomáhá s bojem proti kybernetickým útokům, je to byrokratický orgán. Premiér Andrej Babiš (ANO) to v…",
-      "source": "Deník",
-      "category": "domaci",
-      "published_at": "2026-12-13T12:36:05+01:00",
-      "url": "https://www.denik.cz/cesko/babis-kritizuje-nukib-kvuli-kyberutokum-podle-nej-urad-neplni-svou-roli/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Vláda i koalice fungují dobře, změny teď nechystám, hodnotí Babiš rok kabinetu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-13T12:16:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/vlada-i-koalice-funguji-dobre-zmeny-ted-nechystam-hodnoti-babis-rok-kabinetu/2914915",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Babiš: Úpravu zákona rušícího poplatky ČT a ČRo by měla koalice probrat 4. ledna",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-13T12:15:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/babis-upravu-zakona-rusiciho-poplatky-ct-a-cro-by-mela-koalice-probrat-4-ledna/2914914",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "STAN v modelu Kantaru znovu posílil, první místo drží ANO",
-      "summary": "Podle listopadového volebního modelu agentury Kantar CZ by překročilo pětiprocentní hranici šest subjektů. První místo zaujímá hnutí ANO s 29 procenty. Na druhém místě je…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-13T11:03:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/stan-v-modelu-kantaru-znovu-posilil-prvni-misto-drzi-ano-380426",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rusko udeřilo na osm ukrajinských oblastí, úřady hlásí mrtvé a raněné",
-      "summary": "Rusko v noci na neděli podniklo údery na osm ukrajinských oblastí. Útoky si vyžádaly nejméně dva mrtvé, dalších 24 lidí utrpělo zranění, informují ukrajinské úřady.…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-13T10:35:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-na-osm-ukrajinskych-oblasti-urady-hlasi-mrtve-a-ranene-380439",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nedělní debata o prvním roce vlády",
-      "summary": "Tématem Nedělní debaty bylo zhodnocení prvního roku vlády premiéra Andreje Babiše (ANO) a také česká zahraniční politika. Pozvání přijali ministr zahraničí Petr Macinka (Motoristé), senátor…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-13T10:30:41+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nedelni-debata-o-prvnim-roce-vlady-380437",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Česko vyměnilo MiGy za Sokoly. Vrtulníky už třicet let pomáhají zachraňovat životy",
-      "summary": "Před třiceti lety Česko vyměnilo stíhačky MiG-29, tehdy nejmodernější stroje ve výzbroji svého letectva, za polské vrtulníky Sokol. Obchod tehdy u některých expertů vyvolal pochybnosti.…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-13T10:13:09+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cesko-vymenilo-migy-za-sokoly-vrtulniky-uz-tricet-let-pomahaji-zachranovat-zivoty-380433",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Smrt makaka Punche: Veterináři bojovali o jeho život. Zoo chystá rozloučení",
-      "summary": "Smrt oblíbeného makaka Punche zasáhla lidi po celém světě. Starosta japonské Ičikawy nyní zveřejnil podrobnosti o posledních okamžicích jeho života. V pátek mu začal slábnout…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-13T10:50:00+01:00",
-      "url": "https://www.denik.cz/svet/smrt-makaka-punche-pricina-podrobnosti-rozlouceni/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Žádné porodnice rušit nebudeme,“ slibuje Babiš. Postup ministerstva kritizuje",
-      "summary": "Porodnice podle premiéra Andreje Babiše (ANO) nelze rušit od stolu bez debaty s hejtmany. Postup ministerstva zdravotnictví, které podle vyjádření hejtmana Jihočeského kraje Martina Kuby…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-13T10:44:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/zadne-porodnice-rusit-nebudeme-slibuje-babis-postup-ministerstva-kritizuje/r~aaa29fd88452992ab2636bb5b1837baa/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Dělá zázraky.“ Putinův klíčový exporadce promluvil. Nepotěší ani Západ, ani Kreml",
-      "summary": "Bývalý Putinův poradce a otec ruské privatizace Anatolij Čubajs, který po odchodu z Ruska zmizel z veřejného prostoru, se v exilu před několika dny vrátil…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-13T10:38:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/dela-zazraky-putinuv-klicovy-exporadce-promluvil-nepotesi-ani-zapad-ani-kreml/r~aaa296783e9f63a796cdae6fbd71bc94/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruské noční útoky na osm ukrajinských oblastí mají dvě oběti a 24 zraněných",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-13T10:18:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ruske-nocni-utoky-na-osm-ukrajinskych-oblasti-maji-dve-obeti-a-24-zranenych/2914889",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Počet obětí výbuchů v srbské továrně vzrostl na třináct, píše AP",
-      "summary": "Počet obětí sobotních explozí v továrně na výbušniny v srbském městě Barić vzrostl na třináct poté, co záchranáři objevili další dvě těla v domech v…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-13T09:02:15+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/srbsko-drzi-statni-smutek-za-obeti-explozi-v-barici-380436",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rusko chystá armádu u hranic NATO. Zelenskyj odhalil plány Kremlu",
-      "summary": "Rusko podle ukrajinského prezidenta Volodymyra Zelenského plánuje v Kaliningradské oblasti umístit novou armádu čítající více než 40 tisíc vojáků. Ukrajinská vojenská rozvědka získala dokumenty, které…",
-      "source": "Deník",
-      "category": "svet",
-      "published_at": "2026-12-13T08:48:00+01:00",
-      "url": "https://www.denik.cz/evropa/ruska-armada-v-kaliningradu-destabilizace-evropy/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "V Tel Avivu protestovali proti vládě Eisenkota, policie zadržela 24 lidí",
-      "summary": "Policie v Izraeli zadržela 24 demonstrantů podezřelých z výtržnictví, házení kamenů a napadení policistů při protestech proti nové vládě premiéra Gadiho Eisenkota, uvedl server Ynet.…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-13T06:49:03+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-tel-avivu-protestovali-proti-vlade-eisenkota-policie-zadrzela-24-lidi-380435",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Zelenského Trump nepozval, Putin se připojí přes aplikaci. V Miami se sejde G20",
-      "summary": "Ruský vládce Vladimir Putin se příští týden na dálku zúčastní summitu G20 v americkém Miami, a to přes aplikaci Zoom. Americký prezident Donald Trump to…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-12-13T07:23:55+01:00",
-      "url": "https://cnn.iprima.cz/zelenskeho-trump-nepozval-putin-se-pripoji-pres-aplikaci-v-miami-se-sejde-g20-529715",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -251,9 +221,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 18,
       "selected": 7,
-      "free_articles_checked": 8
+      "free_articles_checked": 7
     },
     {
       "name": "iROZHLAS",
@@ -261,7 +231,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 16,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,7 +241,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 15,
       "selected": 5,
       "free_articles_checked": 8
     },
@@ -281,7 +251,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,7 +261,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 16,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,9 +271,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 3,
-      "free_articles_checked": 4
+      "candidates": 3,
+      "selected": 2,
+      "free_articles_checked": 2
     },
     {
       "name": "Deník",
@@ -311,8 +281,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 17,
-      "selected": 4,
+      "candidates": 15,
+      "selected": 3,
       "free_articles_checked": 4
     },
     {
@@ -321,9 +291,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 16,
-      "selected": 4,
-      "free_articles_checked": 6
+      "candidates": 15,
+      "selected": 3,
+      "free_articles_checked": 4
     },
     {
       "name": "CNN Prima NEWS",
@@ -331,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 6,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -341,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 2,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 0,
+      "candidates": 4,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 18,
       "selected": 0,
       "free_articles_checked": 0
     }
