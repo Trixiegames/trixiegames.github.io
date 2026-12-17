@@ -1,10 +1,190 @@
 {
-  "updated_at": "2026-12-17T00:55:55.354655+00:00",
+  "updated_at": "2026-12-17T07:16:17.597522+00:00",
   "window_hours": 24,
   "articles": [
     {
+      "title": "Trump vetoval zákon nařizující zveřejnit další dokumenty v případu Epstein",
+      "summary": "Americký prezident Donald Trump vetoval zákon, kterým by bylo ministerstvo spravedlnosti nuceno zveřejnit další dokumenty týkající se odsouzeného sexuálního delikventa Jeffreyho Epsteina, napsala agentura Reuters.…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:51:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/donald-trump-jeffrey-epstein-dokumenty-veto.A261217_073206_zahranicni_ptac",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump vetoval zveřejnění dalších dokumentů v případu Epstein",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T07:45:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/trump-vetoval-zverejneni-dalsich-dokumentu-v-pripadu-epstein/2916864",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Mějte zásoby jídla a hotovost, radí novozélandská vláda lidem kvůli kybertútokům",
+      "summary": "Novozélandské úřady v prvním doporučení týkajícím se kybernetických hrozeb radí občanům, aby se zásobili potravinami, toaletním papírem a hotovostí na tři dny a připravili se…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:11:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kyberutok-novy-zeland-hrozba-blackout.A261217_071116_zahranicni_ptac",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Jednoho mrtvého a nejméně 23 zraněných si vyžádal ruský útok na Záporoží",
+      "summary": "Při ruských útocích zahynul v noci na dnešek v Záporoží jeden člověk a dalších nejméně 23 lidí, včetně dvou dětí, bylo zraněno. Na platformě Telegram…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:11:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zaporozi-rusky-utok-rusko-ukrajina.A261217_065313_zahranicni_ptac",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "USA míří k omezení prodeje čínských aut, Senát schválil klíčový zákon",
+      "summary": "Americký Senát ve středu jednomyslně schválil legislativu, která může zakázat prodej čínských vozidel ve Spojených státech po období do roku 2042. Ministerstvo obchodu by zároveň…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:53:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/usa-miri-k-omezeni-prodeje-cinskych-aut-senat-schvalil-klicovy-zakon/r~aaa2933e43837780bfde3cc5721bb3b3/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Median: ANO si v listopadu pohoršilo na 30 %, STAN zůstalo na 18,5 %",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T06:47:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/median-ano-si-v-listopadu-pohorsilo-na-30-stan-zustalo-na-185-/2916846",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Lídři EU znovu podpořili Ukrajinu a chtějí omezit vydávání víz Rusům",
+      "summary": "Evropská unie bude pokračovat v politické, finanční, vojenské a humanitární podpoře Ukrajiny, která se brání ruské agresi. Vyzvala k urychlenému zavedení zákazu udělování víz současným…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:40:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/lidri-eu-znovu-podporili-ukrajinu-a-chteji-omezit-vydavani-viz-rusum/r~aaa298fb18fe36e61478573d0d1a8786/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Podpora ANO klesla na 30 procent, ze Sněmovny by vypadli vládní Motoristé",
+      "summary": "Podpora hnutí ANO podle listopadového volebního modelu agentury Median klesla o dva body na 30 %. Druhé by skončilo hnutí STAN s 18,5 procenta. Do…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T05:38:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/median-ano-stan-snemovna.A261217_063802_domaci_ptac",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Inverze drží Česko v šedi, po víkendu se ochladí a na horách bude sněžit",
+      "summary": "Do začátku příštího týdne se v Česku udrží inverzní počasí. Stojí za ním příliv teplého vzduchu od jihu na přední straně tlakové níže, která postupuje…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T05:36:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/inverze-pocasi-oblacno.A261217_055444_domaci_ptac",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Senát USA schválil zákon, který může zakázat prodej čínských aut až do roku 2042",
+      "summary": "Americký Senát ve středu jednomyslně schválil legislativu, která může zakázat prodej čínských vozidel ve Spojených státech po období do roku 2042. Ministerstvo obchodu by zároveň…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-17T05:31:54+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/senat-usa-schvalil-zakon-ktery-muze-zakazat-prodej-cinskych-aut-az-do-roku-2042-380552",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropští zpravodajci překvapivě o Rusku. Největším rizikem nejsou cíle Kremlu",
+      "summary": "Podle hodnocení evropských zpravodajských služeb současná hybridní válka neznamená, že se Rusko připravuje na válku s NATO. Evropské zpravodajské služby se naopak domnívají, že Rusko…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T06:25:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/evropsti-zpravodajci-prekvapive-o-rusku-nejvetsim-rizikem-nejsou-cile-kremlu/r~aaa29051d6ce52cd60afb35b92d28e5a/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Čapí hnízdo ve Sněmovně. Poslanci budou omezovat pravomocí odvolacích soudů",
+      "summary": "Sněmovna má začít projednávat novelu trestního, která omezí pravomoci odvolacích soudů. Ty mají přijít o možnost nařizovat nižším soudům, co zjišťovat, z čeho vycházet a…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T05:20:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-trestni-rad-omezeni-pravomoci-odvolacich-soudu-prvni-cteni.A261217_053306_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Summit EU slíbil další podporu Ukrajině a vyzval k omezení vydávání víz Rusům",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T05:55:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/summit-eu-slibil-dalsi-podporu-ukrajine-a-vyzval-k-omezeni-vydavani-viz-rusum/2916687",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Šéfka EK: EU se dohodla na otevření posledních vyjednávacích kapitol s Ukrajinou",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T05:55:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/sefka-ek-eu-se-dohodla-na-otevreni-poslednich-vyjednavacich-kapitol-s-ukrajinou/2916773",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropa buduje zásoby za miliardy. Na jednu z nejvážnějších hrozeb ale není připravena",
+      "summary": "Pět mrtvých, 22 nakažených a rozsáhlá bezpečnostní krize. Takové následky měly antraxové útoky v USA v roce 2001. O čtvrt století později investuje Evropská unie…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/ostre-varovani-evropa-neni-pripravena-na-biologicke-hrozby-reseni-pritom-existuje/r~aaa2922cbfc7af2eb9160901c8240754/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zabral pozemek města. Enrico Lakatoš drží radnici v šachu, tvrdí místní a mají strach",
+      "summary": "Těžko uvěřitelný příběh zažívají obyvatelé okrajové části Pardubic. Zatímco u jednoho z majitelů domů místní stavební úřad postupuje mimořádně vstřícně, jinde prý úředníci uplatňují přísný…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/zabral-pozemek-mesta-enrico-lakatos-drzi-radnici-v-sachu-tvrdi-mistni-a-maji-strach/r~aaa291c1f24d6a6ec4a9237f3ed67b99/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Poslanci by mohli zahájit debatu o omezení pravomocí odvolacích soudů",
+      "summary": "Zákonodárci by mohli na čtvrteční schůzi zahájit debatu o novele trestního řádu, jež má mimo jiné omezit pravomoci odvolacích soudů. V úvodním kole je také…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-17T03:33:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/poslanci-by-mohli-zahajit-debatu-o-spornem-omezeni-pravomoci-odvolacich-soudud-380548",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kanada čelí hrozbám z Ruska, Íránu a Číny, varoval šéf tajné služby",
+      "summary": "Okolnosti letošních střeleb u amerického konzulátu a synagog v Torontu podle šéfa kanadské tajné služby (CSIS) Dana Rogerse naznačují možné zapojení íránského režimu, uvedla agentura…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-17T01:41:55+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kanada-celi-hrozbam-z-ruska-iranu-a-ciny-uvedl-sef-tajne-sluzby-380549",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
       "title": "Summit EU uzavřela krátká debata se Zelenským. O rozpočtu budou lídři jednat v lednu",
-      "summary": "Summit Evropské unie v Bruselu skončil ve středu večer krátkou debatou o Ukrajině, k níž se připojil i prezident Volodymyr Zelenskyj. O dlouhodobém rozpočtu unie…",
+      "summary": "Summit Evropské unie v Bruselu skončil ve středu večer krátkou debatou o Ukrajině, k níž se připojil i prezident Volodymyr Zelenskyj. O dlouhodobém rozpočtu Unie…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-16T23:38:09+00:00",
@@ -33,56 +213,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Summit EU v Bruselu skončil po krátkém jednání o Ukrajině",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-16T23:37:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/summit-eu-v-bruselu-skoncil-po-kratkem-jednani-o-ukrajine/2916687",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Spalovací motory dostaly v europarlamentu šanci. Problémy to nevyřeší, říká Vondra",
-      "summary": "Poslanci Evropského parlamentu chtějí mírnější podmínky pro regulaci automobilového průmyslu. V úterý odsouhlasili 95procentní cíl snížení emisí CO₂ do roku 2035. Evropská komise přitom původně…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-12-16T23:17:24+01:00",
-      "url": "https://cnn.iprima.cz/zakaz-spalovacich-motoru-nebude-absolutni-elektroauta-protezuji-cinu-varuji-europoslanci-530041",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Novým šéfem Evropské centrální banky se stal Španěl Pablo Hernández",
-      "summary": "Prezidenti a premiéři zemí EU dnes formálně jmenovali bývalého guvernéra španělské centrální banky Pabla Hernándeze de Cose novým prezidentem Evropské centrální banky (ECB).",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T23:10:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/novym-sefem-evropske-centralni-banky-se-stal-spanel-pablo-hernandez/r~aaa29818d30b7f61959e5b2f42572eef/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Papež dal prezidentovi Izraele najevo znepokojení ohledně Gazy a Západního břehu",
-      "summary": "Papež Lev XIV. dal v telefonátu s izraelským prezidentem Jicchakem Herzogem najevo své znepokojení ohledně humanitární situace v Pásmu Gazy a útoků na civilisty na…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T23:06:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/papez-dal-prezidentovi-izraele-najevo-znepokojeni-ohledne-gazy-a-zapadniho-brehu/r~aaa2988157bb895d50d8e7a4a19dd9b1/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ševčík zvažuje žalobu na Vlčka ze STAN. Důvodem jsou slova o alkoholismu",
-      "summary": "Poslanec Miroslav Ševčík (SPD) zaslal Lukášovi Vlčkovi z hnutí STAN předžalobní výzvu. Ohradil se v ní proti jeho vyjádřením, v nichž ho Vlček opakovaně obvinil…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-16T21:58:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/sevcik-trestni-oznameni-vlcek-hnuti-stan.A261216_185001_domaci_jira",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Senát odmítl příspěvek 2000 Kč k penzím, peníze chce použít adresněji",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -103,26 +233,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Putin válku rozpoutal, musí ji i ukončit, řekl Jetten. Kritizoval jeho účast na G20",
-      "summary": "Nizozemský premiér Rob Jetten uvítal přítomnost ukrajinského prezidenta Volodymyra Zelenského na středečním večerním summitu EU v Bruselu. Zároveň zkritizoval nedávné video vystoupení ruského prezidenta Vladimira…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T21:38:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/jetten-frederiksenova-putin-ucast-summit-g20-zelensky.A261216_221020_zahranicni_linh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Lidovci přišli o výraznou osobnost, tvrdí Zeman. Hladík Svobodu označil za pátou kolonu",
-      "summary": "Lidovci vítají odchod svého někdejšího předsedy Cyrila Svobody ze strany. Zastali se ho naopak Radek Vondráček z hnutí ANO nebo bývalý prezident Miloš Zeman. Podle…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-16T21:09:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/cyril-svoboda-kdu-csl-lidovci-zeman-vondracek-hladik-grolich.A261216_205146_domaci_linh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Italské děti do patnácti let si nebudou smět založit účet na sociálních sítích",
       "summary": "Italské děti do patnácti let si nebudou smět na sociálních sítích založit vlastní účet, schválil to tamní parlament. V období od třinácti do patnácti let…",
       "source": "ČT24",
@@ -133,112 +243,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Tusk chce přesvědčit lídry V4, aby podpořili otevření dalších kapitol s Kyjevem",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-16T21:24:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/tusk-chce-presvedcit-lidry-v4-aby-podporili-otevreni-dalsich-kapitol-s-kyjevem/2916773",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Klempířova žena získala zakázku resortu, kde působil. Ministr střet zájmů odmítá",
-      "summary": "Firma manželky ministra kultury Oty Klempíře získala v minulosti téměř dva miliony korun od ministerstva práce a sociálních věcí (MPSV) na tvorbu edukačních videí týkajících…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-16T19:44:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/zakazka-od-mpsv-manzelka-ministr-kultury-na-rezortu-pusobil-i-klempir.A261216_124204_domaci_jira",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Nedopatření“. Izraelská armáda zasáhla vojáky OSN v Sýrii, zemřeli čtyř lidé",
-      "summary": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Zemřeli čtyři vojáci z Nepálu, oznámil…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T19:43:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelska-armada-uvedla-ze-nedopatrenim-zasahla-vojaky-osn-na-jihu-syrie.A261216_160045_zahranicni_kha",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Izraelská palba na zařízení mise OSN v Sýrii zabila čtyři vojáky z Nepálu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-16T20:42:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/izraelska-palba-na-zarizeni-mise-osn-v-syrii-zabila-ctyri-vojaky-z-nepalu-/2916584",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Česko bude letos nejhorší v NATO, napsal Rutte Babišovi",
-      "summary": "Česko podle šéfa Severoatlantické aliance (NATO) Marka Rutteho ani letos nesplní závazek dávat na obranu aspoň dvě procenta HDP a s očekávaným výsledkem 1,86 procenta…",
+      "title": "Cyril Svoboda vystoupil z KDU-ČSL",
+      "summary": "Bývalý předseda KDU-ČSL a někdejší ministr zahraničí Cyril Svoboda vystoupil ze strany. Řekl to v rozhovoru pro DVTV, informaci následně potvrdil agentuře ČTK. Svoboda minulý…",
       "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-16T18:36:38+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cesko-bude-letos-nejhorsi-v-nato-napsal-rutte-babisovi-380540",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Rozzlobený pták.“ Únik z tajné konverzace ukázal, kdo ve skutečnosti brání míru na Ukrajině",
-      "summary": "Přátelství amerického prezidenta Donalda Trumpa s ruským vůdcem Vladimirem Putinem brání pokroku v jednáních o ukončení války na Ukrajině. To napsal britský velvyslanec ve Washingtonu…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T19:16:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/rozzlobeny-ptak-unik-z-tajne-konverzace-ukazal-kdo-ve-skutecnosti-brani-miru-na-ukrajine/r~aaa29618af156729f4569d9aa6a6fa8a/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Bývalý předseda KDU-ČSL Cyril Svoboda vystoupil ze strany",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-16T18:07:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/byvaly-predseda-kdu-csl-cyril-svoboda-vystoupil-ze-strany-/2915963",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Lidovci ho chtěli vyhodit, Svoboda je předběhl. Ze strany vystoupil sám",
-      "summary": "Bývalý předseda lidovců Cyril Svoboda vystoupil z KDU-ČSL. Rozhodl se tak poté, co proti němu vedení strany v čele s Janem Grolichem veřejně vystoupilo kvůli…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-16T17:59:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/cyril-svoboda-odchazi-ze-strany-lidovci-pritom-chteli-jednat-o-jeho-vylouceni/r~aaa291b1f321a07cf9e659d90c652a68/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rusko vystupňuje hybridní útoky proti Evropě, varuje šéf lotyšské tajné služby",
-      "summary": "Egils Zviedris, ředitel Úřadu pro ochranu ústavy (SAB), jedné ze tří lotyšských zpravodajských služeb, zveřejnil na webu úřadu hodnocení současné bezpečnostní situace v regionu a…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-16T16:04:55+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-vystupnuje-hybridni-utoky-proti-evrope-varuje-sef-lotysske-tajne-sluzby-380539",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nedopatřením jsme zasáhli vojáky OSN, přiznali Izraelci. Minimálně dva mrtví",
-      "summary": "Izraelská armáda ve středu odpoledne uvedla, že její dělostřelectvo nedopatřením zasáhlo zařízení vojáků z mise OSN na jihu Sýrie. Generální tajemník OSN António Guterres uvedl,…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-16T16:13:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/nedopatrenim-jsme-zasahli-vojaky-osn-priznali-izraelci-minimalne-dva-mrtvi/r~aaa2918ab5934aa9d9ca35dbf2e41f83/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "R5M: Ministerstvo kultury podalo trestní oznámení na Stehlíka | Rusko a Ukrajina si vyměnily zajatce | Počet českých vojáků ve východním křídle NATO klesne",
-      "summary": "",
-      "source": "Deník N",
-      "category": "domaci",
-      "published_at": "2026-12-16T06:03:32+00:00",
-      "url": "https://denikn.cz/newsletter/2291370/ministerstvo-kultury-podalo-trestni-oznameni-na-stehlika-rusko-a-ukrajina-si-vymenily-zajatce-pocet-ceskych-vojaku-ve-vychodnim-kridle-nato-klesne/",
+      "published_at": "2026-12-16T17:00:02+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/cyril-svoboda-vystoupil-z-kdu-csl-380544",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -252,7 +262,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 18,
-      "selected": 4,
+      "selected": 6,
       "free_articles_checked": 8
     },
     {
@@ -261,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 25,
+      "candidates": 21,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,7 +281,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 20,
+      "candidates": 21,
       "selected": 7,
       "free_articles_checked": 8
     },
@@ -281,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,9 +311,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 10,
       "selected": 5,
-      "free_articles_checked": 5
+      "free_articles_checked": 7
     },
     {
       "name": "Deník",
@@ -311,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 21,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 19,
-      "selected": 5,
-      "free_articles_checked": 5
+      "candidates": 20,
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -331,9 +341,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 17,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "E15",
@@ -341,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,9 +371,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
-      "selected": 1,
-      "free_articles_checked": 1
+      "candidates": 7,
+      "selected": 0,
+      "free_articles_checked": 0
     },
     {
       "name": "Respekt",
@@ -371,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 7,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     }
