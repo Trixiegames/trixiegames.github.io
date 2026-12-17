@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-17T19:44:08.974027+00:00",
+  "updated_at": "2026-12-17T23:37:20.441115+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Lidé si dnes připomenou prezidenta Havla při výročí jeho úmrtí",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-18T00:10:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/lide-si-dnes-pripomenou-prezidenta-havla-pri-vyroci-jeho-umrti/2917340",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Poslanci přerušili boj o „lex Čapí hnízdo“. Mělo být další hlasování ve 4:36",
+      "summary": "Boj o omezení pravomocí odvolacích soudů, čemuž hlavně opozice říká lex Čapí hnízdo, zaměstnal dlouho do noci poslanci. Zhruba půl hodiny před půlnocí přerušili na…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T23:00:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-trestni-rad-omezeni-pravomoci-odvolacich-soudu-prvni-cteni.A261217_053306_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sněmovna přerušila debatu ke spornému zúžení pravomocí odvolacích soudů",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T23:36:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/snemovna-prerusila-debatu-ke-spornemu-zuzeni-pravomoci-odvolacich-soudu/2917318",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kongres přehlasoval Trumpovo veto. Další dokumenty k Epsteinovi vyjdou na světlo",
+      "summary": "Americký Kongres ve čtvrtek přehlasoval středeční veto, které prezident Donald Trump uplatnil vůči zákonu, podle něhož ministerstvo spravedlnosti musí zveřejnit další dokumenty týkající se odsouzeného…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T21:55:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/snemovna-reprezentantu-prehlasovala-trumpovo-veto-k-epsteinovym-spisum.A261217_165625_zahranicni_bro",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Sněmovna bude hlasovat o návrzích ke sporné novele trestního řádu v pátek ve 4:36",
+      "summary": "Sněmovna by měla hlasovat o návrzích k novele se zúžením pravomocí odvolacích soudů v pátek ve 04:36. Koalice původně chtěla dřívější hodinu. Podpořila ale protinávrh…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T22:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/snemovna-bude-hlasovat-o-navrzich-ke-sporne-novele-trestniho-radu-v-patek-ve-4-36/r~aaa296316c836113ba332606098da33a/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nové jaderné střely, ponorky a bombardéry. Putin nastínil modernizaci ruské armády",
+      "summary": "Ruský prezident Vladimir Putin ve čtvrtek avizoval budování nových střel schopných nést jaderné hlavice a také nových ponorek a bombardérů. V souvislosti s úsilím o…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T21:18:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-nastinil-plany-modernizace-ruske-armady.A261217_215725_zahranicni_sile",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Orlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku",
+      "summary": "Energetická skupina Orlen ve čtvrtek kvůli kybernetickému útoku uzavřela všechny své čerpací stanice na Slovensku. Opatření platí do odvolání. Mluvčí společnosti Klaudiu Hrdličkovou citovala slovenská…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-17T19:30:34+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/orlen-kvuli-kybernetickemu-utoku-uzavrel-cerpaci-stanice-na-slovensku-380577",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Nová ruská armáda u hranic NATO? Moskva chce poslat tisíce vojáků do Kaliningradu",
       "summary": "Ukrajinský prezident Volodymyr Zelenskyj nedávno uvedl, že Moskva plánuje nasazení desítek tisíc vojáků do ruské exklávy Kaliningrad, kde jich je nyní pouze malý zlomek. Takové…",
@@ -13,22 +83,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Kongres přehlasoval Trumpovo veto, resort musí zveřejnit Epsteinovy spisy",
+      "title": "Kongres přehlasoval Trumpovo veto, vláda musí zveřejnit Epsteinovy spisy",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-17T20:19:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/-kongres-prehlasoval-trumpovo-veto-resort-musi-zverejnit-epsteinovy-spisy/2916864",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kongres přehlasoval Trumpovo veto. Další dokumenty k Epsteinovi vyjdou na světlo",
-      "summary": "Americký Kongres ve čtvrtek přehlasoval středeční veto, které prezident Donald Trump uplatnil vůči zákonu, podle něhož ministerstvo spravedlnosti musí zveřejnit další dokumenty týkající se odsouzeného…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T19:15:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/snemovna-reprezentantu-prehlasovala-trumpovo-veto-k-epsteinovym-spisum.A261217_165625_zahranicni_bro",
+      "url": "https://www.ceskenoviny.cz/zpravy/-kongres-prehlasoval-trumpovo-veto-vlada-musi-zverejnit-epsteinovy-spisy/2916864",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -39,16 +99,6 @@
       "category": "svet",
       "published_at": "2026-12-17T19:13:00+00:00",
       "url": "https://www.idnes.cz/zpravy/zahranicni/eu-po-explozich-poskytne-srbsku-60-milionu-eur-ursula-von-der-leyenova.A261217_194947_zahranicni_sile",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Čapí hnízdo ve Sněmovně. Poslanci jednají o návrhu, který omezí odvolací soudy",
-      "summary": "Sněmovna začala projednávat novelu trestního řádu, která omezí pravomoci odvolacích soudů. Ty mají přijít o možnost nařizovat nižším soudům, co zjišťovat, z čeho vycházet a…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T19:08:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-trestni-rad-omezeni-pravomoci-odvolacich-soudu-prvni-cteni.A261217_053306_domaci_kop",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -83,32 +133,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "V hodnocení kandidátů na předsedu ÚHOS vyhrál Mlsna, uvedl Babiš",
-      "summary": "V hodnocení uchazečů o místo předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) skončil na prvním místě Petr Mlsna, kterému na začátku prosince vypršel šestiletý mandát.…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T17:49:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/hodnoceni-kandidatu-na-sefa-uohs-vyhral-mlsna-uvedl-babis-chce-to-probrat-s-partnery.A261217_182831_domaci_votr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Britský premiér chystá revoluci. Chce zrušit nevolenou Sněmovnu lordů",
       "summary": "Labouristický premiér Andy Burnham uvedl, že chce nevolenou horní komoru britského parlamentu nahradit komorou složenou ze zástupců zemí a regionů Spojeného království. Informuje o tom…",
       "source": "Aktuálně.cz",
       "category": "svet",
       "published_at": "2026-12-17T18:45:00+01:00",
       "url": "https://zpravy.aktualne.cz/zahranici/britsky-premier-chysta-revoluci-chce-zrusit-nevolenou-snemovnu-lordu/r~aaa299752c86d0f134e5dec5c42368ac/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "USA míří k zákazu čínských aut. Zákon prošel oběma komorami Kongresu",
-      "summary": "Americká Sněmovna reprezentantů den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Z bezpečnostních důvodů by…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T17:40:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/snemovna-reprezentantu-usa-prijala-zakon-o-zakazu-prodeje-cinskych-aut.A261217_180723_eko-zahranicni_sile",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -183,36 +213,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Klempíř odvolal Churtajevu kvůli manažerským schopnostem",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T17:54:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/klempir-odvolal-churtajevu-kvuli-manazerskym-schopnostem/2917237",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Výši příjmů ČT a ČRo od státu určí Babiš, uvedl Klempíř",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T17:31:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/-vysi-prijmu-ct-a-cro-od-statu-urci-babis-uvedl-klempir/2916959",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Cesta generála Hlaváče na Ukrajinu má zelenou. Pojede s Macinkou, oznámil Babiš",
-      "summary": "Náčelník generálního štábu Miroslav Hlaváč navštíví Ukrajinu jako člen delegace v čele s ministrem zahraničí Petrem Macinkou (Motoristé). Oznámil to ve čtvrtek při interpelacích ve…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T17:03:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/cesta-generala-hlavace-na-ukrajinu-ma-zelenou-pojede-s-macinkou-oznamil-babis/r~aaa29277eafaf16190ce58fa9399795c/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Prezident podepsal státní rozpočet na rok 2027",
       "summary": "Prezident Petr Pavel podepsal státní rozpočet na rok 2027, oznámil. Schodek se proti letošku zvýší o 76 miliard korun na 386 miliard korun. Pavel už…",
       "source": "ČT24",
@@ -234,7 +234,7 @@
     },
     {
       "title": "Megaspeed pašovala čipy Nvidie do Číny, připustil Lutnick při slyšení v Senátu",
-      "summary": "Americký ministr obchodu Howard Lutnick připustil před bankovním výborem Senátu USA, že „určité procento“ z čipů společnosti Nvidia bylo do Číny propašováno firmou Megaspeed. Někteří…",
+      "summary": "Americký ministr obchodu Howard Lutnick připustil před bankovním výborem Senátu USA, že „určité procento“ z čipů společnosti Nvidia bylo do Číny propašováno firmou Megaspeed. Podle…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-17T14:04:27+00:00",
@@ -262,8 +262,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 21,
-      "selected": 7,
-      "free_articles_checked": 7
+      "selected": 8,
+      "free_articles_checked": 8
     },
     {
       "name": "iROZHLAS",
@@ -271,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 19,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 12,
       "selected": 4,
       "free_articles_checked": 4
     },
@@ -321,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 21,
+      "candidates": 22,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 20,
-      "selected": 6,
-      "free_articles_checked": 6
+      "candidates": 18,
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "CNN Prima NEWS",
@@ -341,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -391,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
