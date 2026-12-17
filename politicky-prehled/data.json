@@ -1,84 +1,244 @@
 {
-  "updated_at": "2026-12-17T14:25:21.161507+00:00",
+  "updated_at": "2026-12-17T19:44:08.974027+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "V nové Radě pro výzkum ministra Červeného zbyl z původních 26 členů jediný",
-      "summary": "V nové Radě pro výzkum, vývoj a inovace, která nahrazuje dosavadní Vědeckou radu ministra životního prostředí, zasedne pouze jeden člen původní rady z 26. Řekl…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T14:14:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/rada-pro-vyzkum-vyvoj-a-inovace-zmena-ministr-igor-cerveny.A261217_121022_domaci_iluj",
+      "title": "Nová ruská armáda u hranic NATO? Moskva chce poslat tisíce vojáků do Kaliningradu",
+      "summary": "Ukrajinský prezident Volodymyr Zelenskyj nedávno uvedl, že Moskva plánuje nasazení desítek tisíc vojáků do ruské exklávy Kaliningrad, kde jich je nyní pouze malý zlomek. Takové…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T20:27:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/nova-ruska-armada-u-hranic-nato-moskva-chce-poslat-tisice-vojaku-do-kaliningradu/r~aaa2929304d26e62a835ab0f8e3d578a/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Kauza Nvidie pokračuje slyšením ministra obchodu Lutnick v Kongresu USA",
-      "summary": "Americký ministr obchodu Howard Lutnick vypovídá před bankovním výborem Senátu USA. Bude odpovídat na otázky, jestli v kauze společnosti Nvidia postupoval v souladu s národní…",
+      "title": "Kongres přehlasoval Trumpovo veto, resort musí zveřejnit Epsteinovy spisy",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T20:19:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/-kongres-prehlasoval-trumpovo-veto-resort-musi-zverejnit-epsteinovy-spisy/2916864",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kongres přehlasoval Trumpovo veto. Další dokumenty k Epsteinovi vyjdou na světlo",
+      "summary": "Americký Kongres ve čtvrtek přehlasoval středeční veto, které prezident Donald Trump uplatnil vůči zákonu, podle něhož ministerstvo spravedlnosti musí zveřejnit další dokumenty týkající se odsouzeného…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T19:15:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/snemovna-reprezentantu-prehlasovala-trumpovo-veto-k-epsteinovym-spisum.A261217_165625_zahranicni_bro",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Na obnovu 60 milionů eur. EU podpoří Srbsko po ničivých explozích v Bariči",
+      "summary": "Evropská unie poskytne Srbsku 60 milionů eur (téměř 1,5 miliardy Kč) na odstranění následků po sobotních explozích v továrně na výbušniny. Srbsko po tragédii aktivovalo…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T19:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/eu-po-explozich-poskytne-srbsku-60-milionu-eur-ursula-von-der-leyenova.A261217_194947_zahranicni_sile",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Čapí hnízdo ve Sněmovně. Poslanci jednají o návrhu, který omezí odvolací soudy",
+      "summary": "Sněmovna začala projednávat novelu trestního řádu, která omezí pravomoci odvolacích soudů. Ty mají přijít o možnost nařizovat nižším soudům, co zjišťovat, z čeho vycházet a…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T19:08:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-trestni-rad-omezeni-pravomoci-odvolacich-soudu-prvni-cteni.A261217_053306_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Polský soud nařídil matrice zapsat rodný list s dvěma ženami coby rodiči",
+      "summary": "Soud v jihopolském Krakově nařídil matričnímu úřadu, aby registroval zahraniční rodný list, v němž jsou jako rodiče uvedeny dvě ženy. Je to přelomové rozhodnutí pro…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-17T19:04:53+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/prelomove-rozhodnuti-polsky-soud-naridil-matrice-zapsat-rodny-list-s-dvema-zenami-coby-rodici-380576",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "O zahození kariéry se mluvit nedá, s Víchem je to prefabrikovaná story, říká Zůna",
+      "summary": "SPD se chová zodpovědně, ministru obrany nediktuje, co má dělat, prohlásil v Interview ČT24 šéf resortu Jaromír Zůna (za SPD). Odmítl také, že by úřad…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-17T18:33:57+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/o-zahozeni-kariery-se-mluvit-neda-s-vichem-je-to-prefabrikovana-story-rika-zuna-380575",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Jsme rozpočtoví jestřábi EU, míní Schillerová. Turek má ke schodku výhrady",
+      "summary": "S výší schodku státního rozpočtu není spokojený ani poslanec Filip Turek. Od resortů prý očekával větší úspory. Reagoval tak pro iDNES.cz na kritiku prezidenta Petra…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T18:04:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/reakce-prezident-rozpocet-turek-zuna-schillerova-vondracek.A261217_173441_domaci_linh",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V hodnocení kandidátů na předsedu ÚHOS vyhrál Mlsna, uvedl Babiš",
+      "summary": "V hodnocení uchazečů o místo předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) skončil na prvním místě Petr Mlsna, kterému na začátku prosince vypršel šestiletý mandát.…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T17:49:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/hodnoceni-kandidatu-na-sefa-uohs-vyhral-mlsna-uvedl-babis-chce-to-probrat-s-partnery.A261217_182831_domaci_votr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Britský premiér chystá revoluci. Chce zrušit nevolenou Sněmovnu lordů",
+      "summary": "Labouristický premiér Andy Burnham uvedl, že chce nevolenou horní komoru britského parlamentu nahradit komorou složenou ze zástupců zemí a regionů Spojeného království. Informuje o tom…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T18:45:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/britsky-premier-chysta-revoluci-chce-zrusit-nevolenou-snemovnu-lordu/r~aaa299752c86d0f134e5dec5c42368ac/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "USA míří k zákazu čínských aut. Zákon prošel oběma komorami Kongresu",
+      "summary": "Americká Sněmovna reprezentantů den po Senátu schválila legislativu, která může zakázat prodej čínských vozidel ve Spojených státech až do roku 2042. Z bezpečnostních důvodů by…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-17T17:40:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/snemovna-reprezentantu-usa-prijala-zakon-o-zakazu-prodeje-cinskych-aut.A261217_180723_eko-zahranicni_sile",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pavel podepsal rozpočet s nárůstem schodku na 386 miliard korun",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T18:32:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/pavel-podepsal-rozpocet-s-narustem-schodku-na-386-miliard-korun/2916188",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš připustil, že je ČR v procentech nejhorší v plnění závazků vůči NATO",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T18:27:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/babis-pripustil-ze-je-cr-v-procentech-nejhorsi-v-plneni-zavazku-vuci-nato/2917251",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Americký Kongres přijal zákon o zákazu prodeje čínských aut",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T18:26:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/americky-kongres-prijal-zakon-o-zakazu-prodeje-cinskych-aut/2916833",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Spojenci dodali Ukrajině v programu PURL pomoc za deset miliard dolarů",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-17T18:16:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/spojenci-dodali-ukrajine-v-programu-purl-pomoc-za-deset-miliard-dolaru/2917247",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zůna si ho protlačil do čela ministerstva. Ani po devíti měsících nemá nutnou prověrku",
+      "summary": "Ministra Jaromíra Zůnu s jeho vrchním zbrojířem Jánem Gurníkem pojí řada věcí. Oba odstartovali svou kariéru v normalizační Československé lidové armádě, oba vstoupili do totalitní…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T18:16:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/zuna-si-ho-protlacil-do-cela-ministerstva-ani-po-deviti-mesicich-nema-nutnou-proverku/r~aaa29a92b0c9230cfeb794ec7d0b34a7/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kvůli riziku kyberútoků odborníci doporučují mít doma hotovost a zásoby na tři dny",
+      "summary": "V souvislosti s kybernetickými útoky využívajícími umělou inteligenci (AI) roste potřeba připravit obyvatele na rizika spojená s narušením běžně využívaných digitálních služeb. Šéf řeckého Národního…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-17T17:15:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kvuli-riziku-kyberutoku-odbornici-doporucuji-mit-doma-hotovost-a-zasoby-na-tri-dny-380571",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V hodnocení uchazečů o místo předsedy ÚOHS skončil na prvním místě Mlsna, řekl Babiš",
+      "summary": "V hodnocení uchazečů o místo předsedy Úřadu pro ochranu hospodářské soutěže (ÚOHS) skončil na prvním místě Petr Mlsna, kterému na začátku prosince vypršel šestiletý mandát.…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-17T16:59:33+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/v-hodnoceni-uchazecu-o-misto-predsedy-uohs-skoncil-na-prvnim-miste-mlsna-rekl-babis-380574",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Klempíř odvolal Churtajevu kvůli manažerským schopnostem",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T17:54:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/klempir-odvolal-churtajevu-kvuli-manazerskym-schopnostem/2917237",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Výši příjmů ČT a ČRo od státu určí Babiš, uvedl Klempíř",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-17T17:31:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/-vysi-prijmu-ct-a-cro-od-statu-urci-babis-uvedl-klempir/2916959",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Cesta generála Hlaváče na Ukrajinu má zelenou. Pojede s Macinkou, oznámil Babiš",
+      "summary": "Náčelník generálního štábu Miroslav Hlaváč navštíví Ukrajinu jako člen delegace v čele s ministrem zahraničí Petrem Macinkou (Motoristé). Oznámil to ve čtvrtek při interpelacích ve…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-17T17:03:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/cesta-generala-hlavace-na-ukrajinu-ma-zelenou-pojede-s-macinkou-oznamil-babis/r~aaa29277eafaf16190ce58fa9399795c/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezident podepsal státní rozpočet na rok 2027",
+      "summary": "Prezident Petr Pavel podepsal státní rozpočet na rok 2027, oznámil. Schodek se proti letošku zvýší o 76 miliard korun na 386 miliard korun. Pavel už…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-17T15:10:12+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/prezident-podepsal-statni-rozpocet-na-rok-2027-380570",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Žáci se v pohybových aktivitách nelepší, zjistila ČŠI. Problém dělá vytrvalost",
+      "summary": "Tělesná zdatnost českých žáků ve srovnání s rokem 2022 stagnuje nebo se zhoršuje, vyplynulo z listopadového měření České školní inspekce. Největší problémy mají děti a…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-17T14:42:25+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zaci-se-v-pohybovych-aktivitach-nelepsi-zjistila-csi-problem-dela-vytrvalost-380568",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Megaspeed pašovala čipy Nvidie do Číny, připustil Lutnick při slyšení v Senátu",
+      "summary": "Americký ministr obchodu Howard Lutnick připustil před bankovním výborem Senátu USA, že „určité procento“ z čipů společnosti Nvidia bylo do Číny propašováno firmou Megaspeed. Někteří…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-17T14:04:27+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/kauza-nvidie-pokracuje-slysenim-ministra-obchodu-lutnick-v-kongresu-usa-380567",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Pryč se Sněmovnou lordů. Burnham představil desetiletý plán pro Británii",
-      "summary": "Labouristický premiér Andy Burnham ve čtvrtek uvedl, že chce nevolenou horní komoru britského parlamentu nahradit komorou složenou ze zástupců zemí a regionů Spojeného království. Sněmovnu…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T13:59:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/britsky-premier-burnham-chce-nahradu-snemovna-lordu-senat.A261217_141803_zahranicni_ikul",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Organizace po schůzce na úřadu vlády trvají na odchodu Klempíře",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T14:54:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/organizace-po-schuzce-na-uradu-vlady-trvaji-na-odchodu-klempire/2915087",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kobra 26 „uštkla“. Stát vybral miliardu na pokutách a doměřené dani z příjmů",
-      "summary": "Stát od března vybral díky nadresortnímu projektu Kobra 26 přímo do rozpočtu zhruba jednu miliardu korun na pokutách a doměřené dani z příjmů. Na tiskové…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T13:52:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/alena-schillerova-finance-kobra-26-rozpocet-miliarda-korun.A261217_131939_domaci_linh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Starosta vyhrožoval novinářce smrtí, půjde na kurz zvládání konfliktů",
-      "summary": "Starosta největšího novozélandského města Aucklandu Wayne Brown absolvuje kurz zvládání konfliktů. Oznámil to ve čtvrtek v prohlášení, v němž se omluvil za vulgární výpad vůči…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T13:37:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/auckland-novy-zeland-brown-konflikt-novinarka-smrt-vyhruzky.A261217_141424_zahranicni_dtt",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Přišel o ruce, Češi se mu složili na nové. Jsem na začátku, říká ukrajinský voják",
-      "summary": "Je to více než rok, kdy mu v bojích u Pokrovska amputoval vybuchlý granát obě ruce. Do rukou lékařů se dostal až po dvanácti hodinách.…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T13:30:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/ukrajinsky-vojak-artem-prisel-o-obe-ruce-cesi-se-mu-slozili-na-protezy.A261217_104606_domaci_jira",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "V sídle španělského Voxu byla policie. Kvůli podezření ze zneužití fondů EU",
-      "summary": "Úřad evropského veřejného žalobce (EPPO) oznámil, že nařídil policejní zásah v sídle španělské strany Vox, která po úspěchu v nedávných volbách nyní jedná o nové…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T13:27:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/v-sidle-spanelskeho-voxu-byla-policie-kvuli-podezreni-ze-zneuziti-fondu-eu.A261217_134317_zahranicni_bro",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -89,126 +249,6 @@
       "category": "domaci",
       "published_at": "2026-12-17T13:24:40+00:00",
       "url": "https://denikn.cz/2293168/rok-s-babisem-deset-textu-ktere-vam-o-jeho-vlade-reknou-skoro-vse/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Českým dárcům vděčí ukrajinský voják za nové bionické protézy",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T14:10:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ceskym-darcum-vdeci-ukrajinsky-vojak-za-nove-bionicke-protezy/2917083",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Varovné výsledky. Fyzická zdatnost žáků je čím dál horší, většina je podprůměrná",
-      "summary": "Listopadové šetření fyzické zdatnosti dětí na základních a středních školách nedopadlo podle České školní inspekce vůbec dobře. Oproti poslednímu měření v roce 2022 se zhoršily…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T13:05:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/zdatnost-deti-zakladni-skoly-plaga-inspekce-zatloukal-telocvik.A261217_115446_domaci_dyn",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Britský premiér chce nahradit Sněmovnu lordů zvoleným Senátem",
-      "summary": "Britský premiér Andy Burnham ve čtvrtek uvedl, že chce nevolenou horní komoru parlamentu země nahradit komorou složenou ze zástupců zemí a regionů Spojeného království. Informuje…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-17T12:39:25+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/britsky-premier-chce-nahradit-snemovnu-lordu-zvolenym-senatem-380566",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Stát díky projektu Kobra 26 vybral už miliardu korun, řekla Schillerová",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T13:22:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/stat-diky-projektu-kobra-26-vybral-uz-miliardu-korun-rekla-schillerova/2916509",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Soud částečně vyhověl žalobě Seznamu na Babiše, premiér se odvolá",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-17T13:20:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/soud-castecne-vyhovel-zalobe-seznamu-na-babise-premier-se-odvola/2917041",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruské útoky v Záporoží a Charkově mají pět obětí",
-      "summary": "Ruské noční údery na ukrajinské město Záporoží nepřežil jeden člověk, dalších 23 osob utrpělo zranění, oznámil náčelník oblastní vojenské správy Mychajlo Semikin. Další údery invazních…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-17T11:49:55+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-utoky-v-zaporozi-a-charkove-maji-pet-obeti-380563",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Evropská komise vyměřila TikToku pokutu 1,91 miliardy eur za návykový design",
-      "summary": "Evropská komise (EK) vyměřila společnosti TikTok pokutu 1,91 miliardy eur (zhruba 46,8 miliardy korun) za porušení unijního nařízení o digitálních službách (DSA). Firma podle EK…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-17T11:15:50+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropska-komise-vymerila-tiktoku-pokutu-191-miliardy-eur-za-navykovy-design-380564",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nový izraelský ministr obrany podpořil rozšíření osad na Západním břehu Jordánu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-17T12:04:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/novy-izraelsky-ministr-obrany-podporil-rozsireni-osad-na-zapadnim-brehu-jordanu/2916987",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Putin chce mír, vy ne.“ Zelenskyj poodkryl nepříjemný telefonát s Trumpem",
-      "summary": "Ukrajinský prezident Volodymyr Zelenskyj se ohradil proti tvrzení Donalda Trumpa, že Rusko chce ukončit válku, zatímco Kyjev o mír nestojí. Americký prezident mu měl totéž…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-17T12:02:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/putin-chce-mir-vy-ne-zelenskyj-poodkryl-neprijemny-telefonat-s-trumpem/r~aaa293609d0a3935c759405f58515fb7/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "EU finálně schválila 22. balík sankcí proti Rusku, zahrnuje i ruské sportovce",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-17T11:57:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/eu-finalne-schvalila-22-balik-sankci-proti-rusku-zahrnuje-i-ruske-sportovce/2914319",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "V nové radě MŽP zasednou i zástupci Hospodářské komory, řekl Červený",
-      "summary": "V Radě pro výzkum, vývoj a inovace ministerstva životního prostředí zasednou i zástupci Hospodářské komory a třeba Českého vysokého učení technického nebo zemědělské univerzity, ale…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-17T10:23:27+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/brifink-ministra-cerveneho-k-fungovani-vedecke-rady-na-mzp-380558",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Budeme chránit Tatru před Strnadem. Miliardář nás chce vytlačit, varuje spolumajitelka",
-      "summary": "Už tak napjatá situace uvnitř kopřivnické fabriky Tatra Trucks v posledních týdnech ještě vygradovala. Vztahy mezi majoritním vlastníkem Michalem Strnadem a menšinovými akcionáři se vyhrotily…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-17T10:40:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/budeme-chranit-tatru-pred-strnadem-miliardar-nas-chce-vytlacit-varuje-spolumajitelka/r~aaa29406f135e40a59c171ac7dcc9a47/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -222,8 +262,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 21,
-      "selected": 5,
-      "free_articles_checked": 6
+      "selected": 7,
+      "free_articles_checked": 7
     },
     {
       "name": "iROZHLAS",
@@ -231,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 17,
+      "candidates": 18,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -241,8 +281,8 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 26,
-      "selected": 6,
+      "candidates": 27,
+      "selected": 7,
       "free_articles_checked": 8
     },
     {
@@ -251,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -261,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 19,
+      "candidates": 21,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +311,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 13,
+      "selected": 4,
+      "free_articles_checked": 4
     },
     {
       "name": "Deník",
@@ -281,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 21,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
-      "selected": 7,
-      "free_articles_checked": 7
+      "candidates": 20,
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -301,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 11,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -341,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 20,
       "selected": 0,
       "free_articles_checked": 0
     }
