@@ -1,14 +1,144 @@
 {
-  "updated_at": "2026-12-18T18:05:51.939651+00:00",
+  "updated_at": "2026-12-18T21:56:55.255656+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Rakety i bombardéry. Putin chce ještě víc posílit jaderný arzenál. Západu vyslal ostrý vzkaz",
-      "summary": "Nové rakety, strategické bombardéry a ponorky schopné nést jaderné zbraně. Ruský prezident Vladimir Putin ve čtvrtek představil ambiciózní plány na modernizaci ruské armády. Jednou z…",
+      "title": "Francie schválila rozpočet na příští rok. Vláda ustála 14 hlasování o nedůvěře",
+      "summary": "Francouzský parlament v pátek definitivně schválil návrh rozpočtu pro rok 2027. Vláda středopravicového premiéra Sébastiena Lecornua při tomto procesu přestála celkem 14 hlasování o nedůvěře…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T21:19:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/francouzsky-parlament-schvalil-navrh-rozpoctu-2027.A261218_215227_zahranicni_ikul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Stovky lidí v New Yorku truchlily za čínského kuchaře, kterého brutálně napadli v metru",
+      "summary": "Stovky lidí, mezi nimi newyorský starosta Zohran Mamdani či guvernérka státu New York Kathy Hochulová, se v pátek v Brooklynu rozloučily s čínským kuchařem Liang…",
       "source": "Aktuálně.cz",
       "category": "svet",
-      "published_at": "2026-12-18T18:58:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/rakety-i-bombardery-putin-chce-jeste-vic-posilit-jaderny-arzenal-zapadu-vyslal-ostry-vzkaz/r~aaa29f7f2c75ef5cb8e7cc99dd499e27/",
+      "published_at": "2026-12-18T22:12:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/stovky-lidi-v-new-yorku-truchlily-za-cinskeho-kuchare-ktereho-brutalne-napadli-v-metru/r~aaa2913c0f6f84d4c4f47089738f508c/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zákaz krmení slepic zbytky: Za nařízením stojí zkušenost s prasaty. Experti chovatele varují",
+      "summary": "Možná jste už na sociálních sítích narazili na tvrzení, že Brusel zakazuje dávat slepicím zbytky od oběda. Nařízení Evropské unie opravdu existuje, dokonce už 20…",
+      "source": "CNN Prima NEWS",
+      "category": "domaci",
+      "published_at": "2026-12-18T22:01:43+01:00",
+      "url": "https://cnn.iprima.cz/zakaz-krmeni-slepic-zbytky-jak-to-s-narizenim-doopravdy-je-530169",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ex-velitel ukrajinské armády Zalužnyj rezignuje na post britského velvyslance",
+      "summary": "Ukrajinský velvyslanec v Británii Valerij Zalužnyj rezignuje, informují servery Ukrajinska pravda, RBK-Ukrajina a agentura AFP s odvoláním na poradkyni diplomata. Podle ní musí rozhodnutí schválit…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T20:28:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-zaluznyj-rezignuje-post-velvyslance-v-britanii.A261218_210558_zahranicni_ikul",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
+      "summary": "Ukrajinský velvyslanec v Británii Valerij Zalužnyj rezignuje, informují servery Ukrajinska pravda, RBK-Ukrajina a agentura AFP s odvoláním na jeho mediální poradkyni Oksanu Toropovou. Podle ní…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-18T20:21:44+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-rezignuje-na-post-velvyslance-v-britanii-uvadeji-media-380602",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vystrčil vystoupil s adventním projevem. Připomněl Havla a varoval před populisty",
+      "summary": "K lidské sounáležitosti a odpovědnosti za bezpečnost i budoucnost v pátek večer v adventním projevu vyzval předseda Senátu Miloš Vystrčil (ODS). Poukázal na potřebu obrany…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-18T21:12:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/vystrcil-vystoupil-s-adventnim-projevem-pripomnel-havla-a-varoval-pred-populisty/r~aaa29b096681c2200d061c5443b83ac1/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Krym a další okupovaná ukrajinská území jsou bez proudu. Příčinu Rusové neznají",
+      "summary": "Anektovaný Krym a Ruskem okupované části Chersonské a Záporožské oblasti čelí výpadku elektrické energie, napsala agentura Reuters s odvoláním na tamní Moskvou dosazené úřady. Důvodem…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T20:03:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/krym-a-dalsi-ruskem-okupovana-ukrajinska-uzemi-jsou-bez-proudu.A261218_205349_zahranicni_tmps",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nečekaný konec Zalužného. Zelenského největší rival rezignoval, vyzve ho na souboj?",
+      "summary": "Bývalý vrchní velitel ukrajinských ozbrojených sil Valerij Zalužnyj rezignoval na svůj post velvyslance Ukrajiny ve Spojeném království. Na nečekaný krok upozornil web Ukrajinská pravda s…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T20:51:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/necekany-konec-zaluzneho-zelenskeho-nejvetsi-rival-rezignoval-vyzve-ho-na-souboj/r~aaa2981da184558be38d808f73c057b9/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Orlen Unipetrol zvažuje, že přesune výrobu z Česka. Vyjednávací taktika, míní analytici",
+      "summary": "V reakci na záměr vlády mimořádně zdanit rafinerie skupina Orlen Unipetrol podle svého šéfa zvažuje, že přesune petrochemickou výrobu z Česka. Předseda představenstva firmy to…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-18T19:34:27+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/orlen-unipetrol-zvazuje-ze-presune-vyrobu-z-ceska-vyjednavaci-taktika-mini-analytici-380601",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Člověk je člověkem až ve společenství s druhými, řekl Vystrčil v projevu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-18T20:30:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/clovek-je-clovekem-az-ve-spolecenstvi-s-druhymi-rekl-vystrcil-v-projevu/2908891",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nemůžeme být muzejním státem. Britský premiér si stojí za plánem na zrušení Sněmovny lordů",
+      "summary": "Británie nemůže být muzejním státem, kde je pompa důležitější než důvěra v politiku, řekl v pátek premiér Andy Burnham v rozhovoru se stanicí BBC, když…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T20:25:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/nemuze-byt-muzejnim-statem-britsky-premier-si-stoji-za-planem-na-zruseni-snemovny-lordu/r~aaa29cd428c33ea4f8ee68ded05ff325/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vystrčil chválil sílu občanské společnosti. O naši bezpečnost se nepostarají jiní",
+      "summary": "Šéf Senátu Miloš Vystrčil vystoupil s adventním projevem. Pochválil v něm občany České republiky za solidaritu i sílu občanské společnosti. Kritizoval naopak, že máme tendenci…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-18T19:23:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vystrcil-prednese-adventni-projev-v-den-vyroci-ustavujici-schuze-senatu.A261218_003906_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Měl by se zastřelit.“ Ukrajinský velitel sepsul Gerasimova, smějí se mu i Rusové",
+      "summary": "Ukrajinský velitel výsadkových sil Oleh Apostol se ostře pustil do nejvyššího velitele ruské armády Valerije Gerasimova. Obvinil ho, že Vladimiru Putinovi předkládá falešné zprávy o…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-18T20:13:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/mel-by-se-zastrelit-ukrajinsky-velitel-sepsul-gerasimova-smeji-se-mu-i-rusove/r~aaa29d95ebcdb490e5e30c4bf29a73e1/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vystrčil mluvil v adventním projevu o odpovědnosti i sounáležitosti",
+      "summary": "Předseda horní komory českého parlamentu Miloš Vystrčil (ODS) promluvil z Valdštejnské zahrady k občanům ve svém tradičním adventním projevu. Ústředním tématem jeho proslovu byla odpovědnost,…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-18T19:09:20+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/predseda-senatu-vystrcil-pronasi-adventni-projev-380598",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -33,16 +163,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Rusové opět zasáhli historický komplex v Záporoží. Dřevěný chrám pohltily plameny",
-      "summary": "Ruské vzdušné útoky v pátek zasáhly ukrajinský historický komplex Záporožská Sič, kde vzplál dřevěný chrám Ochrany Přesvaté Bohorodičky. Uvedla to na platformě Telegram Národní rezervace…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T16:37:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-utok-zaporozska-sic-ochrany-presvate-bohorodicky-chortycja.A261218_171128_zahranicni_tmps",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Jestřábka z NATO míří na obranu. Macinka ji posílá do resortu, kde se střetne s SPD",
       "summary": "Má za sebou téměř dvě desetiletí v NATO, tvrdě vystupuje proti ruským hrozbám a zdůrazňuje nutnost plnění aliančních závazků. Diplomatka Tatjana Jakšičová míří do vedení…",
       "source": "Aktuálně.cz",
@@ -59,46 +179,6 @@
       "category": "domaci",
       "published_at": "2026-12-18T16:49:00+01:00",
       "url": "https://zpravy.aktualne.cz/domaci/cvicily-zde-lidove-milice-dnes-tu-jsou-krasne-sochy-havlovych-misto-prezidentova-detstvi-oziva/r~aaa2996ed661198544334d5506a47b68/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kontroverzní německý exkancléř skončil v dozorčí radě ruského řetězce supermarketů",
-      "summary": "Bývalý německý kancléř Gerhard Schröder v pátek odstoupil z dozorčí rady ruské sítě supermarketů Hyperglobus. Stalo se tak den poté, co Evropská unie v rámci…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T16:01:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/kontroverzni-nemecky-exkancler-skoncil-v-dozorci-rade-ruskeho-retezce-supermarketu/r~aaa29ed119f76fe16eddca69a522d673/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Zkontrolujte etiketu. Na Slovensku a v Polsku se přebaluje maso z Ukrajiny",
-      "summary": "Potravinářská komora varuje před klamavým značením i častějším výskytem salmonely u dováženého drůbežího. Zatímco ze zahraničních vzorků byla letos pozitivní čtvrtina, u českého masa šlo…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-18T14:55:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/zkontrolujte-etiketu-slovesnko-polsko-prebaluje-maso-z-ukrajiny.A261218_152422_domaci_zelv",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Zákaz AfD v Německu? Spolková rada odhlasovala první kroky",
-      "summary": "V Německu by měla vzniknout pracovní skupina, která se bude zabývat přístupem ke straně Alternativa pro Německo (AfD) včetně možnosti jejího zákazu. Návrh v pátek…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T14:36:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/zakaz-afd-nemecko-spolkova-rada-volby-extremismus-hlasovani.A261218_062454_zahranicni_fohl",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Definitivní rozchod? Zelenskyj Trumpa odepsal, Rubio už mu ani nebere telefon",
-      "summary": "Navzdory četným snahám o zlepšení vztahů s Donaldem Trumpem dospěl Volodymyr Zelenskyj k závěru, že získat si přízeň Bílého domu je ztrátou času. Píše o…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T15:30:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/definitivni-rozchod-zelenskyj-pry-trumpa-odepsal-rubio-uz-mu-ani-nebere-telefon/r~aaa29ad6610546d3d33eb0eb07633068/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -143,16 +223,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Politikům opět vzrostou platy. Pavel bude brát už přes 400 tisíc, polepší si i Babiš",
-      "summary": "Platy vrcholných politiků vzrostou od ledna o pět procent. Prezident republiky bude poprvé pobírat více než 400 000 korun měsíčně. Předsedové parlamentních komor a vlády…",
-      "source": "CNN Prima NEWS",
-      "category": "domaci",
-      "published_at": "2026-12-18T13:16:47+01:00",
-      "url": "https://cnn.iprima.cz/pavel-bude-mit-pres-400-tisic-polepsi-si-i-babis-podivejte-se-jak-politikum-od-ledna-vzroste-mzda-530222",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Německé spolkové země vyzvaly ke vzniku skupiny, která prověří možný zákaz AfD",
       "summary": "Ke vzniku pracovní skupiny, která se bude zabývat přístupem ke straně Alternativa pro Německo (AfD) včetně možnosti jejího zákazu, v pátek vyzvala Spolková rada –…",
       "source": "ČT24",
@@ -163,42 +233,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Hrozí AfD zákaz? Německé země to prověří, její premiér mluví o útoku na demokracii",
-      "summary": "V Německu by měla vzniknout pracovní skupina, která se bude zabývat přístupem ke straně Alternativa pro Německo (AfD) včetně možnosti jejího zákazu. Návrh v pátek…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T12:54:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/hrozi-afd-zakaz-nemecke-zeme-to-proveri-jeji-premier-mluvi-o-utoku-na-demokracii/r~aaa296b278391473c1f714ce271aeb2d/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "V Německu má vzniknout skupina, která prověří možný zákaz strany AfD",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-18T12:24:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/v-nemecku-ma-vzniknout-skupina-ktera-proveri-mozny-zakaz-strany-afd/2917345",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Nejdůležitější člověk v našich moderních dějinách,“ říká o Havlovi Špaček",
-      "summary": "Před patnácti lety zemřel dramatik, disident a bývalý prezident Václav Havel. „Byl to bezpochyby nejdůležitější člověk v našich moderních dějinách,“ míní bývalý Havlův mluvčí Ladislav…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-18T10:56:17+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/obycejny-clovek-ktery-prozil-neobycejny-zivot-vzpomina-na-havla-spacek-380588",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Slavnostní shromáždění připomnělo 30. výročí ustavení Senátu",
-      "summary": "V pátek se konalo slavnostní shromáždění senátorek a senátorů při příležitosti 30. výročí ustavení horní komory. S projevy vystoupili emeritní předsedkyně a předsedové Senátu Libuše…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-18T10:00:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/slavnostni-shromazdeni-pripomene-30-vyroci-ustaveni-senatu-380586",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -241,16 +281,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/ek-schvalila-dalsi-pujcky-z-programu-safe-pro-cr-potvrdila-23-mld-eur/2908984",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Obnovení vnitřních systémů vnitra po kyberútoku potrvá týdny až měsíce, uvedl Metnar",
-      "summary": "Úplné obnovení vnitřních systémů ministerstva vnitra po kybernetickém útoku z minulého týdne bude trvat týdny až jednotky měsíců. Na jednání sněmovního bezpečnostního výboru to řekl…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-18T08:13:36+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny-az-mesice-uvedl-metnar-380585",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -271,7 +301,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 20,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -281,8 +311,8 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 12,
-      "selected": 7,
+      "candidates": 11,
+      "selected": 8,
       "free_articles_checked": 8
     },
     {
@@ -291,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -312,8 +342,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 9,
-      "selected": 6,
-      "free_articles_checked": 7
+      "selected": 7,
+      "free_articles_checked": 8
     },
     {
       "name": "Deník",
@@ -331,9 +361,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
-      "selected": 4,
-      "free_articles_checked": 4
+      "candidates": 14,
+      "selected": 5,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -341,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
+      "candidates": 3,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -351,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 3,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -411,7 +441,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     }
