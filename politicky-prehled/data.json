@@ -1,14 +1,84 @@
 {
-  "updated_at": "2026-12-19T17:37:48.833733+00:00",
+  "updated_at": "2026-12-19T21:14:55.515451+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Ve Francii před protesty zabednili výlohy. V ulicích jsou desítky tisíc policistů",
-      "summary": "Obchody ve francouzských městech od Marseille po Paříž si před sobotními plánovanými protesty zabednily výlohy. Vláda kvůli obavám z násilností a rabování nasadila do ulic…",
+      "title": "Francie nasadila desítky tisíc policistů, protesty dusili už v zárodku",
+      "summary": "Francouzské úřady nasadily na 70 tisíc policistů, zakázaly demonstrace a rozháněly menší hloučky lidí v centrech měst. K novým protestům proti drahotě a jiným problémům…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-19T17:30:00+00:00",
+      "published_at": "2026-12-19T20:33:00+00:00",
       "url": "https://www.idnes.cz/zpravy/zahranicni/francie-protesty-pariz-policie-rabovani-demonstrace-policie.A261219_152826_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Deset let od útoku v Berlíně. Německý stát selhal, míní manžel české oběti",
+      "summary": "Třináct úderů zvonu dnes večer připomnělo 13 obětí teroristického útoku na vánoční trhy v Berlíně, od kterého uplynulo deset let. Prezident Frank-Walter Steinmeier na pietní…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-19T20:24:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/berlin-terorismus-nemecko-vanocni-trhy-atentat-cizmar.A261219_105512_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Berlín si připomněl desáté výročí teroristického útoku na vánoční trhy",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-19T20:41:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/berlin-si-pripomnel-desate-vyroci-teroristickeho-utoku-na-vanocni-trhy-/2917821",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Otevírání dveří za jízdy, házení petard. Vlakoví dopravci čelí vandalům",
+      "summary": "Soukromí železniční dopravci Leo Express a RegioJet se potýkají s nebezpečným vandalismem. V jejich vlacích pachatelé údajně úmyslně uzamykají kupé a toalety nebo naopak otevírají…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-19T19:09:52+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/otevirani-dveri-za-jizdy-hazeni-petard-vlakovi-dopravci-celi-vandalum-380619",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Situaci kolem rušení poplatků zlehčuje, kritizují odbory šéfa ČT Chudárka",
+      "summary": "Odbory a zástupci zaměstnanců České televize (ČT) a Českého rozhlasu (ČRo) z iniciativy Veřejnoprávně se postavili proti vyjádření generálního ředitele ČT Hynka Chudárka, který v…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-19T18:52:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/zastupci-ct-a-cro-chudarek-situace-ruseni-poplatku.A261219_185935_domaci_balu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kdo rozpoutal smrtící exploze v Srbsku? Američané naznačili pravděpodobný scénář",
+      "summary": "Nejméně 16 mrtvých, 1700 zraněných a tisíce evakuovaných. Za ničivými výbuchy v srbské fabrice na výbušniny stojí s vysokou pravděpodobností ruská vojenská rozvědka GRU. Srbsko…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-19T19:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/co-se-skutecne-stalo-v-srbske-tovarne-americke-tajne-sluzby-podeziraji-ruske-spiony/r~aaa291fecc9f5ee1c7aa15de84c3289d/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Francie při demonstracích zadržela stovky lidí, nasadila desetitisíce policistů",
+      "summary": "Francouzské úřady nasadily v sobotu na sedmdesát tisíc policistů, zakázaly demonstrace a rozháněly menší hloučky lidí v centrech měst. K novým protestům proti drahotě a…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-19T17:54:01+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/francie-v-ocekavani-protestu-zakazala-demonstrace-a-nasadila-70-tisic-policistu-380618",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Francie se bojí násilí, zakázala demonstrace. Nasadila 70 000 policistů",
+      "summary": "Francouzské úřady v sobotu nasadily na 70 000 policistů, zakázaly demonstrace a rozháněly menší hloučky lidí v centrech měst. K novým protestům proti drahotě a…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-19T18:34:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/francie-kvuli-obavam-z-nasili-zakazala-demonstrace-nasadila-70-000-policistu/r~aaa29a360639bd02a5113e9665d9b636/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -19,16 +89,6 @@
       "category": "domaci",
       "published_at": "2026-12-19T15:42:00+00:00",
       "url": "https://www.idnes.cz/zpravy/domaci/borkovec-okamura-porsche-politika-bordeaux.A261219_153300_domaci_balu",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Deset let od útoku v Berlíně. Německý stát selhal, míní manžel české oběti",
-      "summary": "Německo dělá vše pro to, aby vánoční trhy byly bezpečné. Na desáté výročí berlínského teroristického útoku to v sobotu uvedl kancléř Friedrich Merz. Atentát si…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-19T15:24:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/berlin-terorismus-nemecko-vanocni-trhy-atentat-cizmar.A261219_105512_zahranicni_aya",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -113,36 +173,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Děláme vše pro bezpečné vánoční trhy, řekl Merz. Berlín si připomíná deset let od tragédie",
-      "summary": "Německo dělá vše pro to, aby vánoční trhy byly bezpečné. Na desáté výročí teroristického útoku na vánoční trhy v Berlíně to v sobotu uvedl kancléř…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-19T11:17:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/delame-vse-pro-bezpecne-vanocni-trhy-rekl-merz-berlin-si-pripomina-deset-let-od-tragedie/r~aaa29765145faae7b23cf66bcedbe380/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "V Číně zrušili premiéru třetí Duny, kostým hlavního hrdiny připomíná dalajlámu",
-      "summary": "Úřady v Číně zrušily premiéru filmu Duna: Část třetí, oznámil v sobotu oficiální účet filmu na čínské sociální síti Weibo. Podle médií jde o reakci…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-19T10:26:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/v-cine-zrusili-premieru-treti-duny-kostym-hlavniho-hrdiny-pripomina-dalajlamu/r~aaa2900c5904c5b2c0901d9080d5ebce/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Vykupují všechno.“ Ukrajina má problém, na nedostatkovou munici si brousí zuby bohatý zákazník",
-      "summary": "Na světovém trhu s municí se objevil další silný hráč. Saúdská Arábie ve velkém nakupuje dělostřeleckou munici, střelný prach i výbušniny. Reaguje tak na vyostřující…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-19T10:14:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/vykupuji-vsechno-ukrajina-ma-problem-na-nedostatkovou-munici-si-brousi-zuby-bohaty-zakaznik/r~aaa29244d1a2dc8a4ceeb136268c800a/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Ukrajinský veterán: Péče o zraněné vojáky se zlepšuje, má ale rezervy",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -201,46 +231,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/trump-se-chce-v-pristim-roce-setkat-kim-cong-unem-kritizoval-jizni-koreu/2917745",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Zalužnyj rezignuje na post velvyslance v Británii, uvádějí média",
-      "summary": "Ukrajinský velvyslanec v Británii Valerij Zalužnyj rezignuje, informují servery Ukrajinska pravda, RBK-Ukrajina a agentura AFP s odvoláním na jeho mediální poradkyni Oksanu Toropovou. Podle ní…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-18T20:21:44+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/zaluznyj-rezignuje-na-post-velvyslance-v-britanii-uvadeji-media-380602",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Orlen Unipetrol zvažuje přesun výroby z Česka. Vyjednávací taktika, míní analytici",
-      "summary": "V reakci na záměr vlády mimořádně zdanit rafinerie skupina Orlen Unipetrol podle svého šéfa zvažuje, že přesune petrochemickou výrobu z Česka. Předseda představenstva firmy to…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-18T19:34:27+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/orlen-unipetrol-zvazuje-ze-presune-vyrobu-z-ceska-vyjednavaci-taktika-mini-analytici-380601",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Člověk je člověkem až ve společenství s druhými, řekl Vystrčil v projevu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-18T20:30:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/clovek-je-clovekem-az-ve-spolecenstvi-s-druhymi-rekl-vystrcil-v-projevu/2908891",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Vystrčil mluvil v adventním projevu o odpovědnosti i sounáležitosti",
-      "summary": "Předseda horní komory českého parlamentu Miloš Vystrčil (ODS) promluvil z Valdštejnské zahrady k občanům ve svém tradičním adventním projevu. Ústředním tématem jeho proslovu byla odpovědnost,…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-18T19:09:20+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/predseda-senatu-vystrcil-pronasi-adventni-projev-380598",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -252,7 +242,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 8,
-      "selected": 7,
+      "selected": 6,
       "free_articles_checked": 8
     },
     {
@@ -261,7 +251,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +261,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 7,
       "selected": 5,
-      "free_articles_checked": 6
+      "free_articles_checked": 7
     },
     {
       "name": "Novinky.cz",
@@ -281,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,9 +291,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 8,
+      "selected": 4,
+      "free_articles_checked": 5
     },
     {
       "name": "Deník",
@@ -311,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -322,8 +312,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 11,
-      "selected": 5,
-      "free_articles_checked": 5
+      "selected": 6,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -331,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 8,
       "selected": 2,
       "free_articles_checked": 2
     },
@@ -341,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
