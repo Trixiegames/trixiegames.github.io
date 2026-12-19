@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-19T01:16:00.951634+00:00",
+  "updated_at": "2026-12-19T06:18:21.876624+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Nechtějí zdobit stromek ani smažit kapra. Někteří volí Vánoce připravené na klíč",
+      "summary": "V Česku přibývá služeb, které usnadňují domácnostem organizaci Štědrého dne. Využívají je především lidé, kteří na vánoční přípravy nemají čas nebo je sami nezvládnou. Nejčastěji…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-19T06:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nechteji-zdobit-stromek-ani-smazit-kapra-nekteri-voli-vanoce-pripravene-na-klic-380497",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Socialistická daňová úderka“. Hlasy v ODS přitvrzují vůči opozičnímu rivalovi",
+      "summary": "Kdo je současným lídrem opozice? Podle průzkumů hnutí STAN v čele s Vítem Rakušanem. Až daleko za ním je pak ODS. I když předseda občanských…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-19T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/socialisticka-danova-uderka-hlasy-v-ods-pritvrzuji-vuci-opozicnimu-rivalovi/r~aaa29588aa2be52c222295c729da5339/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Kdyby nám Tykač něco nabízel, hlasuju proti.“ Starosta uhelné obce mluví o selhání státu",
+      "summary": "„Je to jednoznačně o tom, že si stát nechal ty peníze vzít,“ tvrdí dlouholetý starosta Horního Jiřetína Vladimír Buřt v rozhovoru s deníkem Aktuálně.cz. Podle…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-19T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/kdyby-nam-tykac-neco-nabizel-hlasuju-proti-starosta-uhelne-obce-mluvi-o-selhani-statu/r~aaa29d3faff65693b1087be4212554a0/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Soud uznal vinným z podvodu amerického vojáka, jenž si vsadil na sesazení Madura",
+      "summary": "Americký soud uznal vinným z podvodu vojáka, který si úspěšně vsadil na sesazení venezuelského vládce Nicoláse Madura, kterého v lednu unesly americké speciální síly. Soud…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-19T01:23:11+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-uznal-vinnym-z-podvodu-americkeho-vojaka-jenz-si-vsadil-na-sesazeni-madura-380605",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Trump se chce v příštím roce setkat Kim Čong-unem, kritizoval Jižní Koreu",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
@@ -163,26 +203,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Jestřábka z NATO míří na obranu. Macinka ji posílá do resortu, kde se střetne s SPD",
-      "summary": "Má za sebou téměř dvě desetiletí v NATO, tvrdě vystupuje proti ruským hrozbám a zdůrazňuje nutnost plnění aliančních závazků. Diplomatka Tatjana Jakšičová míří do vedení…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-18T17:17:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/jestrabka-z-nato-miri-na-obranu-macinka-ji-posila-do-resortu-kde-se-stretne-s-spd/r~aaa29b34a3f94a98a0f850739707ddb5/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Cvičily zde Lidové milice, dnes tu jsou krásné sochy Havlových. Místo prezidentova dětství ožívá",
-      "summary": "Strávil tam část dětství, chodil do místní školy a prožíval válečná léta. Později musela rodina Václava Havla své letní sídlo opustit a areál sloužil k…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-18T16:49:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/cvicily-zde-lidove-milice-dnes-tu-jsou-krasne-sochy-havlovych-misto-prezidentova-detstvi-oziva/r~aaa2996ed661198544334d5506a47b68/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Senát podle Vystrčila plní svoji roli a po 30 let existence je věrný svobodě",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -209,26 +229,6 @@
       "category": "domaci",
       "published_at": "2026-12-18T12:52:32+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/platy-vrcholnych-politiku-vzrostou-od-ledna-o-pet-procent-380592",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Čerpací stanice Orlenu na Slovensku zůstávají po kyberútoku dál zavřené",
-      "summary": "U samoobslužné čerpací stanice Orlen v širším centru Bratislavy kolem pátečního poledne stála přenosná značka zákaz vjezdu a na vozovce bránily příjezdu ke stojanům kužely.…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-18T12:36:37+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/cerpaci-stanice-orlenu-na-slovensku-zustavaji-po-kyberutoku-dal-zavrene-380591",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Německé spolkové země vyzvaly ke vzniku skupiny, která prověří možný zákaz AfD",
-      "summary": "Ke vzniku pracovní skupiny, která se bude zabývat přístupem ke straně Alternativa pro Německo (AfD) včetně možnosti jejího zákazu, v pátek vyzvala Spolková rada –…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-18T12:08:08+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/mozny-zakaz-afd-v-nemecku-proveri-pracovni-skupina-380589",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -281,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 15,
       "selected": 7,
       "free_articles_checked": 7
     },
@@ -291,7 +291,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 20,
+      "candidates": 19,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,7 +301,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 10,
       "selected": 8,
       "free_articles_checked": 8
     },
@@ -311,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 7,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "selected": 7,
-      "free_articles_checked": 8
+      "free_articles_checked": 7
     },
     {
       "name": "Deník",
@@ -341,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 6,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -371,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 16,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -391,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 4,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -421,7 +421,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -431,7 +431,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     }
