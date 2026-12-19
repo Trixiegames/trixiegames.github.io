@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-18T21:56:55.255656+00:00",
+  "updated_at": "2026-12-19T01:16:00.951634+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Trump se chce v příštím roce setkat Kim Čong-unem, kritizoval Jižní Koreu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-18T23:39:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/trump-se-chce-v-pristim-roce-setkat-kim-cong-unem-kritizoval-jizni-koreu/2917745",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Francie schválila rozpočet na příští rok. Vláda ustála 14 hlasování o nedůvěře",
       "summary": "Francouzský parlament v pátek definitivně schválil návrh rozpočtu pro rok 2027. Vláda středopravicového premiéra Sébastiena Lecornua při tomto procesu přestála celkem 14 hlasování o nedůvěře…",
@@ -83,7 +93,7 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Orlen Unipetrol zvažuje, že přesune výrobu z Česka. Vyjednávací taktika, míní analytici",
+      "title": "Orlen Unipetrol zvažuje přesun výroby z Česka. Vyjednávací taktika, míní analytici",
       "summary": "V reakci na záměr vlády mimořádně zdanit rafinerie skupina Orlen Unipetrol podle svého šéfa zvažuje, že přesune petrochemickou výrobu z Česka. Předseda představenstva firmy to…",
       "source": "ČT24",
       "category": "domaci",
@@ -149,16 +159,6 @@
       "category": "svet",
       "published_at": "2026-12-18T17:22:37+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/ruske-utoky-zasahly-historicky-komplex-vzplal-dreveny-chram-uvedla-ukrajina-380599",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Íránská ekonomika je na hraně kolapsu. Nejtěžší zkouška ji teprve čeká",
-      "summary": "Íránská ekonomika přežila téměř deset měsíců války, přísných amerických sankcí i vysilujících námořních blokád. Zboží je v obchodech stále dostatek, továrny vyrábějí a stát stále…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-18T17:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/iranska-ekonomika-je-na-hrane-kolapsu-nejtezsi-zkouska-ji-teprve-ceka.A261218_114843_eko-zahranicni_jla",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -271,16 +271,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/svedsko-poskytne-miliardovou-pomoc-ukrajine-prevazne-pres-ceskou-iniciativu/2917435",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "EK schválila další půjčky z programu SAFE, pro ČR potvrdila 2,3 mld. eur",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-18T09:36:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ek-schvalila-dalsi-pujcky-z-programu-safe-pro-cr-potvrdila-23-mld-eur/2908984",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -361,9 +351,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 13,
+      "selected": 4,
+      "free_articles_checked": 5
     },
     {
       "name": "CNN Prima NEWS",
@@ -371,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 4,
       "selected": 1,
       "free_articles_checked": 1
     },
@@ -431,7 +421,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
