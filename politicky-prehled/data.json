@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-19T21:14:55.515451+00:00",
+  "updated_at": "2026-12-19T23:53:18.907394+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Ruské ostřelování zabilo podle úřadů dva lidi v Záporoží, Rusko hlásí tři mrtvé",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-19T22:39:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-ostrelovani-zabilo-podle-uradu-dva-lidi-v-zaporozi-rusko-hlasi-tri-mrtve-/2917838",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Francie nasadila desítky tisíc policistů, protesty dusili už v zárodku",
       "summary": "Francouzské úřady nasadily na 70 tisíc policistů, zakázaly demonstrace a rozháněly menší hloučky lidí v centrech měst. K novým protestům proti drahotě a jiným problémům…",
@@ -153,16 +163,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Ukrajinské dronové útoky na jihu Ruska způsobily požár a zranily tři lidi",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-19T12:56:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ukrajinske-dronove-utoky-na-jihu-ruska-zpusobily-pozar-a-zranily-tri-lidi/2917838",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Čína zrušila premiéru třetí Duny, zřejmě kvůli kostýmu inspirovanému dalajlámou",
       "summary": "Úřady v Číně zrušily premiéru filmu Duna: Část třetí. Oznámil to oficiální účet filmu na čínské sociální síti Weibo. Podle médií jde o reakci na…",
       "source": "ČT24",
@@ -221,16 +221,6 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-uznal-vinnym-z-podvodu-americkeho-vojaka-jenz-si-vsadil-na-sesazeni-madura-380605",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Trump se chce v příštím roce setkat Kim Čong-unem, kritizoval Jižní Koreu",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-18T23:39:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/trump-se-chce-v-pristim-roce-setkat-kim-cong-unem-kritizoval-jizni-koreu/2917745",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -251,7 +241,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 7,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -261,9 +251,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 7
+      "candidates": 6,
+      "selected": 4,
+      "free_articles_checked": 6
     },
     {
       "name": "Novinky.cz",
@@ -301,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -311,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 9,
       "selected": 6,
       "free_articles_checked": 6
     },
