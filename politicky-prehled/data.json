@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-20T20:02:26.123400+00:00",
+  "updated_at": "2026-12-20T23:31:42.066379+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Vláda posoudí prodloužení opatření u pohonných hmot, projedná i kyberútok na MV",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-21T00:02:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/vlada-posoudi-prodlouzeni-opatreni-u-pohonnych-hmot-projedna-i-kyberutok-na-mv/2918249",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Stíhaný politik v čele brněnských tepláren. Leder získal další významný post",
+      "summary": "Je to běžný kolorit po každých krajských či obecních volbách. Rozdávání postů předsedů, místopředsedů a členů představenstev a dozorčích rad v krajských či městských společnostech.",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/stihany-politik-v-cele-brnenskych-teplaren-leder-ziskal-dalsi-vyznamny-post.A261220_182607_domaci_bury",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zvítězí Pavel nad Babišem? Už se ví, kdy by mohlo být jasno o třaskavé žalobě z Hradu",
+      "summary": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-20T22:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/zvitezi-pavel-nad-babisem-uz-se-vi-kdy-by-mohlo-byt-jasno-o-traskave-zalobe-z-hradu/r~aaa29eee28d47c0ae6c28d8c0af5eb16/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropa v ohrožení? Putina nadchl Kushnerův návrh. Zděšení spojenci odřízli USA od dat, píše WSJ",
+      "summary": "Američtí vyjednavači Steve Witkoff a Jared Kushner slaví úspěchy v Moskvě. Svými plány na překreslení bezpečnostního uspořádání Evropy nadchli Moskvu. Jenže oteplování vztahů s Ruskem…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-20T21:21:51+01:00",
+      "url": "https://cnn.iprima.cz/evropa-v-ohrozeni-putina-nadchl-navrh-trumpova-zete-zdeseni-spojenci-uz-odrizli-usa-od-informaci-530377",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Svatba ve čtrnácti. Rusové na okupovaném Záporoží povolili sňatky dětí",
+      "summary": "Rusko stále více upevňuje svou kontrolu nad okupovaným územím Ukrajiny a tvrdě zasahuje i do životů ukrajinských dětí. Počínaje nedělí vstoupil v okupované části Záporoží…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-20T21:10:39+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/svatba-ve-ctrnacti-rusove-na-okupovanem-zaporozi-povolili-snatky-deti/r~aaa293adfa590ce9145299ed5b405cb5/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Finanční postihy i méně soudů. Justice má obavy z Tejcových reforem",
       "summary": "Česká justice má obavy z politického tlaku. Nejvyšší soud odmítá návrh ministerstva spravedlnosti, který má usnadnit finanční postihy soudců a státních zástupců. Stát by po…",
@@ -123,32 +173,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "„Pán si spletl adresáta.“ Okamura odmítl nabídku miliardáře za odchod z politiky",
-      "summary": "Předseda Poslanecké sněmovny Tomio Okamura reagoval na nabídku miliardáře Petra Borkovce, jenž mu chtěl pořídit luxusní automobil značky Porsche a zajistit doživotní zásobu vína bordeaux…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-20T14:00:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/tomio-okamura-petr-borkovec-politka-odchod-spd-partners-banka-miliardar-porsche-vino-bordeaux.A261220_141454_domaci_svm",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Při demonstraci Hizballáhu v Bejrútu vypukly střety, na místě jsou dva mrtví",
+      "title": "Při demonstraci Hizballáhu v Bejrútu vypukly střety, na místě je nejméně jeden mrtvý",
       "summary": "V centru Bejrútu v blízkosti sídla vlády se v neděli na výzvu proíránského militantního hnutí Hizballáh sešlo více než 150 tisíc demonstrantů, kteří na obřích…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-20T13:27:25+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-demonstraci-hizballahu-v-bejrutu-se-seslo-pres-150-tisic-lidi-380631",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Přes 150 tisíc lidí v Bejrútu. Hizballáh žádá vyhoštění amerického velvyslance",
-      "summary": "V centru Bejrútu v blízkosti sídla vlády se v neděli na výzvu proíránského militantního hnutí Hizballáh sešlo více než 150 tisíc demonstrantů, kteří na obřích…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-20T14:21:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/pres-150-tisic-lidi-v-bejrutu-hizballah-zada-vyhosteni-americkeho-velvyslance/r~aaa29f8d6553504ae1ed851441e1f359/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -169,16 +199,6 @@
       "category": "domaci",
       "published_at": "2026-12-20T12:27:45+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-v-pondeli-predstavi-koalici-pozmenovaci-navrh-k-medialnim-poplatkum-380628",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Klempíř je neschopný, tvrdí Šebelová. Motoristé za ním stojí: “Nemá to jednoduché”",
-      "summary": "Motoristé za ministrem kultury Oto Klempířem (za Motoristy) stojí, je to dobrý ministr. V diskusním pořadu Partie Terezie Tománkové na CNN Prima News to v…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-20T13:11:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/klempir-je-neschopny-tvrdi-sebelova-motoriste-za-nim-stoji-nema-to-jednoduche/r~aaa2980d7c4d8ea0c9103e9a8735ff86/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -241,16 +261,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/po-demonstraci-v-tel-avivu-je-20-zadrzenych-zraneno-bylo-29-policistu/2917999",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Ruské ostřelování zabilo podle úřadů dva lidi v Záporoží, Rusko hlásí tři mrtvé",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-19T22:39:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ruske-ostrelovani-zabilo-podle-uradu-dva-lidi-v-zaporozi-rusko-hlasi-tri-mrtve-/2917838",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -271,7 +281,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -331,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 13,
       "selected": 6,
       "free_articles_checked": 6
     },
@@ -342,8 +352,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 12,
-      "selected": 2,
-      "free_articles_checked": 2
+      "selected": 3,
+      "free_articles_checked": 3
     },
     {
       "name": "E15",
@@ -391,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 1,
+      "candidates": 3,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -401,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -411,7 +421,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     }
