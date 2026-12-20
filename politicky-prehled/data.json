@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-19T23:53:18.907394+00:00",
+  "updated_at": "2026-12-20T04:56:02.921034+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "On-line služby australského ministerstva vnitra se staly terčem kyberútoku",
+      "summary": "Australské ministerstvo vnitra v sobotu oznámilo, že reaguje na kybernetický útok, který podle něj zasáhl některé vedlejší on-line služby. Informovala o tom agentura Reuters. Jde…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-20T04:40:50+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/on-line-sluzby-australskeho-ministerstva-vnitra-se-staly-tercem-kyberutoku-380622",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Ruské ostřelování zabilo podle úřadů dva lidi v Záporoží, Rusko hlásí tři mrtvé",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
@@ -123,26 +133,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Porsche a statisíce měsíčně. Miliardář má pro Okamuru pohádkový dar, chce za to jediné",
-      "summary": "Porsche v nejvyšší výbavě, každý den láhev červeného Bordeaux a k tomu pravidelný příjem ve výši současného platu. Takovou nabídku dostal předseda Poslanecké sněmovny Tomio…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-19T15:40:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/porsche-a-statisice-mesicne-miliardar-ma-pro-okamuru-pohadkovy-dar-chce-za-to-jedine/r~aaa2974a0571e3a5404604565bab4d0b/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Auto s bombou měl dovézt do Kyjeva a utéct přes Polsko. SBU obvinila 66letého muže",
-      "summary": "Ukrajinská bezpečnostní služba SBU obvinila 66letého muže ruského původu z přípravy bombového útoku, který tento měsíc v centru Kyjeva zabil ukrajinského vojenského velitele a další…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-19T14:57:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/auto-s-bombou-mel-dovezt-do-kyjeva-a-utect-pres-polsko-sbu-obvinila-66leteho-muze/r~aaa296fb4d0e337c34b468ef90f580af/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "V Kursku postavili sochu Brežněvovi. Zaplatil ji otec Putinova asistenta",
       "summary": "V centru ruského Kurska v sobotu odhalili bronzovou sochu někdejšího sovětského vůdce Leonida Brežněva, který by 19. prosince oslavil 120. narozeniny. Místní ho berou za…",
       "source": "iDNES.cz",
@@ -211,16 +201,6 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/nechteji-zdobit-stromek-ani-smazit-kapra-nekteri-voli-vanoce-pripravene-na-klic-380497",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Soud uznal vinným z podvodu amerického vojáka, jenž si vsadil na sesazení Madura",
-      "summary": "Americký soud uznal vinným z podvodu vojáka, který si úspěšně vsadil na sesazení venezuelského vládce Nicoláse Madura, jehož v lednu unesly americké speciální síly. Soud…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-19T01:23:11+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/soud-uznal-vinnym-z-podvodu-americkeho-vojaka-jenz-si-vsadil-na-sesazeni-madura-380605",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -241,7 +221,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -281,9 +261,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
-      "selected": 4,
-      "free_articles_checked": 5
+      "candidates": 10,
+      "selected": 2,
+      "free_articles_checked": 3
     },
     {
       "name": "Deník",
@@ -291,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
+      "candidates": 7,
       "selected": 0,
       "free_articles_checked": 0
     },
