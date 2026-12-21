@@ -1,0 +1,419 @@
+{
+  "updated_at": "2026-12-21T05:35:29.569375+00:00",
+  "window_hours": 24,
+  "articles": [
+    {
+      "title": "Bagdád a irácký Kurdistán se přou o kontrolu nad ropou",
+      "summary": "Turecko vyzvalo Bagdád a irácký Kurdistán k urovnání sporu o kontrolu nad ropným průmyslem. Centrální irácká vláda chce získat větší dohled nad těžbou i příjmy…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T05:30:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/bagdad-a-iracky-kurdistan-se-prou-o-kontrolu-nad-ropou-380632",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš odtajní, jak chce financovat ČT i rozhlas po zrušení poplatků",
+      "summary": "Koalice po jednání vlády projedná pozměňovací návrh k vládnímu návrhu na zrušení měsíčních poplatků pro Českou televizi a pro Český rozhlas. Koaličním partnerům z SPD…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T05:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/koalice-jednani-o-financovani-ct-a-ceskeho-rozhlasu-po-zruseni-poplatku.A261221_055938_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropané přicházejí o občanské svobody. V Česku roste tlak na neziskový sektor",
+      "summary": "Základní demokratické svobody v Evropské unii jsou vystavovány postupnému oslabování a více než polovina obyvatel unijní sedmadvacítky žije v zemích, kde je právo protestovat, svobodně…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropane-prichazeji-o-obcanske-svobody-v-cesku-roste-tlak-na-neziskovy-sektor-380534",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda bude jednat o kyberútoku na vnitro i delší regulaci cen pohonných hmot",
+      "summary": "Vláda bude znovu jednat o nedávném kyberútoku na ministerstvo vnitra. Podle premiéra Andreje Babiše by mohla přidat do rozpočtu Národnímu úřadu pro kybernetickou a informační…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T04:58:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vlada-kyberutok-na-vnitro-prodlouzeni-regulace-cen-pohonnych-hmot.A261221_053128_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Na hřbitov mafiánských bossů míří davy turistů. Corleone to chce omezit",
+      "summary": "Vedení sicilského města Corleone chce omezit turistické prohlídky tamního hřbitova, kde jsou pohřbeni mafiánští bossové. Pořizování fotografií a videí u jejich hrobů se stalo trendem…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T04:30:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-hrbitov-mafianskych-bossu-miri-davy-turistu-corleone-to-chce-omezit-380637",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kolika ministrům „pomáhá\" Babiš s jejich prací? Je jich hned několik",
+      "summary": "Jestliže má Andreje Babiš u svého jména post předsedy vlády, není to úplně přesné. Z ročního fungování kabinetu je zřejmé, že je tak trochu i…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/kolika-ministrum-pomaha-babis-s-jejich-praci-je-jich-hned-nekolik/r~aaa2996e1fcba940ee5411a903efe532/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V bezprecedentním auditu hodnotí ukrajinští vojáci své velitele. „Antilídři“ odejdou",
+      "summary": "Ukrajinská armáda rozdala vojákům anonymní ankety a nechala je hodnotit vlastní velitele. Vyplnili jich zhruba 10 tisíc a posoudili 240 velitelů od úrovně brigády výš.…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-21T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/v-bezprecedentnim-auditu-hodnoti-ukrajinsti-vojaci-sve-velitele-antilidri-odejdou/r~aaa29c169a2d9c42a5d04ca4993683d9/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Marco Rubio",
+      "summary": "Spojené státy udělají podle ministra zahraničí Marca Rubia všechno proto, aby urychlily změny na Kubě. Rubio označil ostrovní zemi za kolabující stát. Plánování americké vojenské…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T04:17:54+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina použila k útoku na Moskvu i balistické rakety, tvrdí Rusko",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-21T01:53:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-pouzila-k-utoku-na-moskvu-i-balisticke-rakety-tvrdi-rusko/2918254",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda posoudí prodloužení opatření u pohonných hmot, projedná i kyberútok na MV",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-21T00:02:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/vlada-posoudi-prodlouzeni-opatreni-u-pohonnych-hmot-projedna-i-kyberutok-na-mv/2918249",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Stíhaný politik v čele brněnských tepláren. Leder získal další významný post",
+      "summary": "Je to běžný kolorit po každých krajských či obecních volbách. Rozdávání postů předsedů, místopředsedů a členů představenstev a dozorčích rad v krajských či městských společnostech.",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-20T23:00:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/stihany-politik-v-cele-brnenskych-teplaren-leder-ziskal-dalsi-vyznamny-post.A261220_182607_domaci_bury",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zvítězí Pavel nad Babišem? Už se ví, kdy by mohlo být jasno o třaskavé žalobě z Hradu",
+      "summary": "Ústavní soud (ÚS) by mohl v lednu rozhodnout o kompetenční žalobě, kterou v červnu kvůli sporu s vládou o zastupování státu navenek podal prezident Petr…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-20T22:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/zvitezi-pavel-nad-babisem-uz-se-vi-kdy-by-mohlo-byt-jasno-o-traskave-zalobe-z-hradu/r~aaa29eee28d47c0ae6c28d8c0af5eb16/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropa v ohrožení? Putina nadchl Kushnerův návrh. Zděšení spojenci odřízli USA od dat, píše WSJ",
+      "summary": "Američtí vyjednavači Steve Witkoff a Jared Kushner slaví úspěchy v Moskvě. Svými plány na překreslení bezpečnostního uspořádání Evropy nadchli Moskvu. Jenže oteplování vztahů s Ruskem…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-20T21:21:51+01:00",
+      "url": "https://cnn.iprima.cz/evropa-v-ohrozeni-putina-nadchl-navrh-trumpova-zete-zdeseni-spojenci-uz-odrizli-usa-od-informaci-530377",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Svatba ve čtrnácti. Rusové na okupovaném Záporoží povolili sňatky dětí",
+      "summary": "Rusko stále více upevňuje svou kontrolu nad okupovaným územím Ukrajiny a tvrdě zasahuje i do životů ukrajinských dětí. Počínaje nedělí vstoupil v okupované části Záporoží…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-20T21:10:39+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/svatba-ve-ctrnacti-rusove-na-okupovanem-zaporozi-povolili-snatky-deti/r~aaa293adfa590ce9145299ed5b405cb5/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Finanční postihy i méně soudů. Justice má obavy z Tejcových reforem",
+      "summary": "Česká justice má obavy z politického tlaku. Nejvyšší soud odmítá návrh ministerstva spravedlnosti, který má usnadnit finanční postihy soudců a státních zástupců. Stát by po…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-20T18:57:05+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/financni-postihy-i-mene-soudu-justice-ma-obavy-z-tejcovych-reforem-380635",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Baxa: O kompetenční žalobě prezidenta by Ústavní soud mohl rozhodnout v lednu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-20T19:53:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/baxa-o-kompetencni-zalobe-prezidenta-by-ustavni-soud-mohl-rozhodnout-v-lednu/2918196",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Falešná kancelář FSB i tvář Keanu Reevese. Ukrajina je líheň podvodných telefonátů",
+      "summary": "Hlavní sídlo podvodných call center, která po celé Evropě mámí z nic netušících obětí statisícové sumy peněz, se dnes nachází na Ukrajině. Ta sice proti…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-20T18:34:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/falesna-kancelar-fsb-i-tvar-keanu-reevese-ukrajina-je-lihen-podvodnych-telefonatu.A261217_100637_zahranicni_kha",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš před výročím střelby položil květiny na pietní místo u Filozofické fakulty",
+      "summary": "Premiér Andrej Babiš v neděli položil květiny k pomníku věnovanému obětem střelby na Filozofické fakultě v roce 2023. Od tragické události v pondělí uplynou tři…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-20T18:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/babis-polozil-kvetinu-na-pietni-misto-pred-filozofickou-fakultou.A261220_182516_domaci_balu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vance to schytal. Trumpova muže hlasitě vybučeli a lidé se mu smějí za zbabranou větu",
+      "summary": "Pro amerického viceprezidenta J. D. Vance to mělo být velkolepé vystoupení, navíc na počest zastřeleného aktivisty a blízkého přítele Charlieho Kirka. Nakonec si ale musela…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-20T19:05:28+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/vance-to-schytal-trumpova-muze-hlasite-vybuceli-a-lide-se-mu-smeji-za-zbabranou-vetu/r~aaa29d3b9eb662cb972ba14e5dbe2281/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Němci zjistili, na čem islamisté bohatnou. Na šíření islámu mají i peníze zvenčí",
+      "summary": "Islamisté vydělávají v Německu na prodeji kosmetiky, knih či na organizovaných poutích do Saúdské Arábie. Vyplývá to ze studie tajné služby německé spolkové země Bádensko-Württembersko.…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-20T17:42:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/islamiste-nemecko-bohatnou-na-kosmetice-a-poustich-do-mekky.A261214_091925_zahranicni_jira",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Desítky zásahů: Nové snímky odhalují škody po útoku na Krymský most. Půjde ke dnu, zní z Kyjeva",
+      "summary": "Poškozený oblouk, zčernalý povrch. První satelitní snímky částečně ukázaly rozsah ukrajinského útoku na Krymský most, který se odehrál v noci na neděli. Podle ukrajinského ministra…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-20T17:10:54+01:00",
+      "url": "https://cnn.iprima.cz/desitky-zasahu-nove-snimky-odhaluji-skody-po-utoku-na-krymsky-most-pujde-ke-dnu-zni-z-kyjeva-530362",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kreml pobouřily „ohavné narážky“ na exploze v Srbsku. To žádá svět o pomoc s vyšetřováním",
+      "summary": "Srbsko se obrátilo na mezinárodní společenství s žádostí o pomoc. Země se potýká s následky ničivé exploze továrny na výbušniny nedaleko Bělehradu. Zahraniční odborníci se…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-20T15:21:28+01:00",
+      "url": "https://cnn.iprima.cz/kreml-pobourily-ohavne-narazky-na-exploze-v-srbsku-to-zada-svet-o-pomoc-s-vysetrovanim-530358",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ruské útoky zabily v Záporoží čtyři lidi, 65 osob utrpělo zranění",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-20T11:35:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-zabily-v-zaporozi-ctyri-lidi-65-osob-utrpelo-zraneni/2918056",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš v pondělí předloží koalici svůj návrh na financování ČT a ČRo",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-20T10:45:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/babis-v-pondeli-predlozi-koalici-svuj-navrh-na-financovani-ct-a-cro/2918050",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina znovu útočila na Krymský most, doprava je zastavena",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-20T07:55:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-znovu-utocila-na-krymsky-most-doprava-je-zastavena/2918025",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    }
+  ],
+  "unavailable_sources": [],
+  "sources": [
+    {
+      "name": "ČT24",
+      "site": "https://ct24.ceskatelevize.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 16,
+      "selected": 5,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "iROZHLAS",
+      "site": "https://www.irozhlas.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 8,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "ČTK / České noviny",
+      "site": "https://www.ceskenoviny.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 6,
+      "selected": 6,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "Novinky.cz",
+      "site": "https://www.novinky.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Seznam Zprávy",
+      "site": "https://www.seznamzpravy.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Aktuálně.cz",
+      "site": "https://zpravy.aktualne.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 6,
+      "selected": 5,
+      "free_articles_checked": 5
+    },
+    {
+      "name": "Deník",
+      "site": "https://www.denik.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 8,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "iDNES.cz",
+      "site": "https://www.idnes.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 14,
+      "selected": 6,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "CNN Prima NEWS",
+      "site": "https://cnn.iprima.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 3,
+      "free_articles_checked": 3
+    },
+    {
+      "name": "E15",
+      "site": "https://www.e15.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 3,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Forum 24",
+      "site": "https://www.forum24.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Deník N",
+      "site": "https://denikn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 1,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Respekt",
+      "site": "https://www.respekt.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 0,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Hospodářské noviny",
+      "site": "https://hn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 3,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "TN.cz",
+      "site": "https://tn.nova.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Blesk",
+      "site": "https://www.blesk.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 13,
+      "selected": 0,
+      "free_articles_checked": 0
+    }
+  ]
+}

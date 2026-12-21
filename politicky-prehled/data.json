@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-20T23:31:42.066379+00:00",
+  "updated_at": "2026-12-21T05:35:29.569375+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Bagdád a irácký Kurdistán se přou o kontrolu nad ropou",
+      "summary": "Turecko vyzvalo Bagdád a irácký Kurdistán k urovnání sporu o kontrolu nad ropným průmyslem. Centrální irácká vláda chce získat větší dohled nad těžbou i příjmy…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T05:30:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/bagdad-a-iracky-kurdistan-se-prou-o-kontrolu-nad-ropou-380632",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš odtajní, jak chce financovat ČT i rozhlas po zrušení poplatků",
+      "summary": "Koalice po jednání vlády projedná pozměňovací návrh k vládnímu návrhu na zrušení měsíčních poplatků pro Českou televizi a pro Český rozhlas. Koaličním partnerům z SPD…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T05:13:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/koalice-jednani-o-financovani-ct-a-ceskeho-rozhlasu-po-zruseni-poplatku.A261221_055938_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropané přicházejí o občanské svobody. V Česku roste tlak na neziskový sektor",
+      "summary": "Základní demokratické svobody v Evropské unii jsou vystavovány postupnému oslabování a více než polovina obyvatel unijní sedmadvacítky žije v zemích, kde je právo protestovat, svobodně…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T05:00:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/evropane-prichazeji-o-obcanske-svobody-v-cesku-roste-tlak-na-neziskovy-sektor-380534",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vláda bude jednat o kyberútoku na vnitro i delší regulaci cen pohonných hmot",
+      "summary": "Vláda bude znovu jednat o nedávném kyberútoku na ministerstvo vnitra. Podle premiéra Andreje Babiše by mohla přidat do rozpočtu Národnímu úřadu pro kybernetickou a informační…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T04:58:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vlada-kyberutok-na-vnitro-prodlouzeni-regulace-cen-pohonnych-hmot.A261221_053128_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Na hřbitov mafiánských bossů míří davy turistů. Corleone to chce omezit",
+      "summary": "Vedení sicilského města Corleone chce omezit turistické prohlídky tamního hřbitova, kde jsou pohřbeni mafiánští bossové. Pořizování fotografií a videí u jejich hrobů se stalo trendem…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T04:30:00+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-hrbitov-mafianskych-bossu-miri-davy-turistu-corleone-to-chce-omezit-380637",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Kolika ministrům „pomáhá\" Babiš s jejich prací? Je jich hned několik",
+      "summary": "Jestliže má Andreje Babiš u svého jména post předsedy vlády, není to úplně přesné. Z ročního fungování kabinetu je zřejmé, že je tak trochu i…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/kolika-ministrum-pomaha-babis-s-jejich-praci-je-jich-hned-nekolik/r~aaa2996e1fcba940ee5411a903efe532/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V bezprecedentním auditu hodnotí ukrajinští vojáci své velitele. „Antilídři“ odejdou",
+      "summary": "Ukrajinská armáda rozdala vojákům anonymní ankety a nechala je hodnotit vlastní velitele. Vyplnili jich zhruba 10 tisíc a posoudili 240 velitelů od úrovně brigády výš.…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-21T05:30:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/v-bezprecedentnim-auditu-hodnoti-ukrajinsti-vojaci-sve-velitele-antilidri-odejdou/r~aaa29c169a2d9c42a5d04ca4993683d9/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Spojené státy udělají vše, aby urychlily změny na Kubě, říká Marco Rubio",
+      "summary": "Spojené státy udělají podle ministra zahraničí Marca Rubia všechno proto, aby urychlily změny na Kubě. Rubio označil ostrovní zemi za kolabující stát. Plánování americké vojenské…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-21T04:17:54+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/spojene-staty-udelaji-vse-aby-urychlily-zmeny-na-kube-rika-marco-rubio-380639",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina použila k útoku na Moskvu i balistické rakety, tvrdí Rusko",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-21T01:53:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-pouzila-k-utoku-na-moskvu-i-balisticke-rakety-tvrdi-rusko/2918254",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Vláda posoudí prodloužení opatření u pohonných hmot, projedná i kyberútok na MV",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
@@ -123,26 +213,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Mrtví tuleni, obavy o vodu. Vysychání Kaspického moře vyvolává zoufalství",
-      "summary": "Vlivem klimatických změn a ubývajících průtoků řek klesla hladina Kaspického moře od roku 2006 o více než dva metry. To narušuje infrastrukturu a živobytí lidí…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-20T14:33:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vysychani-kaspickeho-more-ohrozuje-obyvatele-i-infrastrukturu-vymiraji-tuleni.A261214_091636_zahranicni_jira",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Škoda tyhle fotky minout: vládnoucí Pinocchio, prezidentská pantomima nebo nový Banksy",
-      "summary": "Co všechno se může odehrát během jediného týdne? Fotografie z různých koutů světa zachycují politické střety, pouliční protesty, slavnostní události i nečekané situace, které přitáhly…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-20T15:29:00+01:00",
-      "url": "https://zpravy.aktualne.cz/galerie-a-videa/skoda-tyhle-fotky-minout-vladnouci-pinocchio-prezidentska-pantomima-nebo-novy-banksy/r~aaa290c0363d1b021cf34a9f4c9c7e4e/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Kreml pobouřily „ohavné narážky“ na exploze v Srbsku. To žádá svět o pomoc s vyšetřováním",
       "summary": "Srbsko se obrátilo na mezinárodní společenství s žádostí o pomoc. Země se potýká s následky ničivé exploze továrny na výbušniny nedaleko Bělehradu. Zahraniční odborníci se…",
       "source": "CNN Prima NEWS",
@@ -153,92 +223,22 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Krymský most znovu terčem útoku. Na fotografiích je patrné poškození",
-      "summary": "Krymský most se v noci na neděli znovu stal cílem útoku ukrajinské armády, který si vynutil přerušení dopravy. Informoval o tom šéf Moskvou dosazené okupační…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-20T14:19:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-krym-valka-rusko-krymsky-most-charkov-kyjev.A261220_080921_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Výbuch auta u Teheránu zabil dva lidi. Íránská agentura mluví o atentátu",
-      "summary": "Dva lidé zahynuli v íránském městě Safadašt nedaleko Teheránu po explozi auta. Vozidlo následně začalo hořet a plameny se rozšířily na nedaleko zaparkované auto. S…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-20T15:14:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/vybuch-auta-u-teheranu-zabil-dva-lidi-iranska-agentura-mluvi-o-atentatu/r~aaa2980986414251ae2355f8ba925266/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Při demonstraci Hizballáhu v Bejrútu vypukly střety, na místě je nejméně jeden mrtvý",
-      "summary": "V centru Bejrútu v blízkosti sídla vlády se v neděli na výzvu proíránského militantního hnutí Hizballáh sešlo více než 150 tisíc demonstrantů, kteří na obřích…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-20T13:27:25+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/na-demonstraci-hizballahu-v-bejrutu-se-seslo-pres-150-tisic-lidi-380631",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "„Slyším těch pár uštěkaných kritiků.“ Vance vypískali na konzervativní konferenci",
-      "summary": "Amerického viceprezidenta JD Vance opakovaně vypískali a přerušovali účastníci konzervativní konference AmericaFest, kde Vance v projevu představoval politickou vizi pro Republikánskou stranu. Podle CNN projevy…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-20T12:44:51+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/slysim-tech-par-ustekanych-kritiku-vance-vypiskali-na-konzervativni-konferenci-380630",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Babiš v pondělí představí koalici pozměňovací návrh k mediálním poplatkům",
-      "summary": "Premiér Andrej Babiš (ANO) v pondělí v 16:00 předloží koaličním partnerům pozměňovací návrh k novele rušící poplatky České televizi (ČT) a Českému rozhlasu (ČRo). Řekl…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-20T12:27:45+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-v-pondeli-predstavi-koalici-pozmenovaci-navrh-k-medialnim-poplatkum-380628",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Kyjev uzavřel smlouvu na čtyři letouny L-39NG Skyfox, řekl Zvaryč",
-      "summary": "Kyjev uzavřel smlouvu o výrobě čtyř letounů L-39NG Skyfox pro Ukrajinu. Uvedl to ukrajinský velvyslanec v ČR Vasyl Zvaryč v rozhovoru s Rádiem Svoboda. Česká…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-20T10:52:46+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/kyjev-uzavrel-smlouvu-na-ctyri-letouny-l-39ng-skyfox-rekl-zvaryc-380627",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruské útok zabily v Záporoží čtyři lidi, 65 osob utrpělo zranění",
+      "title": "Ruské útoky zabily v Záporoží čtyři lidi, 65 osob utrpělo zranění",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-20T11:35:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utok-zabily-v-zaporozi-ctyri-lidi-65-osob-utrpelo-zraneni/2918056",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-zabily-v-zaporozi-ctyri-lidi-65-osob-utrpelo-zraneni/2918056",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Předložím pozměňovací návrh k poplatkům, pravil Babiš tajuplně ve videu",
-      "summary": "Premiér Andrej Babiš (ANO) v pondělí v 16:00 předloží koaličním partnerům pozměňovací návrh k novele rušící poplatky České televizi (ČT) a Českému rozhlasu (ČRo). Řekl…",
-      "source": "Aktuálně.cz",
+      "title": "Babiš v pondělí předloží koalici svůj návrh na financování ČT a ČRo",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-20T11:04:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/predlozim-pozmenovaci-navrh-k-poplatkum-pravil-babis-tajuplne-ve-videu/r~aaa2958669a80ff043e139672c3dff42/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Írán zakázal nejnovější díl populární herní série GTA",
-      "summary": "Íránský úřad pro regulaci videoher zakázal prodej a distribuci nejnovějšího dílu populární herní série Grand Theft Auto (GTA). Zdůvodnil to tím, že ve hře se…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-20T08:57:00+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/iran-zakazal-nejnovejsi-dil-popularni-herni-serie-gta-380626",
+      "published_at": "2026-12-20T10:45:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/babis-v-pondeli-predlozi-koalici-svuj-navrh-na-financovani-ct-a-cro/2918050",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -251,16 +251,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/ukrajina-znovu-utocila-na-krymsky-most-doprava-je-zastavena/2918025",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Po demonstraci v Tel Avivu je 20 zadržených, zraněno bylo 29 policistů",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-20T02:22:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/po-demonstraci-v-tel-avivu-je-20-zadrzenych-zraneno-bylo-29-policistu/2917999",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -271,8 +261,8 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
-      "selected": 6,
+      "candidates": 16,
+      "selected": 5,
       "free_articles_checked": 6
     },
     {
@@ -281,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -292,7 +282,7 @@
       "feeds_total": 2,
       "status": "ok",
       "candidates": 6,
-      "selected": 5,
+      "selected": 6,
       "free_articles_checked": 6
     },
     {
@@ -311,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,9 +311,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
-      "selected": 6,
-      "free_articles_checked": 7
+      "candidates": 6,
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "Deník",
@@ -331,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -341,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 14,
       "selected": 6,
       "free_articles_checked": 6
     },
@@ -351,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 3,
       "free_articles_checked": 3
     },
@@ -361,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 3,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 2,
+      "candidates": 1,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -411,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -421,7 +411,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     }
