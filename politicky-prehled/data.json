@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-21T22:37:44.088909+00:00",
+  "updated_at": "2026-12-22T03:55:04.911982+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Česká vína potřebují jasnější tvář. Vsadíme na suchá, říká nový šéf vinařů",
+      "summary": "Nový prezident Vinařské unie ČR Miroslav Majer chce posílit postavení tuzemských vín doma i v zahraničí. Za jejich hlavní vizitku považuje suchá vína, která podle…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-21T23:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/domaci/ceska-vina-potrebuji-jasnejsi-tvar-vsadime-na-sucha-rika-novy-sef-vinaru.A261218_121535_ekonomika_drh",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Na problém sítí jsem upozorňoval Metnara i Rakušana, říká odvolaný šéf NÚKIB",
       "summary": "Odvolaný ředitel Národního úřadu pro kybernetickou a informační bezpečnost (NÚKIB) Lukáš Kintr upozorňoval na nedostatečně oddělené vnitřní sítě ministerstva vnitra současného i minulého ministra, tedy…",
@@ -123,26 +133,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Ukrajinský velvyslanec v Česku Zvaryč končí. Zelenskyj ho odvolal",
-      "summary": "Ukrajinský prezident Volodymyr Zelenskyj v pondělí odvolal ukrajinského velvyslance v České republice Vasyla Zvaryče. Kariérní diplomat Zvaryč byl do funkce jmenován 21. června 2024. Předtím,…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-21T18:08:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/zelenskyj-odvolal-velvyslance-cesko-polsko-web-oznameni.A261221_183402_zahranicni_fohl",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Místo poplatků chce Babiš financovat ČT a rozhlas z části daně z příjmu firem",
-      "summary": "Premiér a předseda ANO Andrej Babiš chce financovat Českou televizi a Český rozhlas z části výběru daně z příjmu právnických osob. Řekl to po koaličním…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-21T17:55:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/koalice-jednani-o-financovani-ct-a-ceskeho-rozhlasu-po-zruseni-poplatku.A261221_055938_domaci_kop",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Kvůli kyberútokům odstavilo v posledních dnech servery několik měst v ČR",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -241,7 +231,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 16,
+      "candidates": 15,
       "selected": 6,
       "free_articles_checked": 6
     },
@@ -251,7 +241,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 18,
+      "candidates": 17,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -261,7 +251,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 24,
+      "candidates": 23,
       "selected": 5,
       "free_articles_checked": 8
     },
@@ -271,7 +261,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -312,8 +302,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 16,
-      "selected": 6,
-      "free_articles_checked": 6
+      "selected": 5,
+      "free_articles_checked": 5
     },
     {
       "name": "CNN Prima NEWS",
@@ -371,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -381,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
