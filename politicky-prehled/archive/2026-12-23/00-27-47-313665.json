@@ -1,0 +1,409 @@
+{
+  "updated_at": "2026-12-23T00:27:47.313665+00:00",
+  "window_hours": 24,
+  "articles": [
+    {
+      "title": "Trump po jednání s Eisenkotem: USA a Izrael nechystají okamžitý útok na Írán",
+      "summary": "Americký prezident Donald Trump po prvním jednání s novým izraelským premiérem Gadim Eisenkotem uvedl, že USA a Izrael neplánují bezprostřední akci proti Íránu, očekává návrat…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T00:15:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-po-jednani-s-eisenkotem-usa-a-izrael-nechystaji-okamzity-utok-na-iran.A261223_005735_zahranicni_air",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusko udeřilo v Kyjevě a Záporoží, úřady informují o obětech",
+      "summary": "Nejméně jeden člověk zemřel po ruském raketovém útoku, který invazní jednotky provedly v úterý večer. Dalších osm lidí utrpělo zranění, uvedl starosta ukrajinské metropole Vitalij…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-22T23:20:37+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-uderilo-v-kyjeve-a-zaporozi-urady-informuji-o-obetech-380706",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Peníze v bance jsou v bezpečí. S novým šifrováním je ale potřeba začít hned, říká expert",
+      "summary": "Umělá inteligence může jednoho dne překonat současné způsoby šifrování dat. Je proto načase přejít na silnější, takzvanou postkvantovou kryptografii, tedy šifrování navržené tak, aby odolalo…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T23:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/domaci/postkvantova-kryptografie-prolomeni-banka-vambersky.A261217_081129_mobilni-hry_jm",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "USA a Izrael neplánují bezprostřední akci proti Íránu, uvedl Trump",
+      "summary": "Spojené státy a Izrael neplánují bezprostřední akci proti Íránu, prohlásil prezident USA Donald Trump po jednání s izraelským premiérem Gadim Eisenkotem. Podle Trumpa židovský stát…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-22T22:00:20+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/prezident-usa-trump-se-setka-s-izraelskym-premierem-eisenkotem-380704",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nejméně devět mrtvých si vyžádaly ruské útoky na jihovýchodě Ukrajiny",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-22T22:02:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/nejmene-devet-mrtvych-si-vyzadaly-ruske-utoky-na-jihovychode-ukrajiny/2918723",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ukrajina poprvé zasáhla ruský cíl vlastní balistickou raketou, oznámil Zelenskyj",
+      "summary": "Ukrajinská armáda provedla první plně úspěšný úder vlastní balistickou raketou na ruský vojenský cíl. Na síti X o tom informoval ukrajinský prezident Volodymyr Zelenskyj. „Ukrajinská…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-22T20:37:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/zelenskyj-kyjev-poprve-zasahl-rusky-vojensky-cil-vlastni-balistickou-raketou.A261222_155026_zahranicni_ijan",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vysmívali se mu, že neumí anglicky. Nový izraelský premiér míří do Trumpovy rezidence",
+      "summary": "Novopečený izraelský premiér Gadi Eisenkot se poprvé ve funkci vydal na návštěvu Spojených států, které jsou tradičně nejvěrnějším spojencem židovského státu. Podle médií se jeho…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-22T21:17:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/vysmivali-se-mu-ze-neumi-anglicky-novy-izraelsky-premier-miri-do-trumpovy-rezidence/r~aaa29cae5dd8c1c09592285d6f2a5fba/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prohra poslance ANO. Za „dechberoucí lež“ o výživném musí vyvěsit omluvu na 30 dní",
+      "summary": "Poslanec hnutí ANO Pavel Růžička se musel omluvit podnikateli Janu Veverkovi za tvrzení, že platil výživné bývalým partnerkám z peněz na drony pro Ukrajinu. Omluvný…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T21:09:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/prohra-poslance-ano-za-dechberouci-lez-o-vyzivnem-musi-vyvesit-omluvu-na-30-dni/r~aaa298ddb87fb9ff1a1085cc7951d05a/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Pocta za boje v Kursku. Rusko vztyčilo pomník mrtvým severokorejským vojákům",
+      "summary": "Rusko odhalilo pomník na počest severokorejských vojáků, kteří padli po boku ruských sil při ukrajinské protiofenzívě v Kurské oblasti v roce 2024. Moskva při této…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-22T20:06:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-severni-korea-pomnik-kurska-oblast-belousov-putin.A261222_203150_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Rusko odhalilo pomník severokorejským vojákům padlým v boji proti Ukrajině",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-22T20:29:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/rusko-odhalilo-pomnik-severokorejskym-vojakum-padlym-v-boji-proti-ukrajine/2919029",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Česko dalo letos na obranu zatím 1,55 procenta HDP. Do konce roku má utratit ještě 16 miliard",
+      "summary": "Vláda Andreje Babiše (ANO) dala letos na obranu státu zatím 138,6 miliardy korun, tedy 1,55 procenta hrubého domácího produktu (HDP). Česká televize (ČT) to zjistila…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T20:14:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/cesko-dalo-letos-na-obranu-zatim-1-55-procenta-hdp-do-konce-roku-ma-utratit-jeste-16-miliard/r~aaa2909248658615447e61ed3432b464/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zkuste být jako veverky, vyzval “občan” Babiš. A ukázal překlad vánoční písně",
+      "summary": "Premiér Andrej Babiš (ANO) se letos rozhodl k netradičnímu svátečnímu přání. „Jsem poslední den v práci a teď k vám mluvím jako Andrej Babiš, obyčejný…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T18:40:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-jako-obcan-vanocni-vzkaz-lidem.A261222_190710_domaci_lupr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump získá sídlo Červeného kříže za zlomek ceny. Krádež, reagují demokrati",
+      "summary": "Administrativa amerického prezidenta Donalda Trumpa v pondělí podepsala smlouvu o prodeji městského bloku ve Washingtonu, jehož součástí je sídlo amerického Červeného kříže, nadaci Trumpovy prezidentské…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-22T17:59:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/trumpova-administrativa-prodava-sidlo-cerveneho-krize-nadaci-trumpovy-knihovny.A261222_121325_zahranicni_ijan",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zelenskyj hovořil s Trumpem o příměří, zajatcích, střelách i diplomacii",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-22T17:05:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/zelenskyj-hovoril-s-trumpem-o-primeri-zajatcich-strelach-i-diplomacii/2918965",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Z politiky mizí muž, který ovládl Prahu. Lipavskému vyslal vzkaz i Macinka",
+      "summary": "Byl to doslova triumf v loňských sněmovních volbách. Tehdy Jan Lipavský (ODS) v Praze získal 62 728 preferenčních hlasů a suverénně v hlavním městě vyhrál.…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T16:58:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/z-politiky-mizi-muz-ktery-ovladl-prahu-lipavskemu-vyslal-vzkaz-i-macinka/r~aaa29ed6479fea2cae497bc6215b14be/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Letná proti Babišovi a co řeší lidé napříč Českem. Přečtěte si nejlepší reportáže v roce 2026",
+      "summary": "Těchto deset domácích reportáží by nemělo uniknout vaší pozornosti.",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-22T15:31:53+00:00",
+      "url": "https://denikn.cz/2530639/letna-proti-babisovi-a-co-resi-lide-napric-ceskem-prectete-si-nejlepsi-reportaze-v-roce-2026/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš žádá Evropskou komisi o odklad prvních dražeb emisních povolenek ETS 2",
+      "summary": "Premiér Andrej Babiš (ANO) v pondělí požádal dopisem předsedkyni Evropské komise Ursulu von der Leyenovou a eurokomisaře pro klima Wopkeho Hoekstru o odklad lednových prvních…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-22T14:40:45+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/babis-zada-evropskou-komisi-o-odklad-prvnich-drazeb-emisnich-povolenek-ets-2-380693",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ruské tajné služby si poprvé najaly polské zločince k sabotážím, řekl Tusk",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-22T15:10:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-tajne-sluzby-si-poprve-najaly-polske-zlocince-k-sabotazim-rekl-tusk/2918336",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vztahy se Zelenským na bodu mrazu. Jeho soupeř odmítl „společný politický projekt“",
+      "summary": "Valerij Zalužnyj požádal o odvolání z funkce ukrajinského velvyslance ve Velké Británii a chce se vrátit na Ukrajinu, potvrdil tamní ministr zahraničí. Podle Zalužného poradkyně…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-22T15:10:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/stret-s-prezidentem-a-navrat-domu-chce-nejduveryhodnejsi-muz-nahradit-zelenskeho/r~aaa292a36f499ea2ecff55d3f215a7df/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Turek musí zaplatit pokutu, protože se řádně neomluvil Seznamu, píší Novinky.cz",
+      "summary": "Poslanec Motoristů Filip Turek dostal od exekutora pokutu osmdesát tisíc korun za to, že se řádně neomluvil společnosti Seznam za tvrzení, že její zaměstnanci nahlíží…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-22T14:01:39+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/turek-musi-zaplatit-pokutu-protoze-se-radne-neomluvil-seznamu-pisi-novinkycz-380692",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Další pokuta pro Turka. Za nedostatečnou omluvu Seznamu má zaplatit 80 tisíc",
+      "summary": "Poslanec Motoristů Filip Turek dostal od exekutora pokutu 80 tisíc korun za to, že se řádně neomluvil společnosti Seznam za tvrzení, že její zaměstnanci nahlíží…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-22T14:52:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/dalsi-pokuta-pro-turka-za-nedostatecnou-omluvu-seznamu-ma-zaplatit-80-tisic/r~aaa2992ccb9399a2c157b5d160a9ce86/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Bundeswehr otestoval ukrajinský systém DELTA a plánuje začlenit jeho prvky do vlastních IT sítí",
+      "summary": "Vojáci 31. výsadkového pluku německých ozbrojených sil otestovali ukrajinský digitální bojový ekosystém DELTA. Systém se setkal s velmi pozitivním hodnocením a Německo plánuje začlenit jeho…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-22T13:28:31+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/bundeswehr-otestoval-ukrajinsky-system-delta-a-planuje-zaclenit-jeho-prvky-do-vlastnich-it-siti-380689",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zemřel bývalý soudce a exministr obrany Miloslav Výborný",
+      "summary": "Ve věku 74 let zemřel lidovecký politik, někdejší ministr obrany a bývalý soudce Ústavního soudu a Nejvyššího správního soudu Miloslav Výborný. Na síti X to…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-22T12:50:15+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/zemrel-byvaly-soudce-a-exministr-obrany-miloslav-vyborny-380688",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "R5M: Vláda odvolala šéfa NÚKIB | Babiš představil plán financování ČT a ČRo | Polsko zmařilo útok v Gdaňsku, viní z něj ruskou GRU",
+      "summary": "",
+      "source": "Deník N",
+      "category": "domaci",
+      "published_at": "2026-12-22T07:13:08+00:00",
+      "url": "https://denikn.cz/newsletter/2530947/vlada-odvolala-sefa-nukib-babis-predstavil-plan-financovani-ct-a-cro-polsko-zmarilo-utok-v-gdansku-vini-z-nej-ruskou-gru/?ref=mpm",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    }
+  ],
+  "unavailable_sources": [],
+  "sources": [
+    {
+      "name": "ČT24",
+      "site": "https://ct24.ceskatelevize.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 19,
+      "selected": 6,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "iROZHLAS",
+      "site": "https://www.irozhlas.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "ČTK / České noviny",
+      "site": "https://www.ceskenoviny.cz/",
+      "feeds_ok": 2,
+      "feeds_total": 2,
+      "status": "ok",
+      "candidates": 20,
+      "selected": 4,
+      "free_articles_checked": 8
+    },
+    {
+      "name": "Novinky.cz",
+      "site": "https://www.novinky.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Seznam Zprávy",
+      "site": "https://www.seznamzpravy.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 16,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Aktuálně.cz",
+      "site": "https://zpravy.aktualne.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 7,
+      "selected": 6,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "Deník",
+      "site": "https://www.denik.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 18,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "iDNES.cz",
+      "site": "https://www.idnes.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 19,
+      "selected": 6,
+      "free_articles_checked": 6
+    },
+    {
+      "name": "CNN Prima NEWS",
+      "site": "https://cnn.iprima.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "E15",
+      "site": "https://www.e15.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 9,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Forum 24",
+      "site": "https://www.forum24.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 15,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Deník N",
+      "site": "https://denikn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 10,
+      "selected": 2,
+      "free_articles_checked": 2
+    },
+    {
+      "name": "Respekt",
+      "site": "https://www.respekt.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 4,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Hospodářské noviny",
+      "site": "https://hn.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "TN.cz",
+      "site": "https://tn.nova.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 11,
+      "selected": 0,
+      "free_articles_checked": 0
+    },
+    {
+      "name": "Blesk",
+      "site": "https://www.blesk.cz/",
+      "feeds_ok": 1,
+      "feeds_total": 1,
+      "status": "ok",
+      "candidates": 12,
+      "selected": 0,
+      "free_articles_checked": 0
+    }
+  ]
+}
