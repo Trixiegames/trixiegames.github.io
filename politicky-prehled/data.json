@@ -1,14 +1,134 @@
 {
-  "updated_at": "2026-12-23T14:53:04.101634+00:00",
+  "updated_at": "2026-12-23T20:39:37.113381+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Z Česka mířila nebezpečná zásilka. Policie zabavila téměř čtvrt tuny výbušnin",
-      "summary": "Pyrotechniku obsahující téměř čtvrt tuny výbušné hmoty zabavila německá policie v úterý v Sasku dvěma mužům, kteří právě přijeli z Česka. Informovalo o tom ve…",
+      "title": "Ukrajina je na příměří připravena, případné porušení odplatí, prohlásil Zelenskyj",
+      "summary": "Ukrajina je připravena zajistit vše potřebné pro nadcházející příměří o vánočních svátcích. Pokud se Rusko dopustí jakéhokoli porušení klidu zbraní, oplatíme stejnou mincí, řekl ukrajinský…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T20:58:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/ukrajina-je-na-primeri-pripravena-pripadne-poruseni-odplati-prohlasil-zelenskyj/r~aaa29a5f92673119c03b49ee9869bb5d/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Srbsko má kandidáta na premiéra. Vládu povede bývalý šéf centrální banky",
+      "summary": "Předseda srbského parlamentu a úřadující prezident Aleksandar Čupić pověřil 59letého bývalého guvernéra centrální banky Dejana Šoškiče sestavením nové srbské vlády.",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-23T14:08:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/nemecko-policie-pyrotechnika-vybusniny-pasovani-berlin.A261223_145242_zahranicni_aya",
+      "published_at": "2026-12-23T19:52:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/srbsko-parlament-banka-soskic-vlada-guverner.A261223_203232_zahranicni_votr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Petra Pavla polili červenou barvou! Figurku v kostele poničil vandal",
+      "summary": "Neobvyklá figurka prezidenta Petra Pavla na motorce, kterou autorka letos doplnila do Poutnického betléma v pražském kostele Panny Marie Vítězné, se stala terčem útoku. Neznámý…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-23T19:49:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/petr-pavel-poutnicky-betlem-kostel-panny-marie-vitezne.A261223_202411_domaci_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Bývalého guvernéra centrální banky Šoškiče pověřili sestavením nové srbské vlády",
+      "summary": "Předseda srbského parlamentu a úřadující prezident Aleksandar Čupić pověřil Dejana Šoškiče sestavením nové srbské vlády. Uvedla to ve středu agentura Reuters.",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T20:03:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/byvaleho-guvernera-centralni-banky-soskice-poverili-sestavenim-nove-srbske-vlady/r~aaa29153911dbfc52bc351eaf74b8316/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Dvoumetrový blonďatý útočník. Zběsilou honičku starosty a exnáměstka zachytila kamera",
+      "summary": "Spor o záchranu akátů v pardubické Jahnově ulici nabral na obrátkách. Starosta prvního městského obvodu Filip Sedlák (Naše Pardubice) v noci ze soboty na neděli…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-23T19:53:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/dvoumetrovy-blondaty-utocnik-zbesilou-honicku-starosty-a-exnamestka-zachytila-kamera/r~aaa293a12a464780266691f521b1b741/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Ruský dron poškodil v Kyjevě kanadskou budovu. Ottawa si předvolá velvyslance",
+      "summary": "Ruský dron zasáhl budovu, která v Kyjevě slouží kanadské diplomacii. Ottawa v prohlášení odsoudila pokračující ruské útoky na Ukrajině, které zasahují civilisty i civilní infrastrukturu,…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T18:06:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/kanada-ukrajina-rusko-utoky-diplomacie-vanocni-primeri.A261223_184141_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "El Niňo v jižní Americe zesílil. Paraguay vyhlásila stav klimatické katastrofy, v Peru zabíjí",
+      "summary": "Paraguay vyhlásila v souvislosti se zesílením meteorologického jevu El Niňo stav klimatické katastrofy. Oznámila to ve středu prezidentská kancelář. Zemi v prosinci zasáhly silné srážky…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T17:58:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/paraguay-stav-klimaticke-katastrofy-el-nino-peru-mrtvy-srazky.A261223_183126_zahranicni_votr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Útoky na Ukrajinu před příměřím zabily skoro dvě desítky lidí",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-23T18:26:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/utoky-na-ukrajinu-pred-primerim-zabily-skoro-dve-desitky-lidi/2919149",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Trump vychválil Clinta Eastwooda. Měl odvahu hlásat konzervativní myšlenky, ocenil šéf Bílého domu",
+      "summary": "Americký prezident Donald Trump ve středu vzdal poctu zesnulému herci a režisérovi Clintu Eastwoodovi a vyzdvihl při tom jeho konzervativní smýšlení. Trump na své sociální…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T17:58:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/trump-vychvalil-clinta-eastwooda-mel-odvahu-hlasat-konzervativni-myslenky-ocenil-sef-bileho-domu/r~aaa295d0ca8599b2e62b38c7322b2db3/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezident s manželkou popřáli klidné Vánoce. „Ne všude je lidé mohou takto prožít“",
+      "summary": "Prezident Petr Pavel ve středu večer, několik hodin před Štědrým dnem, popřál společně s manželkou Evou občanům příjemně strávené Vánoce i šťastný nový rok. Pavel…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-23T17:52:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/prezident-pavel-popral-ve-videu-klidne-vanoce-promluvila-i-prvni-dama/r~aaa29ea584ad75d82e88d59dfbf4f906/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezident s manželkou popřáli k Vánocům. Ocenili i ty, kteří o svátcích pracují",
+      "summary": "Prezident Petr Pavel a první dáma Eva Pavlová zveřejnili na sociálních sítích společné vánoční video z Pražského hradu. Lidem v Česku v něm popřáli krásné…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-23T16:50:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/petr-pavel-eva-pavlova-vanoce-prani-prvni-dama-prezident.A261223_172835_domaci_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Palcová válka mezi Trumpem a Eisenkotem. Zvláštní gesto řeší veřejnost i experti",
+      "summary": "36 vteřin. Přesně tak dlouho trvalo potřesení ruky mezi americkým prezidentem Donaldem Trumpem a novým izraelským premiérem Gadim Eisenkotem. Politici se v úterý setkali v…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-23T17:22:24+01:00",
+      "url": "https://cnn.iprima.cz/palcova-valka-mezi-trumpem-a-eisenkotem-zvlastni-gesto-resi-verejnost-i-experti-530562",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Evropská unie pustí na trh nové léky na cukrovku a obezitu. Stačit má jeden prášek denně",
+      "summary": "Po Mounjaru, Ozempicu a přípravku Wegovy přichází na evropský trh další lék na hubnutí a cukrovku. Zdravotnický výbor Evropské komise v pátek doporučil ke schválení…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-23T16:37:45+01:00",
+      "url": "https://cnn.iprima.cz/evropska-unie-pusti-na-trh-nove-leky-na-cukrovku-a-obezitu-stacit-ma-jeden-prasek-denne-530540",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -33,62 +153,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Volné vstupy nekončí. Klempíř potvrdil muzea i zámky zdarma, prozradil termíny",
-      "summary": "Státní muzea a galerie budou v příštím roce nadále zdarma otevřené každou první neděli v měsíci. Lidé budou moci dvakrát zdarma navštívit také státní hrady…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-23T12:47:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/volne-vstupy-statni-muzea-galerie-prvni-nedele-budou-pokracovat.A261223_132413_domaci_sahu",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Rusko bude dodržovat sváteční příměří, potvrdil Kreml",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-23T13:07:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/rusko-bude-dodrzovat-svatecni-primeri-potvrdil-kreml/2919276",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Z trosek Gazy do bezpečí. Francie dostala ven další desítky Palestinců",
-      "summary": "Francie evakuovala z okupovaného Pásma Gazy 43 Palestinců poté, co francouzský ministr zahraničí Jean-Noël Barrot v pondělí symbolicky navštívil tuto válkou zdevastovanou oblast. Jedná se…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-23T12:58:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/z-trosek-gazy-do-bezpeci-francie-dostala-ven-dalsi-desitky-palestincu/r~aaa295babd771aeb38c4d68a96a02a7c/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Fiala přepsal scénu z Pelíšků. Místo vysněného dárku se v krabici objevil Babiš",
-      "summary": "„Ty jsou, co?“ Bývalý premiér a někdejší předseda ODS Petr Fiala popřál k Vánocům předělávkou scény z Pelíšků. Slavné filmové zklamání pod stromečkem v ní…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-23T11:48:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/fiala-babis-premier-ponozky-pelisky-film-vanoce-parodie-ods.A261223_120909_domaci_sahu",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Trump varuje před obchodní válkou s Čínou",
       "summary": "Americký prezident Donald Trump zpochybnil zákon omezující vývoz pokročilých čipů pro umělou inteligenci do Číny. Mohl by podle něj vyvolat rozsáhlou obchodní válku a poškodit…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-23T11:26:41+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-kvuli-zakonu-o-vyvozu-cipu-do-ciny-varuje-pred-obchodni-valkou-380716",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Srbský pas jako vstupenka do Evropy. Brusel chce Rusům cestu zavřít",
-      "summary": "Brusel je připraven odebrat bezvízový styk zemím, které nedodržují pravidla Evropské unie. V rozhovoru se serverem Politico to uvedl eurokomisař pro migraci Magnus Brunner. Evropská…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-23T12:19:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/srbsky-pas-jako-vstupenka-do-evropy-brusel-chce-rusum-cestu-zavrit/r~aaa2916335e96129a4ca19560acd19f6/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -103,27 +173,7 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Trump nechtěl pustit ruku izraelského premiéra. Jejich přetahovaná baví internet",
-      "summary": "Neobvykle dlouhé podání ruky amerického prezidenta Donalda Trumpa a izraelského premiéra Gadiho Eisenkota se stalo předmětem diskusí na sociálních sítích. Jejich ruce zůstaly spojené zhruba…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-23T10:30:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/donald-trump-gadi-eisenkot-usa-izrael-video-politika.A261223_101841_zahranicni_pluh",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Učitelé se vyšších platů dočkají nejdříve v únoru. Školy kritizují rozdíly v růstu",
-      "summary": "Nové platové tabulky, které by měly zvýšit platy učitelů, budou platit nejdříve od února 2027. Vyplývá to z dopisu, který školám poslal ministr školství Robert…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-23T10:21:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/plaga-nove-platove-tabulky-ucitele-platit-nejdriv-v-unoru-2027.A261223_104935_domaci_sahu",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Studentské hnutí v Srbsku navrhlo na premiéra profesora ekonomie Šoškiče",
+      "title": "Úřadující srbský prezident pověřil profesora ekonomie Šoškiče sestavením vlády",
       "summary": "Představitelé a poslanci studentského hnutí v Srbsku vybrali v noci na středu profesora ekonomie Dejana Šoškiče za kandidáta na příštího premiéra, uvedla stanice N1 a…",
       "source": "ČT24",
       "category": "svet",
@@ -139,16 +189,6 @@
       "category": "svet",
       "published_at": "2026-12-23T10:42:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/pri-protestech-hizballahu-v-bejrutu-horel-vanocni-strom-ulice-jsou-zablokovane/2919204",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Před vánočním příměřím je část Kyjeva bez proudu. Ruské údery způsobily značné škody",
-      "summary": "Více než 360 tisíc domácností se v Kyjevě ocitlo bez elektřiny poté, co ruské útoky ze středeční noci poškodily klíčovou infrastrukturu. Oznámila to ve středu…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-23T10:17:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/ruske-udery-poskodily-infrastrukturu-v-kyjeve-bez-proudu-zustalo-pres-360-tisic-domacnosti/r~aaa290589446a750c24cd5f1711640c8/",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -173,16 +213,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Ruské útoky na Ukrajině v noci na dnešek zabily nejméně devět lidí",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-23T08:59:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-na-ukrajine-v-noci-na-dnesek-zabily-nejmene-devet-lidi/2919149",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Podpis Charty 77 mne osvobodil, uvedl pro ČTK její signatář Pithart",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -203,12 +233,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Letná proti Babišovi a co řeší lidé napříč Českem. Přečtěte si nejlepší reportáže v roce 2026",
-      "summary": "Těchto deset domácích reportáží by nemělo uniknout vaší pozornosti.",
-      "source": "Deník N",
-      "category": "domaci",
-      "published_at": "2026-12-22T15:31:53+00:00",
-      "url": "https://denikn.cz/2530639/letna-proti-babisovi-a-co-resi-lide-napric-ceskem-prectete-si-nejlepsi-reportaze-v-roce-2026/",
+      "title": "USA a Izrael neplánují bezprostřední akci proti Íránu, řekl Trump",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-23T01:55:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/usa-a-izrael-neplanuji-bezprostredni-akci-proti-iranu-rekl-trump/2919094",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     }
@@ -223,7 +253,7 @@
       "status": "ok",
       "candidates": 12,
       "selected": 5,
-      "free_articles_checked": 7
+      "free_articles_checked": 5
     },
     {
       "name": "iROZHLAS",
@@ -231,7 +261,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -241,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 9,
       "selected": 7,
       "free_articles_checked": 8
     },
@@ -251,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 10,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -261,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +301,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 3,
-      "free_articles_checked": 3
+      "candidates": 7,
+      "selected": 5,
+      "free_articles_checked": 6
     },
     {
       "name": "Deník",
@@ -281,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 11,
       "selected": 5,
       "free_articles_checked": 5
     },
@@ -301,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 0,
-      "free_articles_checked": 0
+      "candidates": 7,
+      "selected": 2,
+      "free_articles_checked": 2
     },
     {
       "name": "E15",
@@ -311,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 3,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 15,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -332,8 +362,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 5,
-      "selected": 1,
-      "free_articles_checked": 1
+      "selected": 0,
+      "free_articles_checked": 0
     },
     {
       "name": "Respekt",
@@ -341,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 2,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +381,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 3,
+      "candidates": 1,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -361,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -371,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     }
