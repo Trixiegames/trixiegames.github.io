@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-23T20:39:37.113381+00:00",
+  "updated_at": "2026-12-24T01:26:36.425873+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Afghánistán údajně udeřil na objekt v Pákistánu, je prý o „odvetu za dřívější nálety“",
+      "summary": "Afghánské ministerstvo obrany podle agentury Reuters tvrdí, že tamní armáda udeřila na objekt v severozápadním Pákistánu. Podle Kábulu jej využívali příslušníci pákistánských zpravodajských služeb a…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-24T00:11:54+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/afghanistan-udajne-uderil-na-objekt-v-pakistanu-je-pry-o-odvetu-za-drivejsi-nalety-380731",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Příměří začalo, má trvat 48 hodin. Před klidem zbraní podnikli Rusové rozsáhlé útoky",
+      "summary": "Mezi Ruskem a Ukrajinou začalo ve středu večer příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce po…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T22:27:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/mezi-ruskem-a-ukrajinou-zacalo-primeri-pred-klidem-zbrani-podnikli-rusove-rozsahle-utoky/r~aaa297c6a34563094f859262102333bc/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Mezi Ruskem a Ukrajinou začalo příměří, píše AFP",
+      "summary": "Mezi Ruskem a Ukrajinou začalo ve středu večer platit příměří, napsala agentura AFP. Podle předchozích dohod má trvat 48 hodin. Ruské ministerstvo obrany uvedlo krátce…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-23T21:26:07+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/mezi-ruskem-a-ukrajinou-zacalo-primeri-pise-afp-380729",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vánoční příměří začalo. Ukrajina je připravena, porušení oplatíme, řekl Zelenskyj",
+      "summary": "Ukrajina je připravena zajistit vše potřebné pro nadcházející příměří o vánočních svátcích. Pokud se Rusko dopustí jakéhokoli porušení klidu zbraní, oplatíme stejnou mincí, prohlásil ukrajinský…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-23T21:25:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-vanocni-primeri-volodymyr-zelenskyj-valka.A261223_212103_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Smutná zpráva z Juchelkova resortu. Náhle zemřela ředitelka Kristýna Mlejnková",
+      "summary": "V úterý náhle zemřela dlouholetá pracovnice Ministerstva práce a sociálních věcí a donedávna výkonná ředitelka Aliance pro individualizovanou podporu (AIP) Kristýna Mlejnková. Svou kariéru zasvětila…",
+      "source": "CNN Prima NEWS",
+      "category": "domaci",
+      "published_at": "2026-12-23T22:12:50+01:00",
+      "url": "https://cnn.iprima.cz/zemrela-kristyna-mlejnkova-530579",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Prezidenta na motorce u Jezulátka někdo polil červenou barvou. Incident šetří policie",
+      "summary": "Jednu z mnoha postaviček v betlému v kostele Pražského Jezulátka představuje figurka muže na motorce, která nápadně připomíná prezidenta Petra Pavla. V posledních dnech se…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-23T22:02:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/prezidenta-na-motorce-u-jezulatka-nekdo-polil-cervenou-barvou-incident-setri-policie/r~aaa2932a4318c3286c36cdec7ff3eae1/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Ukrajina je na příměří připravena, případné porušení odplatí, prohlásil Zelenskyj",
       "summary": "Ukrajina je připravena zajistit vše potřebné pro nadcházející příměří o vánočních svátcích. Pokud se Rusko dopustí jakéhokoli porušení klidu zbraní, oplatíme stejnou mincí, řekl ukrajinský…",
@@ -73,12 +133,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Útoky na Ukrajinu před příměřím zabily skoro dvě desítky lidí",
+      "title": "Při ruských útocích na Ukrajinu krátce před příměřím zahynulo 19 lidí",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-23T18:26:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/utoky-na-ukrajinu-pred-primerim-zabily-skoro-dve-desitky-lidi/2919149",
+      "url": "https://www.ceskenoviny.cz/zpravy/pri-ruskych-utocich-na-ukrajinu-kratce-pred-primerim-zahynulo-19-lidi/2919149",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -99,16 +159,6 @@
       "category": "domaci",
       "published_at": "2026-12-23T17:52:00+01:00",
       "url": "https://zpravy.aktualne.cz/domaci/prezident-pavel-popral-ve-videu-klidne-vanoce-promluvila-i-prvni-dama/r~aaa29ea584ad75d82e88d59dfbf4f906/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Prezident s manželkou popřáli k Vánocům. Ocenili i ty, kteří o svátcích pracují",
-      "summary": "Prezident Petr Pavel a první dáma Eva Pavlová zveřejnili na sociálních sítích společné vánoční video z Pražského hradu. Lidem v Česku v něm popřáli krásné…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-23T16:50:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/petr-pavel-eva-pavlova-vanoce-prani-prvni-dama-prezident.A261223_172835_domaci_aya",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -153,16 +203,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Trump varuje před obchodní válkou s Čínou",
-      "summary": "Americký prezident Donald Trump zpochybnil zákon omezující vývoz pokročilých čipů pro umělou inteligenci do Číny. Mohl by podle něj vyvolat rozsáhlou obchodní válku a poškodit…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-23T11:26:41+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/trump-kvuli-zakonu-o-vyvozu-cipu-do-ciny-varuje-pred-obchodni-valkou-380716",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "NATO je silnější, ruský prezident Putin to ví, uvedl šéf aliance Rutte",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -173,32 +213,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Úřadující srbský prezident pověřil profesora ekonomie Šoškiče sestavením vlády",
-      "summary": "Představitelé a poslanci studentského hnutí v Srbsku vybrali v noci na středu profesora ekonomie Dejana Šoškiče za kandidáta na příštího premiéra, uvedla stanice N1 a…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-23T09:43:48+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/studentske-hnuti-v-srbsku-navrhlo-na-premiera-profesora-ekonomie-soskice-380711",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Při protestech Hizballáhu v Bejrútu hořel vánoční strom, ulice jsou zablokované",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-23T10:42:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/pri-protestech-hizballahu-v-bejrutu-horel-vanocni-strom-ulice-jsou-zablokovane/2919204",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Haratka ve velení kybernetických sil nahradí Ivan Mahr",
-      "summary": "Velitelství informačních a kybernetických sil české armády bude mít od 1. ledna nového velitele, kterým se stane Ivan Mahr. Ministr obrany Jaromír Zůna (za SPD)…",
-      "source": "ČT24",
-      "category": "domaci",
-      "published_at": "2026-12-23T08:30:40+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/haratka-ve-veleni-kybernetickych-sil-nahradi-ivan-mahr-380710",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -231,16 +251,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/zuna-ceska-armada-je-schopna-nasazeni-i-se-soucasnymi-kapacitami/2919110",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "USA a Izrael neplánují bezprostřední akci proti Íránu, řekl Trump",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-23T01:55:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/usa-a-izrael-neplanuji-bezprostredni-akci-proti-iranu-rekl-trump/2919094",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -252,7 +262,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 12,
-      "selected": 5,
+      "selected": 4,
       "free_articles_checked": 5
     },
     {
@@ -261,7 +271,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +281,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 9,
-      "selected": 7,
-      "free_articles_checked": 8
+      "candidates": 7,
+      "selected": 6,
+      "free_articles_checked": 7
     },
     {
       "name": "Novinky.cz",
@@ -281,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -291,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,9 +311,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 8,
+      "selected": 7,
+      "free_articles_checked": 8
     },
     {
       "name": "Deník",
@@ -311,7 +321,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -321,7 +331,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 11,
+      "candidates": 12,
       "selected": 5,
       "free_articles_checked": 5
     },
@@ -331,9 +341,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 8,
+      "selected": 3,
+      "free_articles_checked": 3
     },
     {
       "name": "E15",
@@ -391,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
+      "candidates": 4,
       "selected": 0,
       "free_articles_checked": 0
     },
