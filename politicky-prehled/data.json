@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-25T17:43:14.002418+00:00",
+  "updated_at": "2026-12-25T22:51:17.408907+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Vánoční příměří mezi Ruskem a Ukrajinou skončilo. Klid zbraní trval 48 hodin",
+      "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou. Přestože obě strany hlásily porušení klidu zbraní, bojové aktivity se výrazně zmírnily a…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-25T22:00:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vanocni-primeri-rusko-ukrajina-valka-na-ukrajine-klid-zbrani.A261225_221932_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Raketa letěla směrem k muničnímu skladu. Finsko vyšetřuje, zda šlo o náhodu",
+      "summary": "Finské letectvo ve středu zneškodnilo ve svém vzdušném prostoru neidentifikovaný objekt, který do země vletěl z východu. Podle pátečního vyjádření finského prezidenta Alexandera Stubba šlo…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-25T21:51:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/finsko-rusko-stubb-nato-strela.A261225_121229_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Příměří mezi Ruskem a Ukrajinou končí. Jak probíhalo a kdy se má opakovat?",
+      "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou, žádná ze stran během něj nehlásila rozsáhlé útoky na dlouhé vzdálenosti. I přes…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-25T22:36:22+01:00",
+      "url": "https://cnn.iprima.cz/dvoudenni-primeri-mezi-ruskem-a-ukrajinou-konci-obe-strany-znacne-omezily-boje-530637",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Obviňovat Rusko z výbuchu v továrně je předčasné, tvrdí favorit srbských voleb",
+      "summary": "Vinit Rusko z exploze v chemické a muniční továrně u Bělehradu z 12. prosince, která si vyžádala 20 obětí, je nezodpovědné. Příčina je stále neznámá,…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-25T20:17:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/srbsko-belehrad-exploze-vybuch-municni-tovarna-radomir-saicic.A261225_211730_zahranicni_aya",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Turecko mohutně zbrojí. Kvůli americkým stíhačkám se zbavuje ruských systémů",
+      "summary": "Turecko zahájilo přesun ruských systémů S-400 do Indonésie. Odstraní tak překážku návratu do programu F-35, ze kterého bylo vyloučeno v roce 2019. Ankara očekává dodání…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-25T19:07:25+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/turecko-mohutne-zbroji-kvuli-americkym-stihackam-se-zbavuje-ruskych-systemu-380747",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Počet obětí pondělního sesuvu půdy v Peru vzrostl na 73, desítky lidí se pohřešují",
+      "summary": "Počet obětí pondělního sesuvu půdy na jihovýchodě Peru vzrostl na 73, informoval dnes podle agentury EFE místní starosta. Předchozí oficiální počet mrtvých při tomto neštěstí,…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-25T19:26:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/pocet-obeti-pondelniho-sesuvu-pudy-v-peru-vzrostl-na-73-desitky-lidi-se-pohresuji/r~aaa29a6b30309ddfbe43977f1eea90d9/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Žádné útoky na dlouhé vzdálenosti, chválí příměří na Ukrajině Američané",
+      "summary": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo k vánočnímu příměří Velitelství ozbrojených sil USA pro Evropu…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-25T18:21:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/primeri-vanoce-rusko-ukrajina-usa-valka.A261225_151225_zahranicni_jhr",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Putinův muž přišel s nabídkou pro Američany. Reagoval na Trumpovu stížnost",
       "summary": "Kirill Dmitrijev, zvláštní zmocněnec ruského prezidenta Vladimira Putina pro investice a hospodářskou spolupráci se zahraničím, který patří k hlavním prostředníkům při jednáních s Washingtonem, přišel…",
@@ -23,26 +93,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Žádné útoky na dlouhé vzdálenosti, chválí příměří na Ukrajině Američané",
-      "summary": "Poprvé od počátku ruské invaze na Ukrajinu nejsou hlášeny žádné rozsáhlé útoky na dlouhé vzdálenosti, uvedlo k příměří Velitelství ozbrojených sil USA pro Evropu (EUCOM).…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T14:31:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/primeri-vanoce-rusko-ukrajina-usa-valka.A261225_151225_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Raketa letěla směrem k muničnímu skladu. Finsko vyšetřuje, zda šlo o náhodu",
-      "summary": "Finské letectvo ve středu zneškodnilo ve svém vzdušném prostoru neidentifikovaný bezpilotní objekt, který do země vletěl z východu. Podle pátečního vyjádření finského prezidenta Alexandera Stubba…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T12:27:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/finsko-rusko-stubb-nato-strela.A261225_121229_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Papež připomněl děti v Gaze, Súdánu i na Ukrajině a vyzval k lidskosti",
       "summary": "Papež Lev XIV. dnes v tradičním poselství Městu a světu (Urbi et orbi) vyzval ke znovuobjevení lidství a k ukončení temnoty konfliktů na Ukrajině, v…",
       "source": "Aktuálně.cz",
@@ -53,22 +103,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Papež Lev XIV. vzpomněl v tradičním poselství na děti na Ukrajině a v Gaze",
-      "summary": "Papež Lev XIV. přednesl své pravidelné vánoční požehnání Městu a světu (Urbi et orbi). Vyzval ke znovuobjevení lidství a ukončení temnoty konfliktů na Ukrajině, v…",
-      "source": "iDNES.cz",
+      "title": "Stubb: Objekt sestřelený nad Finskem byl zřejmě ruská střela",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
       "category": "svet",
-      "published_at": "2026-12-25T12:08:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/papez-lev-xiv-mestu-a-svetu-urbi-et-orbi-vatikan-cirkev.A261225_105144_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Objekt sestřelený nad Finskem byl zřejmě ruská střela, řekl prezident Stubb",
-      "summary": "Objekt, který finské letectvo ve středu sestřelilo ve vzdušném prostoru Finska, byl zřejmě ruská střela s náloží. V pátek to podle agentury Reuters prohlásil finský…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T12:32:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela-rekl-prezident-stubb/r~aaa2988ad8ac1457ef8ca66f78a9104b/",
+      "published_at": "2026-12-25T12:19:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/stubb-objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela/2919325",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -89,36 +129,6 @@
       "category": "svet",
       "published_at": "2026-12-25T11:57:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/papez-ve-vanocnim-kazani-varoval-pred-riziky-ai-vyzval-k-ukonceni-konfliktu-ve-svete/2919626",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Budeme řešit porodnost, slíbil premiér v triku „Být Babiš není pr…!”",
-      "summary": "Premiér a předseda ANO Andrej Babiš slibuje, že v novém roce se jeho vláda bude hodně věnovat tomu, jak zvýšit nízkou porodnost. „Budeme řešit tu…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-25T10:49:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/budeme-resit-porodnost-slibil-premier-v-triku-byt-babis-neni-pr.A261225_104224_domaci_kop",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Auta místo kolejí. Rusko obnovilo na Krymském mostě silniční provoz",
-      "summary": "Rusko oznámilo, že v pátek ráno v dočasném režimu obnovilo automobilový provoz po Krymském mostě, který v uplynulých dnech poškodila série ukrajinských útoků. Na internetu…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T10:23:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-automobilovy-provoz-krymsky-most-valka-ukrajina-krym.A261225_081156_zahranicni_jhr",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "USA: Poprvé od invaze na Ukrajinu nejsou útoky na dlouhé vzdálenosti",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-25T10:45:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/usa-poprve-od-invaze-na-ukrajinu-nejsou-utoky-na-dlouhe-vzdalenosti/2919276",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -149,6 +159,16 @@
       "category": "svet",
       "published_at": "2026-12-25T08:00:00+01:00",
       "url": "https://www.ceskenoviny.cz/zpravy/moskva-oznamila-obnoveni-automobiloveho-provozu-na-krymskem-moste/2919589",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Poprvé od začátku ruské invaze na Ukrajinu nebyly podle USA hlášeny útoky na dlouhé vzdálenosti",
+      "summary": "Až do pátečního večera platilo první ze svátečních příměří na Ukrajině. Rozsáhlé útoky nebo vzdušné údery během něj v pátek hlášeny nebyly, přesto se obě…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-25T06:43:40+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/prvni-svatecni-primeri-na-ukrajine-vstoupilo-do-druhe-poloviny-urady-v-zaporozi-hlasi-zranene-380741",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -201,9 +221,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 2,
-      "free_articles_checked": 5
+      "candidates": 6,
+      "selected": 4,
+      "free_articles_checked": 6
     },
     {
       "name": "iROZHLAS",
@@ -211,7 +231,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -231,7 +251,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -251,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 9,
       "selected": 4,
       "free_articles_checked": 6
     },
@@ -261,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +291,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
-      "selected": 5,
-      "free_articles_checked": 5
+      "candidates": 12,
+      "selected": 4,
+      "free_articles_checked": 6
     },
     {
       "name": "CNN Prima NEWS",
@@ -282,8 +302,8 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 8,
-      "selected": 1,
-      "free_articles_checked": 1
+      "selected": 2,
+      "free_articles_checked": 2
     },
     {
       "name": "E15",
@@ -341,7 +361,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +371,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     }
