@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:58:01.215888+00:00",
+  "updated_at": "2026-12-25T02:33:02.733485+00:00",
   "window_hours": 24,
   "articles": [
     {
@@ -131,16 +131,6 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/australie-kvuli-hrozbe-kyberutoku-odpojuje-pres-svatky-vladni-online-sluzby-380732",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Afghánistán tvrdí, že udeřil na objekt v Pákistánu v odvetě „za dřívější nálety“",
-      "summary": "Afghánské ministerstvo obrany podle agentury Reuters tvrdí, že tamní armáda udeřila na objekt v severozápadním Pákistánu. Podle Kábulu jej využívali příslušníci pákistánských zpravodajských služeb a…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-24T00:11:54+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/afghanistan-udajne-uderil-na-objekt-v-pakistanu-je-pry-o-odvetu-za-drivejsi-nalety-380731",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -151,9 +141,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 4,
-      "free_articles_checked": 4
+      "candidates": 4,
+      "selected": 3,
+      "free_articles_checked": 3
     },
     {
       "name": "iROZHLAS",
@@ -161,7 +151,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 7,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -221,9 +211,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 4,
-      "free_articles_checked": 6
+      "free_articles_checked": 4
     },
     {
       "name": "CNN Prima NEWS",
@@ -231,7 +221,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 5,
       "selected": 0,
       "free_articles_checked": 0
     },
