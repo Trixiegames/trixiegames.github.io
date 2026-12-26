@@ -1,14 +1,24 @@
 {
-  "updated_at": "2026-12-26T09:53:38.208992+00:00",
+  "updated_at": "2026-12-26T16:21:17.036551+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Izraelští policisté si pořídili selfie s bezvládnou Palestinkou a smáli se u toho",
-      "summary": "Izraelská policie zahájila vnitřní vyšetřování poté, co se na sociálních sítích rozšířila fotografie dvou příslušníků pohraniční policie, kteří se s úsměvem fotí vedle bezvládně ležící…",
+      "title": "Kuba zřejmě získala drony z Ruska i Íránu a „vetřelcům“ slibuje peklo",
+      "summary": "Kuba zřejmě disponuje bezpilotními letouny z Ruska a Íránu, napsal deník The Washington Post s odkazem na americké tajné služby. Administrativa Donalda Trumpa stupňuje tlak…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-26T09:44:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelsti-policiste-si-poridili-selfie-s-bezvladnou-palestinkou-a-smali-se-u-toho.A261226_103016_zahranicni_remy",
+      "published_at": "2026-12-26T15:48:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/drony-kuba-iran-rusko-geran-valka-trump-spojene-staty-usa.A261226_150215_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "My a hrdinové? Nešlo nepomoct, popisují mladíci, kteří zachránili tonoucí seniorku",
+      "summary": "Slunce pálilo, teplota se šplhala do vysokých hodnot a všechno vypadalo jako obyčejný červnový den u vody. Jen pár dnů před tím, než měly začít…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-26T15:45:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/hrdinove-roku-skolaci-zachranili-topici-se-seniorku.A261221_153022_domaci_mul",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -17,38 +27,108 @@
       "summary": "Jeden člověk v noci na sobotu zahynul a nejméně 13 dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního…",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-26T08:16:00+00:00",
+      "published_at": "2026-12-26T15:29:00+00:00",
       "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-kyjev-valka-vanocni-primeri-utok-obytny-dum-zraneni.A261226_070026_zahranicni_svm",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Pavel je dobrý prezident, tvrdí písničkář a chartista Hutka. Řekl, v čem je lepší než Havel",
+      "title": "Slíbili jim práci instalatérů, chtěli je poslat do zákopů. Jak Rusko verbuje cizince",
+      "summary": "Lukrativní pracovní nabídka, cesta do Ruska a nástupní bonus ve výši 15 tisíc dolarů. Pro obyvatele chudších zemí, zejména těch afrických, lákavá příležitost, jak si…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T16:15:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/slibili-jim-praci-instalateru-chteli-je-poslat-do-zakopu-jak-rusko-verbuje-cizince/r~aaa29b9c212b8c8040c365c20bfc5e8e/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Potřebujeme více lidí, ne robotů. Ozývá se ze školní kuchyně v Jižní Koreji",
+      "summary": "Práce ve školní jídelně v Jižní Koreji je fyzicky náročnější než v restauraci, což způsobuje rychlý odchod nováčků. Profese navíc dlouhodobě patří mezi zdravotně nejrizikovější…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T14:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/potrebujeme-vice-lidi-ne-robotu-ozyva-se-ze-skolni-kuchyne-v-jizni-koreji.A261221_160447_eko-zahranicni_hyk",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Akrobat se zřítil z šesti metrů na led. Show ženy Putinova mluvčího pokračovala, ukazuje video",
+      "summary": "Dvaadvacetiletý cirkusový akrobat se na Boží hod vánoční zřítil na led během představení Louskáčka v moskevské hale Navka Aréna. Podle diváků praskly kabely držící konstrukci…",
+      "source": "CNN Prima NEWS",
+      "category": "svet",
+      "published_at": "2026-12-26T14:28:50+01:00",
+      "url": "https://cnn.iprima.cz/hruzne-zabery-z-louskacka-akrobat-se-zritil-z-sesti-metru-na-led-show-pokracovala-530662",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Obří deficit rozpočtu je rakovina, řekl Zeman. Pavla pokáral za sudetské Němce",
+      "summary": "Bývalý český prezident Miloš Zeman ve svém vánočním poselství zkritizoval vysoký deficit státního rozpočtu. „Je to něco jako ekonomická rakovina“, prohlásil Zeman a podotkl, že…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-26T12:34:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/milos-zeman-projev-prezident-cesko-sudetonemecky-sjezd-v-brne-statni-rozpocet-deficit.A261226_100427_domaci_svm",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Lovci odešli na frontu. Ruská města mezitím čelí nečekanému nepříteli",
+      "summary": "Noční hlídky v ulicích, drony pročesávající okolí a obyvatelé, kteří se bojí vycházet z domu po setmění. Řeč není o městech poblíž ukrajinských hranic, ale…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T12:06:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/lovci-odesli-na-frontu-ruska-mesta-mezitim-celi-necekanemu-nepriteli/r~aaa29272b4fd113ec96c8b02035f9fa7/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nejenom auta, ale také třeba hranolky. Druhý čínský šok znepokojuje Evropu",
+      "summary": "Obchodní přebytek Číny vůči zbytku světa dosáhl za prvních jedenáct měsíců letošního roku téměř 1,2 bilionu dolarů. Čísla naznačují, že tento rok bude rekordní. Předsedkyně…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T11:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/zahranicni/nejenom-auta-ale-take-treba-hranolky-druhy-cinsky-sok-znepokojuje-evropu.A261215_103914_eko-zahranicni_jadv",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V Bangladéši protestovaly tisíce příznivců expremiérky Vadžídové",
+      "summary": "Tisíce příznivců bývalé premiérky šajch Hasíny Vadžídové protestovaly napříč Bangladéšem. V ulicích okresu Farídpur, jedné z bašt expremiérčiny strany, demonstranti házeli zápalnými lahvemi a zapalovali…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-26T10:37:16+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/v-bangladesi-protestovaly-tisice-priznivcu-expremierky-vadzidove-380757",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "V Kongu zemřelo na ebolu už více než 7000 lidí, uvedla tamní vláda",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-26T10:15:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/v-kongu-zemrelo-na-ebolu-uz-vice-nez-7000-lidi-uvedla-tamni-vlada/2919740",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Strach z nové války roste. U pobřeží Kuby se objevila americká válečná loď",
+      "summary": "U pobřeží Kuby se o vánočních svátcích objevila americká válečná loď Hershel „Woody“ Williams. Plavidlo spatřili cestující na výletní lodi, kteří jeho záběry zveřejnili na…",
+      "source": "Aktuálně.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T09:50:00+01:00",
+      "url": "https://zpravy.aktualne.cz/zahranici/napeti-roste-u-pobrezi-kuby-se-o-vanocich-objevila-americka-valecna-lod/r~aaa299076e9b24ae3bd7573de1716158/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Známý písničkář a chartista překvapil. Řekl, v čem je Pavel lepší prezident než Havel",
       "summary": "Písničkář Jaroslav Hutka patřil v 70. letech k největším odpůrcům komunistického systému v bývalém Československu, jeho podpis přesto není mezi prvními 242 signatáři Charty 77,…",
       "source": "Aktuálně.cz",
       "category": "domaci",
       "published_at": "2026-12-26T09:02:00+01:00",
       "url": "https://zpravy.aktualne.cz/domaci/pavel-je-dobry-prezident-v-necem-mozna-lepsi-nez-havel-rika-pisnickar-a-chartista-hutka/r~aaa297f2689236994354203f7bbe240e/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "U pobřeží Kuby se objevila americká válečná loď",
-      "summary": "U pobřeží Kuby se o vánočních svátcích objevila americká válečná loď Hershel „Woody“ Williams. Plavidlo spatřili cestující na výletní lodi a jeho záběry zveřejnili na…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-26T07:21:56+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/u-pobrezi-kuby-se-objevila-americka-valecna-lod-380755",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Premiér a předseda ANO Babiš vystoupí se svým vánočním projevem",
-      "summary": "Předseda vlády a hnutí ANO Andrej Babiš vystoupí po roce ve funkci premiéra se svým vánočním projevem. Je druhým ze čtyř nejvyšších ústavních činitelů, kteří…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-26T06:31:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/premier-a-predseda-ano-babis-vystoupi-s-vanocnim-projevem.A261226_070149_domaci_kop",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -63,38 +143,8 @@
       "importance_kind": "pending"
     },
     {
-      "title": "„Páni, to je neuvěřitelné.“ Turisté natočili americkou válečnou loď u pobřeží Kuby",
-      "summary": "U kubánského pobřeží se o vánočních svátcích objevila americká válečná loď Hershel „Woody“ Williams. Plavidlo spatřili cestující na výletní lodi, kteří jeho záběry zveřejnili na…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T06:15:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/valecna-lod-kuba-usa-hershel-woody-williams-usa-donald-trump-turiste-video.A261226_071548_zahranicni_svm",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Trump se dlouho pyšnil svou německou krví. Nyní vyšlo najevo, že měl příbuzné v NSDAP",
-      "summary": "Podle výzkumu německého deníku Bild byli dva vzdálení příbuzní amerického prezidenta Donalda Trumpa členy nacistické strany. Vyplývá to z analýzy digitalizovaných členských záznamů, uvedl list.…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T05:30:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/trump-se-dlouho-pysnil-svou-nemeckou-krvi-nyni-vyslo-najevo-ze-mel-pribuzne-v-nsdap/r~aaa295f51888a6578914ae3fdb2d5ea9/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Evropsko-ukrajinský systém Freyja má nahradit Patrioty. Projekt slibuje levnější obranu proti balistickým raketám",
-      "summary": "Jedna střela amerického systému Patriot PAC-3 stojí přibližně 90 milionů korun. Její evropsko-ukrajinská alternativa by měla stát pouhých 18 milionů. Třináct zemí spojilo síly při…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T05:30:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/evropsko-ukrajinsky-system-freyja-ma-nahradit-patrioty-projekt-slibuje-levnejsi-obranu-proti-balistickym-raketam/r~aaa2983d91da1a0f697d33f26911236f/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Ruský útok na Kyjev po skončení vánočního příměří má oběť i zraněné",
-      "summary": "Jeden člověk v noci na sobotu zahynul a nejméně třináct dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního…",
+      "summary": "Jeden člověk v noci na sobotu zahynul a nejméně čtrnáct dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního…",
       "source": "ČT24",
       "category": "svet",
       "published_at": "2026-12-25T23:21:24+00:00",
@@ -103,32 +153,22 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Nařízení proti odlesňování se blíží. České pražírny popisují nové povinnosti",
-      "summary": "Hranice kávových plantáží objížděli na motorkách nebo je mapovali pomocí dronů. I tak vypadaly přípravy farmářů v Latinské Americe na evropské nařízení proti odlesňování (EUDR).…",
-      "source": "iDNES.cz",
+      "title": "ŽIVĚ: Babiš dnes večer vystoupí s vánočním televizním projevem",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
       "category": "domaci",
-      "published_at": "2026-12-25T23:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/domaci/narizeni-o-odlesnovani-eudr-kava-kakao.A261210_145054_ekonomika_rie",
+      "published_at": "2026-12-26T00:06:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/zive-babis-dnes-vecer-vystoupi-s-vanocnim-televiznim-projevem/2917532",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Vánoční příměří mezi Ruskem a Ukrajinou skončilo. Klid zbraní trval 48 hodin",
-      "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou. Přestože obě strany hlásily porušení klidu zbraní, bojové aktivity se výrazně zmírnily a…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T22:00:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vanocni-primeri-rusko-ukrajina-valka-na-ukrajine-klid-zbrani.A261225_221932_zahranicni_aya",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruský útok na Kyjev po konci příměří zabil člověka, 13 je zraněných",
+      "title": "Ruské útoky na Ukrajinu po konci příměří zabily dva lidi, dvě desítky zranily",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
       "category": "svet",
       "published_at": "2026-12-25T22:47:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/rusky-utok-na-kyjev-po-konci-primeri-zabil-cloveka-13-je-zranenych/2919276",
+      "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-na-ukrajinu-po-konci-primeri-zabily-dva-lidi-dve-desitky-zranily/2919276",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -151,46 +191,6 @@
       "url": "https://ct24.ceskatelevize.cz/clanek/svet/turecko-mohutne-zbroji-kvuli-americkym-stihackam-se-zbavuje-ruskych-systemu-380747",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Počet obětí pondělního sesuvu půdy v Peru vzrostl na 73, desítky lidí se pohřešují",
-      "summary": "Počet obětí pondělního sesuvu půdy na jihovýchodě Peru vzrostl na 73, informoval dnes podle agentury EFE místní starosta. Předchozí oficiální počet mrtvých při tomto neštěstí,…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T19:26:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/pocet-obeti-pondelniho-sesuvu-pudy-v-peru-vzrostl-na-73-desitky-lidi-se-pohresuji/r~aaa29a6b30309ddfbe43977f1eea90d9/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nad Finskem zřejmě sestřelili ruskou střelu, řekl Stubb. Následoval i další incident",
-      "summary": "Objekt, který finské letectvo ve středu sestřelilo ve vzdušném prostoru Finska, byl zřejmě ruská střela s náloží. V pátek to podle agentury Reuters prohlásil finský…",
-      "source": "Aktuálně.cz",
-      "category": "svet",
-      "published_at": "2026-12-25T12:32:00+01:00",
-      "url": "https://zpravy.aktualne.cz/zahranici/objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela-rekl-prezident-stubb/r~aaa2988ad8ac1457ef8ca66f78a9104b/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Stubb: Objekt sestřelený nad Finskem byl zřejmě ruská střela",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-25T12:19:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/stubb-objekt-sestreleny-nad-finskem-byl-zrejme-ruska-strela/2919325",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Papež ve vánočním kázání varoval před riziky AI, vyzval k ukončení konfliktů ve světě",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "svet",
-      "published_at": "2026-12-25T11:57:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/papez-ve-vanocnim-kazani-varoval-pred-riziky-ai-vyzval-k-ukonceni-konfliktu-ve-svete/2919626",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -201,9 +201,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 5,
       "selected": 4,
-      "free_articles_checked": 6
+      "free_articles_checked": 5
     },
     {
       "name": "iROZHLAS",
@@ -211,7 +211,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -221,9 +221,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 3,
       "selected": 3,
-      "free_articles_checked": 4
+      "free_articles_checked": 3
     },
     {
       "name": "Novinky.cz",
@@ -231,7 +231,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 8,
+      "candidates": 6,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -241,7 +241,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -251,9 +251,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
-      "selected": 5,
-      "free_articles_checked": 6
+      "candidates": 4,
+      "selected": 4,
+      "free_articles_checked": 4
     },
     {
       "name": "Deník",
@@ -261,7 +261,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 15,
       "selected": 6,
       "free_articles_checked": 6
     },
@@ -281,9 +281,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
-      "selected": 1,
-      "free_articles_checked": 1
+      "candidates": 7,
+      "selected": 2,
+      "free_articles_checked": 2
     },
     {
       "name": "E15",
@@ -301,7 +301,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 12,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -341,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 10,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
