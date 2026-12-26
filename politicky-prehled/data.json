@@ -1,34 +1,164 @@
 {
-  "updated_at": "2026-12-26T16:21:17.036551+00:00",
+  "updated_at": "2026-12-26T20:51:25.583660+00:00",
   "window_hours": 24,
   "articles": [
     {
-      "title": "Kuba zřejmě získala drony z Ruska i Íránu a „vetřelcům“ slibuje peklo",
-      "summary": "Kuba zřejmě disponuje bezpilotními letouny z Ruska a Íránu, napsal deník The Washington Post s odkazem na americké tajné služby. Administrativa Donalda Trumpa stupňuje tlak…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T15:48:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/drony-kuba-iran-rusko-geran-valka-trump-spojene-staty-usa.A261226_150215_zahranicni_sahu",
+      "title": "Chyběla sebereflexe, míní zástupci opozice o Babišově vánočním projevu",
+      "summary": "Opoziční politici postrádali v sobotním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-26T20:38:30+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chybela-sebereflexe-mini-zastupci-opozice-o-babisove-vanocnim-projevu-380768",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "My a hrdinové? Nešlo nepomoct, popisují mladíci, kteří zachránili tonoucí seniorku",
-      "summary": "Slunce pálilo, teplota se šplhala do vysokých hodnot a všechno vypadalo jako obyčejný červnový den u vody. Jen pár dnů před tím, než měly začít…",
+      "title": "Opozici v Babišově projevu chyběla sebereflexe, sliby podle ní nesouzní s činy",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-26T21:17:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/opozici-v-babisove-projevu-chybela-sebereflexe-sliby-podle-ni-nesouzni-s-ciny/2919867",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Polský vzdušný prostor narušil ruský dron, pravděpodobně kvůli ukrajinskému rušení",
+      "summary": "Polský vzdušný prostor v sobotu večer narušil ruský dron. Na síti X o tom informovala polská armáda. Podle předběžných zjištění byl incident nejpravděpodobněji důsledkem působení…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T20:17:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusky-dron-narusil-polsky-vzdusny-prostor-armada-ukrajina.A261226_205447_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Vánoční politický zázrak se nekoná, říká šéf TOP 09. Přirovnal Babiše k Jakešovi",
+      "summary": "Premiéra Andreje Babiše přirovnal kvůli jeho vánočnímu projevu ke komunistickému generálnímu tajemníkovi Milouši Jakešovi, který vedl režim před jeho pádem v listopadu 1989, šéf opoziční…",
       "source": "iDNES.cz",
       "category": "domaci",
-      "published_at": "2026-12-26T15:45:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/hrdinove-roku-skolaci-zachranili-topici-se-seniorku.A261221_153022_domaci_mul",
+      "published_at": "2026-12-26T20:15:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vanocni-politicky-zazrak-ne-nekona-rika-sef-top-09-prirovnal-babise-k-jakesovi.A261226_202403_domaci_kop",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
     {
-      "title": "Rusko po konci příměří hned udeřilo na Kyjev. Zasáhlo obytný dům i infrastrukturu",
-      "summary": "Jeden člověk v noci na sobotu zahynul a nejméně 13 dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního…",
+      "title": "Z Chersonu do Murmansku. Putin odměnil šéfa okupační správy funkcí v Arktidě",
+      "summary": "Ruský prezident Vladimir Putin v sobotu jmenoval představitele ruské okupační správy na Ukrajině prozatímním gubernátorem arktické Murmanské oblasti, píše AFP s odvoláním na Kreml.",
       "source": "iDNES.cz",
       "category": "svet",
-      "published_at": "2026-12-26T15:29:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-kyjev-valka-vanocni-primeri-utok-obytny-dum-zraneni.A261226_070026_zahranicni_svm",
+      "published_at": "2026-12-26T20:00:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/putin-dosadil-cinitele-okupacni-spravy-na-ukrajine-do-cela-arktickeho-regionu.A261226_183248_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "DOKUMENT: Vánoční projev premiéra Andreje Babiše",
+      "summary": "Vážení spoluobčané, doufám, že jste prožili krásný Štědrý večer a oba vánoční svátky, že jste měli možnost být se svými nejbližšími, strávit čas s rodinou,…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-26T19:20:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/vanocni-projev-premiera-andreje-babise-poselstvi-novy-rok.A261226_202053_domaci_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš: Vláda začne od příštího roku snižovat schodky státního rozpočtu",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-26T20:19:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/babis-vlada-zacne-od-pristiho-roku-snizovat-schodky-statniho-rozpoctu/2917532",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "„Lidé mají žít,“ říká o své práci ukrajinská vojenská kaplanka",
+      "summary": "Vojenští kaplani poskytují duchovní podporu ukrajinským vojákům na frontě, zraněným bojovníkům v nemocnicích i rodinám těch, kteří se z války nevrátili. Je mezi nimi jen…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-26T19:18:40+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/lide-maji-zit-rika-o-sve-praci-ukrajinska-vojenska-kaplanka-380766",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš slibuje brzdit zadlužování. Ve vánočním projevu nastínil plány vlády",
+      "summary": "Koaliční vláda ANO, SPD a Motoristů začne od příštího roku snižovat schodky státního rozpočtu a brzdit zadlužování, řekl v sobotním vánočním projevu premiér Andrej Babiš…",
+      "source": "Aktuálně.cz",
+      "category": "domaci",
+      "published_at": "2026-12-26T20:12:00+01:00",
+      "url": "https://zpravy.aktualne.cz/domaci/babis-vlada-zacne-od-pristiho-roku-snizovat-schodky-statniho-rozpoctu/r~aaa29365b1ff897c20afcd2e5265ddda/",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Babiš slíbil solidární balíček. Více mají přispět ti, kdo vydělávají na krizích",
+      "summary": "Premiér a předseda ANO Andrej Babiš ve svém vánočním projevu slíbil, že už v lednu jeho vláda představí solidární balíček. „Musí být větší solidarita mezi…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-26T19:09:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/domaci/andrej-babis-projev.A261226_070149_domaci_kop",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Daňové úlevy i návrat EET. Opozice varuje před obřím schodkem rozpočtu",
+      "summary": "Návrat školkovného, nižší DPH na nealko v restauracích a třeba i sleva pro studenty – ruku v ruce s tím taky znovuzavedení elektronické evidence tržeb.…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-26T19:07:28+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/danove-ulevy-i-navrat-eet-opozice-varuje-pred-obrim-schodkem-rozpoctu-380759",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Při úderech v Gaze zemřelo nejméně osm lidí, Izrael hlásí zásah ozbrojenců",
+      "summary": "Nejméně osm lidí v sobotu zahynulo při izraelských úderech a střelbě v Pásmu Gazy, uvedl podle Reuters tamní úřad civilní obrany. Izraelská armáda uvedla, že…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T19:03:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/izraelska-strelba-udery-gaza-uradu-zabily-nejmene-osm-lidi.A261226_193255_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nesmíme spolu přestat mluvit, vyzval Babiš ve vánočním projevu",
+      "summary": "Předseda vlády Andrej Babiš (ANO) ve vánočním projevu apeloval na soudržnost české společnosti a vyzval k vzájemnému dialogu navzdory rozdílným politickým názorům. Bilancoval také první…",
+      "source": "ČT24",
+      "category": "domaci",
+      "published_at": "2026-12-26T18:59:06+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vanocni-projev-predsedy-vlady-andreje-babise-380760",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Úlomky zachycené rakety v Rijádu zabily dvě ženy, podle Saúdů ji vypálili Húsíové",
+      "summary": "V saúdskoarabské metropoli Rijádu v sobotu zahynuly dvě ženy kvůli úlomkům ze zachycené rakety, kterou podle tohoto království odpálili jemenští povstalci Húsíové podporovaní Íránem. Dvě…",
+      "source": "iDNES.cz",
+      "category": "svet",
+      "published_at": "2026-12-26T18:34:00+00:00",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ulomky-rakety-husiu-rijad-zabily-dva-lidi-zranily-24-jemen.A261226_182344_zahranicni_sahu",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Úlomky rakety připisované hútíům v Rijádu zabily dva lidi a další zranily",
+      "summary": "V saúdskoarabské metropoli Rijádu v sobotu zahynuly dvě ženy kvůli úlomkům ze zachycené rakety, kterou podle tohoto království odpálili jemenští povstalci hútíové podporovaní Íránem. Dvě…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-26T16:22:24+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ulomky-rakety-pripisovane-hutium-v-rijadu-zabily-dva-lidi-a-dalsi-zranily-380763",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Zelenskyj varuje před rozsáhlými ruskými útoky před Novým rokem",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "svet",
+      "published_at": "2026-12-26T17:10:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/zelenskyj-varuje-pred-rozsahlymi-ruskymi-utoky-pred-novym-rokem/2919792",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -43,16 +173,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Potřebujeme více lidí, ne robotů. Ozývá se ze školní kuchyně v Jižní Koreji",
-      "summary": "Práce ve školní jídelně v Jižní Koreji je fyzicky náročnější než v restauraci, což způsobuje rychlý odchod nováčků. Profese navíc dlouhodobě patří mezi zdravotně nejrizikovější…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T14:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/potrebujeme-vice-lidi-ne-robotu-ozyva-se-ze-skolni-kuchyne-v-jizni-koreji.A261221_160447_eko-zahranicni_hyk",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Akrobat se zřítil z šesti metrů na led. Show ženy Putinova mluvčího pokračovala, ukazuje video",
       "summary": "Dvaadvacetiletý cirkusový akrobat se na Boží hod vánoční zřítil na led během představení Louskáčka v moskevské hale Navka Aréna. Podle diváků praskly kabely držící konstrukci…",
       "source": "CNN Prima NEWS",
@@ -63,32 +183,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Obří deficit rozpočtu je rakovina, řekl Zeman. Pavla pokáral za sudetské Němce",
-      "summary": "Bývalý český prezident Miloš Zeman ve svém vánočním poselství zkritizoval vysoký deficit státního rozpočtu. „Je to něco jako ekonomická rakovina“, prohlásil Zeman a podotkl, že…",
-      "source": "iDNES.cz",
-      "category": "domaci",
-      "published_at": "2026-12-26T12:34:00+00:00",
-      "url": "https://www.idnes.cz/zpravy/domaci/milos-zeman-projev-prezident-cesko-sudetonemecky-sjezd-v-brne-statni-rozpocet-deficit.A261226_100427_domaci_svm",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Lovci odešli na frontu. Ruská města mezitím čelí nečekanému nepříteli",
       "summary": "Noční hlídky v ulicích, drony pročesávající okolí a obyvatelé, kteří se bojí vycházet z domu po setmění. Řeč není o městech poblíž ukrajinských hranic, ale…",
       "source": "Aktuálně.cz",
       "category": "svet",
       "published_at": "2026-12-26T12:06:00+01:00",
       "url": "https://zpravy.aktualne.cz/zahranici/lovci-odesli-na-frontu-ruska-mesta-mezitim-celi-necekanemu-nepriteli/r~aaa29272b4fd113ec96c8b02035f9fa7/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Nejenom auta, ale také třeba hranolky. Druhý čínský šok znepokojuje Evropu",
-      "summary": "Obchodní přebytek Číny vůči zbytku světa dosáhl za prvních jedenáct měsíců letošního roku téměř 1,2 bilionu dolarů. Čísla naznačují, že tento rok bude rekordní. Předsedkyně…",
-      "source": "iDNES.cz",
-      "category": "svet",
-      "published_at": "2026-12-26T11:00:00+00:00",
-      "url": "https://www.idnes.cz/ekonomika/zahranicni/nejenom-auta-ale-take-treba-hranolky-druhy-cinsky-sok-znepokojuje-evropu.A261215_103914_eko-zahranicni_jadv",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -123,42 +223,12 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Známý písničkář a chartista překvapil. Řekl, v čem je Pavel lepší prezident než Havel",
-      "summary": "Písničkář Jaroslav Hutka patřil v 70. letech k největším odpůrcům komunistického systému v bývalém Československu, jeho podpis přesto není mezi prvními 242 signatáři Charty 77,…",
-      "source": "Aktuálně.cz",
-      "category": "domaci",
-      "published_at": "2026-12-26T09:02:00+01:00",
-      "url": "https://zpravy.aktualne.cz/domaci/pavel-je-dobry-prezident-v-necem-mozna-lepsi-nez-havel-rika-pisnickar-a-chartista-hutka/r~aaa297f2689236994354203f7bbe240e/",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Reforma platů ve veřejné sféře nabrala zpoždění",
       "summary": "Senát dosud neprojednal nová pravidla ohledně platů ve veřejné sféře, u nichž vláda chtěla, aby platila od ledna. Změny tak vstoupí v účinnost nejdřív v…",
       "source": "ČT24",
       "category": "domaci",
       "published_at": "2026-12-26T06:30:00+00:00",
       "url": "https://ct24.ceskatelevize.cz/clanek/domaci/reforma-platu-ve-verejne-sfere-nabrala-zpozdeni-380748",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Ruský útok na Kyjev po skončení vánočního příměří má oběť i zraněné",
-      "summary": "Jeden člověk v noci na sobotu zahynul a nejméně čtrnáct dalších utrpělo zranění při ruském raketovém útoku na Kyjev, který následoval krátce po skončení vánočního…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-25T23:21:24+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-skonceni-vanocniho-primeri-se-v-kyjeve-ozvaly-vybuchy-380754",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "ŽIVĚ: Babiš dnes večer vystoupí s vánočním televizním projevem",
-      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
-      "source": "ČTK / České noviny",
-      "category": "domaci",
-      "published_at": "2026-12-26T00:06:00+01:00",
-      "url": "https://www.ceskenoviny.cz/zpravy/zive-babis-dnes-vecer-vystoupi-s-vanocnim-televiznim-projevem/2917532",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
     },
@@ -171,26 +241,6 @@
       "url": "https://www.ceskenoviny.cz/zpravy/ruske-utoky-na-ukrajinu-po-konci-primeri-zabily-dva-lidi-dve-desitky-zranily/2919276",
       "importance": "Čeká na zpracování a ověření zdrojů.",
       "importance_kind": "pending"
-    },
-    {
-      "title": "Příměří mezi Ruskem a Ukrajinou končí. Jak probíhalo a kdy se má opakovat?",
-      "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou, žádná ze stran během něj nehlásila rozsáhlé útoky na dlouhé vzdálenosti. I přes…",
-      "source": "CNN Prima NEWS",
-      "category": "svet",
-      "published_at": "2026-12-25T22:36:22+01:00",
-      "url": "https://cnn.iprima.cz/dvoudenni-primeri-mezi-ruskem-a-ukrajinou-konci-obe-strany-znacne-omezily-boje-530637",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
-      "title": "Turecko mohutně zbrojí. Kvůli americkým stíhačkám se zbavuje ruských systémů",
-      "summary": "Turecko zahájilo přesun ruských systémů S-400 do Indonésie. Odstraní tak překážku návratu do programu F-35, ze kterého bylo vyloučeno v roce 2019. Ankara očekává dodání…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-25T19:07:25+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/turecko-mohutne-zbroji-kvuli-americkym-stihackam-se-zbavuje-ruskych-systemu-380747",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
     }
   ],
   "unavailable_sources": [],
@@ -201,9 +251,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 5,
-      "selected": 4,
-      "free_articles_checked": 5
+      "candidates": 9,
+      "selected": 7,
+      "free_articles_checked": 8
     },
     {
       "name": "iROZHLAS",
@@ -211,7 +261,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -221,9 +271,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 3,
-      "selected": 3,
-      "free_articles_checked": 3
+      "candidates": 6,
+      "selected": 5,
+      "free_articles_checked": 6
     },
     {
       "name": "Novinky.cz",
@@ -231,7 +281,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 9,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -241,7 +291,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -251,9 +301,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 4,
+      "candidates": 6,
       "selected": 4,
-      "free_articles_checked": 4
+      "free_articles_checked": 5
     },
     {
       "name": "Deník",
@@ -261,7 +311,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 13,
+      "candidates": 14,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -271,9 +321,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 15,
-      "selected": 6,
-      "free_articles_checked": 6
+      "candidates": 20,
+      "selected": 7,
+      "free_articles_checked": 7
     },
     {
       "name": "CNN Prima NEWS",
@@ -281,9 +331,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 7,
-      "selected": 2,
-      "free_articles_checked": 2
+      "candidates": 9,
+      "selected": 1,
+      "free_articles_checked": 1
     },
     {
       "name": "E15",
@@ -291,7 +341,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 1,
+      "candidates": 2,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -301,7 +351,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 13,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -341,7 +391,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -351,7 +401,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 14,
+      "candidates": 16,
       "selected": 0,
       "free_articles_checked": 0
     }
