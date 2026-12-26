@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-25T22:51:17.408907+00:00",
+  "updated_at": "2026-12-26T02:57:52.289990+00:00",
   "window_hours": 24,
   "articles": [
+    {
+      "title": "Po skončení vánočního příměří se v Kyjevě ozvaly výbuchy",
+      "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou. Zhruba hodinu poté se v Kyjevě ozvalo několik výbuchů, zatímco ukrajinské úřady varovaly…",
+      "source": "ČT24",
+      "category": "svet",
+      "published_at": "2026-12-25T23:21:24+00:00",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/po-skonceni-vanocniho-primeri-se-v-kyjeve-ozvaly-vybuchy-380754",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Premiér Babiš dnes večer vystoupí s vánočním televizním projevem",
+      "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
+      "source": "ČTK / České noviny",
+      "category": "domaci",
+      "published_at": "2026-12-26T00:06:00+01:00",
+      "url": "https://www.ceskenoviny.cz/zpravy/premier-babis-dnes-vecer-vystoupi-s-vanocnim-televiznim-projevem/2917532",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
+    {
+      "title": "Nařízení proti odlesňování se blíží. České pražírny popisují nové povinnosti",
+      "summary": "Hranice kávových plantáží objížděli na motorkách nebo je mapovali pomocí dronů. I tak vypadaly přípravy farmářů v Latinské Americe na evropské nařízení proti odlesňování (EUDR).…",
+      "source": "iDNES.cz",
+      "category": "domaci",
+      "published_at": "2026-12-25T23:00:00+00:00",
+      "url": "https://www.idnes.cz/ekonomika/domaci/narizeni-o-odlesnovani-eudr-kava-kakao.A261210_145054_ekonomika_rie",
+      "importance": "Čeká na zpracování a ověření zdrojů.",
+      "importance_kind": "pending"
+    },
     {
       "title": "Vánoční příměří mezi Ruskem a Ukrajinou skončilo. Klid zbraní trval 48 hodin",
       "summary": "V pátek ve 22:01 skončilo 48hodinové vánoční příměří mezi Ruskem a Ukrajinou. Přestože obě strany hlásily porušení klidu zbraní, bojové aktivity se výrazně zmírnily a…",
@@ -173,16 +203,6 @@
       "importance_kind": "pending"
     },
     {
-      "title": "Washington rozhodne o zásahu na Kubě v příštích týdnech, prohlásil Trump",
-      "summary": "O možném vojenském zásahu na Kubě rozhodne americká vláda v příštích týdnech, řekl ve čtvrtek prezident USA Donald Trump v rozhovoru, který poskytl stanici NBC…",
-      "source": "ČT24",
-      "category": "svet",
-      "published_at": "2026-12-25T06:14:35+00:00",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/washington-rozhodne-o-zasahu-na-kube-v-pristich-tydnech-rekl-trump-380740",
-      "importance": "Čeká na zpracování a ověření zdrojů.",
-      "importance_kind": "pending"
-    },
-    {
       "title": "Ruské útoky v Záporoží zranily čtyři lidi, uvedl místní představitel",
       "summary": "Zpráva ČTK. Celý článek si přečtěte na webu České noviny.",
       "source": "ČTK / České noviny",
@@ -221,9 +241,9 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 6,
+      "candidates": 7,
       "selected": 4,
-      "free_articles_checked": 6
+      "free_articles_checked": 7
     },
     {
       "name": "iROZHLAS",
@@ -231,7 +251,7 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 9,
+      "candidates": 8,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -241,9 +261,9 @@
       "feeds_ok": 2,
       "feeds_total": 2,
       "status": "ok",
-      "candidates": 7,
-      "selected": 6,
-      "free_articles_checked": 7
+      "candidates": 8,
+      "selected": 7,
+      "free_articles_checked": 8
     },
     {
       "name": "Novinky.cz",
@@ -251,7 +271,7 @@
       "feeds_ok": 1,
       "feeds_total": 1,
       "status": "ok",
-      "candidates": 12,
+      "candidates": 11,
       "selected": 0,
       "free_articles_checked": 0
     },
@@ -292,7 +312,7 @@
       "feeds_total": 1,
       "status": "ok",
       "candidates": 12,
-      "selected": 4,
+      "selected": 5,
       "free_articles_checked": 6
     },
     {
